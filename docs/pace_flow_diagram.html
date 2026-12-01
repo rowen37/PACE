@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>PACE 全流程图 — 三个方法的位置</title>
+<style>
+  body { margin: 24px; font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; background: #f7f8f6; }
+  h1 { font-size: 17px; color: #24292f; }
+  .legend { font-size: 12px; color: #555; margin: 6px 0 18px; }
+  .sw { display: inline-block; width: 13px; height: 13px; border-radius: 3px; vertical-align: -2px; margin-right: 5px; }
+  svg text { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+</style>
+</head>
+<body>
+<h1>PACE 全流程：一个框一个框看（同列 = 同级步骤）</h1>
+<p class="legend">
+  <span class="sw" style="background:#e8f0e4; border:1.5px solid #4a7a4e"></span>主推荐流程（考试第一名：统计配方）
+  &nbsp;&nbsp;<span class="sw" style="background:#efe7f5; border:1.5px solid #7a4fa0"></span>感知信号层（多跳图+ridge 的真正岗位）
+  &nbsp;&nbsp;<span class="sw" style="background:#fdeaea; border:1.5px solid #b05050"></span>考试中的失败挑战者（GCN 独立参赛）
+  &nbsp;&nbsp;<span class="sw" style="background:#eef2f7; border:1.5px solid #5577b0"></span>没资格参赛（BID 基线）
+</p>
+
+<svg viewBox="0 0 1180 1560" width="1180" height="1560" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#5a6b5e"/>
+    </marker>
+    <marker id="arrp" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#7a4fa0"/>
+    </marker>
+    <marker id="arrr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#b05050"/>
+    </marker>
+  </defs>
+
+  <!-- ============ 第 1 级：数据 ============ -->
+  <text x="40" y="30" font-size="14" font-weight="700" fill="#24292f">① 数据</text>
+
+  <rect x="40" y="45" width="250" height="74" rx="8" fill="#e8f0e4" stroke="#4a7a4e" stroke-width="1.5"/>
+  <text x="165" y="72" font-size="12.5" text-anchor="middle" font-weight="700" fill="#2c4a2e">POI（OSM / Overture）</text>
+  <text x="165" y="90" font-size="11" text-anchor="middle" fill="#3c4a3e">咖啡/美食/购物/书店…</text>
+  <text x="165" y="106" font-size="11" text-anchor="middle" fill="#3c4a3e">16,045 个主题地点</text>
+
+  <rect x="320" y="45" width="250" height="74" rx="8" fill="#e8f0e4" stroke="#4a7a4e" stroke-width="1.5"/>
+  <text x="445" y="72" font-size="12.5" text-anchor="middle" font-weight="700" fill="#2c4a2e">步行路网（NYCWalks）</text>
+  <text x="445" y="90" font-size="11" text-anchor="middle" fill="#3c4a3e">36,633 条步行线段</text>
+  <text x="445" y="106" font-size="11" text-anchor="middle" fill="#3c4a3e">真实可走 + 步行预算</text>
+
+  <rect x="600" y="45" width="250" height="74" rx="8" fill="#e8f0e4" stroke="#4a7a4e" stroke-width="1.5"/>
+  <text x="725" y="72" font-size="12.5" text-anchor="middle" font-weight="700" fill="#2c4a2e">建筑轮廓（OSM）</text>
+  <text x="725" y="90" font-size="11" text-anchor="middle" fill="#3c4a3e">45,354 个多边形</text>
+  <text x="725" y="106" font-size="11" text-anchor="middle" fill="#3c4a3e">形态特征 + 第一排渲染</text>
+
+  <rect x="880" y="45" width="250" height="74" rx="8" fill="#efe7f5" stroke="#7a4fa0" stroke-width="1.5"/>
+  <text x="1005" y="72" font-size="12.5" text-anchor="middle" font-weight="700" fill="#4a2e60">街景人判（Place Pulse）</text>
+  <text x="1005" y="90" font-size="11" text-anchor="middle" fill="#54406a">444 个人对比投票点</text>
+  <text x="1005" y="106" font-size="11" text-anchor="middle" fill="#54406a">热闹/无聊/美感… 六维</text>
+
+  <!-- ============ 第 2 级：切块落位 ============ -->
+  <text x="40" y="170" font-size="14" font-weight="700" fill="#24292f">② 切块落位</text>
+
+  <rect x="150" y="185" width="500" height="88" rx="8" fill="#e8f0e4" stroke="#4a7a4e" stroke-width="1.5"/>
+  <text x="400" y="212" font-size="12.5" text-anchor="middle" font-weight="700" fill="#2c4a2e">街道中心线切出 5,612 个街面单元</text>
+  <text x="400" y="232" font-size="11" text-anchor="middle" fill="#3c4a3e">共享路口的单元连边 → 单元邻接图</text>
+  <text x="400" y="250" font-size="11" text-anchor="middle" fill="#3c4a3e">POI / 建筑 / 步行段各自归入所在单元</text>
+
+  <rect x="700" y="185" width="380" height="88" rx="8" fill="#efe7f5" stroke="#7a4fa0" stroke-width="1.5"/>
+  <text x="890" y="212" font-size="12.5" text-anchor="middle" font-weight="700" fill="#4a2e60">人判点关联到最近步行路段</text>
+  <text x="890" y="232" font-size="11" text-anchor="middle" fill="#54406a">路段特征：POI 数 / 建筑面积 /</text>
+  <text x="890" y="250" font-size="11" text-anchor="middle" fill="#54406a">长度 / 方向 / 连接度 → 特征矩阵 X</text>
+
+  <!-- arrows level1->2 -->
+  <path d="M165,119 L165,185" stroke="#5a6b5e" stroke-width="1.6" marker-end="url(#arr)" fill="none"/>
+  <path d="M445,119 L445,185" stroke="#5a6b5e" stroke-width="1.6" marker-end="url(#arr)" fill="none"/>
+  <path d="M725,119 L725,185" stroke="#5a6b5e" stroke-width="1.6" marker-end="url(#arr)" fill="none"/>
+  <path d="M1005,119 L890,185" stroke="#7a4fa0" stroke-width="1.6" marker-end="url(#arrp)" fill="none"/>
+
+  <!-- ============ 第 3 级：打分（三者分岔点） ============ -->
+  <text x="40" y="322" font-size="14" font-weight="700" fill="#24292f">③ 给每块打"值得逛"的分 —— 三种方法在这里分岔</text>
+
+  <rect x="150" y="340" width="330" height="130" rx="8" fill="#e8f0e4" stroke="#4a7a4e" stroke-width="2"/>
+  <text x="315" y="364" font-size="13" text-anchor="middle" font-weight="700" fill="#2c4a2e">方法 A：统计配方（demo 用的）</text>
+  <text x="315" y="386" font-size="11" text-anchor="middle" fill="#3c4a3e">分 = log(主题店数) + log(店密度)</text>
+  <text x="315" y="404" font-size="11" text-anchor="middle" fill="#3c4a3e">+ 功能熵 + 形状紧凑度</text>
+  <text x="315" y="428" font-size="11" text-anchor="middle" font-weight="700" fill="#2c5a30">不学习、零标签、零成本</text>
+  <text x="315" y="446" font-size="11" text-anchor="middle" font-weight="700" fill="#2c5a30">★ 考试第一名：查准 73.2%</text>
+
+  <rect x="530" y="340" width="330" height="130" rx="8" fill="#fdeaea" stroke="#b05050" stroke-width="2"/>
+  <text x="695" y="364" font-size="13" text-anchor="middle" font-weight="700" fill="#6a2e2e">方法 B：GCN（学习挑战者）</text>
+  <text x="695" y="386" font-size="11" text-anchor="middle" fill="#6a3a3a">多跳图平滑（0/1/2 跳邻居平均）</text>
+  <text x="695" y="404" font-size="11" text-anchor="middle" fill="#6a3a3a">+ ridge 回归学"人判逛法"</text>
+  <text x="695" y="428" font-size="11" text-anchor="middle" fill="#8a4a4a">考卷 AUC 0.61；接入后 81/94 题</text>
+  <text x="695" y="446" font-size="11" text-anchor="middle" fill="#8a4a4a">不改变结果 → 负结果基线</text>
+
+  <rect x="870" y="340" width="280" height="130" rx="8" fill="#eef2f7" stroke="#5577b0" stroke-width="2"/>
+  <text x="1010" y="364" font-size="13" text-anchor="middle" font-weight="700" fill="#2e3a5a">方法 C：BID 官方围栏</text>
+  <text x="1010" y="386" font-size="11" text-anchor="middle" fill="#3a4a6a">整个官方商圈直接推</text>
+  <text x="1010" y="408" font-size="11" text-anchor="middle" fill="#8a4a4a">两个考窗内没有任何 BID</text>
+  <text x="1010" y="426" font-size="11" text-anchor="middle" fill="#8a4a4a">→ 没资格参赛</text>
+  <text x="1010" y="446" font-size="10.5" text-anchor="middle" fill="#5a6a8a">（这本身是发现：好逛区常无官方边界）</text>
+
+  <!-- arrows 2->3 -->
+  <path d="M400,273 L400,340 M400,300 L695,340 M400,300 L1010,340" stroke="#5a6b5e" stroke-width="1.6" marker-end="url(#arr)" fill="none"/>
+  <path d="M890,273 L695,340" stroke="#b05050" stroke-width="1.6" marker-end="url(#arrr)" fill="none"/>
+  <text x="540" y="310" font-size="10.5" fill="#7a8880">（GCN 用 93 块旧人判标签训练）</text>
+
+  <!-- 感知层并行（方法A专用辅助） -->
+  <rect x="40" y="360" width="90" height="90" rx="8" fill="#efe7f5" stroke="#7a4fa0" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="85" y="392" font-size="11" text-anchor="middle" font-weight="700" fill="#4a2e60">感知层</text>
+  <text x="85" y="410" font-size="10" text-anchor="middle" fill="#54406a">多跳图+ridge</text>
+  <text x="85" y="426" font-size="10" text-anchor="middle" fill="#54406a">只做氛围分数</text>
+  <text x="85" y="443" font-size="10" text-anchor="middle" fill="#54406a">（六维，辅助A）</text>
+
+  <!-- ============ 第 4 级：生长机器 ============ -->
+  <text x="40" y="520" font-size="14" font-weight="700" fill="#24292f">④ 贪心生长：从起点把街区一片片"长"出来</text>
+
+  <rect x="180" y="538" width="740" height="150" rx="10" fill="#e8f0e4" stroke="#4a7a4e" stroke-width="2"/>
+  <text x="550" y="562" font-size="13" text-anchor="middle" font-weight="700" fill="#2c4a2e">生长机器（同一台，所有方法共用）</text>
+  <text x="550" y="586" font-size="11.5" text-anchor="middle" fill="#3c4a3e">起点吸附步行道 → 步行图算 30 分钟真实可达（Dijkstra）→ 候选单元入场</text>
+  <text x="550" y="608" font-size="11.5" text-anchor="middle" fill="#3c4a3e">每一步：POI 分说"往哪长"，步行预算说"能不能长、长多远"（拉锯）</text>
+  <text x="550" y="630" font-size="11.5" text-anchor="middle" fill="#3c4a3e">验收：≥2 相邻单元 + 有主题 + ≥3 种其他功能 + 连通 + 时长不超预算</text>
+  <text x="550" y="652" font-size="11.5" text-anchor="middle" fill="#6a3a3a">考试补丁：Carnegie Hill 考出"不识贫"——烂街也硬推 → 待加绝对分门槛</text>
+  <text x="550" y="674" font-size="11.5" text-anchor="middle" fill="#3c4a3e">时长 = 片区内部参考环线 ÷ 4.5 km/h（闲逛配速）</text>
+
+  <path d="M315,470 L315,538" stroke="#5a6b5e" stroke-width="2" marker-end="url(#arr)" fill="none"/>
+  <path d="M695,470 L550,538" stroke="#b05050" stroke-width="1.6" stroke-dasharray="5,3" marker-end="url(#arrr)" fill="none"/>
+  <text x="640" y="505" font-size="10.5" fill="#a05a5a">（GCN 的分替换打分来考试 → 结果不改变）</text>
+  <path d="M130,455 L180,565" stroke="#7a4fa0" stroke-width="1.4" stroke-dasharray="5,3" marker-end="url(#arrp)" fill="none"/>
+
+  <!-- ============ 第 5 级：人判考卷 ============ -->
+  <text x="40" y="735" font-size="14" font-weight="700" fill="#24292f">⑤ 评价：两位标注员只看街景照片打分（独立的 y，算法事先看不到）</text>
+
+  <rect x="120" y="752" width="420" height="118" rx="8" fill="#fdf6e3" stroke="#b09040" stroke-width="1.5"/>
+  <text x="330" y="776" font-size="12.5" text-anchor="middle" font-weight="700" fill="#5a4a1e">考卷 = 122 块严格双人共识（stroll 五类）</text>
+  <text x="330" y="798" font-size="11" text-anchor="middle" fill="#6a5a2e">闲逛型 46（好街）/ 非商业 27（烂街）/ 中间类 49</text>
+  <text x="330" y="818" font-size="11" text-anchor="middle" fill="#6a5a2e">上西区 + 东村（正例考场）+ Carnegie Hill（负例考场）</text>
+  <text x="330" y="838" font-size="11" text-anchor="middle" fill="#6a5a2e">两极一致率 97–100%，含隐藏质检题、全哈希冻结</text>
+  <text x="330" y="856" font-size="11" text-anchor="middle" fill="#6a5a2e">指标：每查询查准（主）+ 等脚印查全 + 乱圈基率对照</text>
+
+  <rect x="620" y="752" width="420" height="118" rx="8" fill="#fdf6e3" stroke="#b09040" stroke-width="1.5"/>
+  <text x="830" y="776" font-size="12.5" text-anchor="middle" font-weight="700" fill="#5a4a1e">考题 = 122 个固定查询（每个共识块当一次起点）</text>
+  <text x="830" y="798" font-size="11" text-anchor="middle" fill="#6a5a2e">起点 × 主题（购物/美食/咖啡…）× 30 分钟预算</text>
+  <text x="830" y="818" font-size="11" text-anchor="middle" fill="#6a5a2e">可行走宇宙 = 步行图 30 分钟真达（跨河/隔栏不算分）</text>
+  <text x="830" y="838" font-size="11" text-anchor="middle" fill="#6a5a2e">基线 = 等脚印圆（同样大小、原地画圈，最笨对手）</text>
+  <text x="830" y="856" font-size="11" text-anchor="middle" fill="#6a5a2e">考卷富矿轮虚高 +2.8 → 均衡轮真本事 +7.1</text>
+
+  <path d="M550,688 L330,752" stroke="#5a6b5e" stroke-width="1.6" marker-end="url(#arr)" fill="none"/>
+  <path d="M550,688 L830,752" stroke="#5a6b5e" stroke-width="1.6" marker-end="url(#arr)" fill="none"/>
+  <text x="640" y="722" font-size="10.5" fill="#7a8880">（推荐片区 → 对照人判考卷算分）</text>
+
+  <!-- ============ 第 6 级：成绩单 ============ -->
+  <text x="40" y="917" font-size="14" font-weight="700" fill="#24292f">⑥ 成绩单（均衡考卷，113 个有效查询）</text>
+
+  <rect x="120" y="934" width="920" height="120" rx="10" fill="#ffffff" stroke="#8a9a8e" stroke-width="1.4"/>
+  <text x="150" y="960" font-size="12" font-weight="700" fill="#2c4a2e">查准（推荐范围里好街占比）：</text>
+  <text x="580" y="960" font-size="12" font-weight="700" fill="#2c5a30">demo 统计配方 73.2% ＞ 等脚印圆 68.0% ＞ 乱圈基率 66.1%</text>
+  <text x="150" y="988" font-size="12" font-weight="700" fill="#2c4a2e">超额：</text>
+  <text x="580" y="988" font-size="12" font-weight="700" fill="#2c5a30">+7.1 个点（富矿考卷上只有 +2.8，且不显著）</text>
+  <text x="150" y="1016" font-size="12" font-weight="700" fill="#2c4a2e">GCN：</text>
+  <text x="580" y="1016" font-size="12" fill="#8a4a4a">独立参赛未赢；序数标签救活一半（AUC 0.61）但接入后不改变推荐</text>
+  <text x="150" y="1042" font-size="12" font-weight="700" fill="#2c4a2e">负例考场（Carnegie Hill）：</text>
+  <text x="580" y="1042" font-size="12" fill="#8a4a4a">16 个查询全硬推、0 拒绝，27 块烂街全圈入 → 暴露"不识贫"待修</text>
+
+  <path d="M330,870 L580,934" stroke="#5a6b5e" stroke-width="1.6" marker-end="url(#arr)" fill="none"/>
+
+  <!-- ============ 第 7 级：最终输出 ============ -->
+  <text x="40" y="1105" font-size="14" font-weight="700" fill="#24292f">⑦ 输出：最优方法（统计配方）落地的可用界面</text>
+
+  <rect x="180" y="1122" width="740" height="120" rx="10" fill="#e8f0e4" stroke="#4a7a4e" stroke-width="2"/>
+  <text x="550" y="1148" font-size="12.5" text-anchor="middle" font-weight="700" fill="#2c4a2e">demo 界面（http://127.0.0.1:8795）</text>
+  <text x="550" y="1170" font-size="11.5" text-anchor="middle" fill="#3c4a3e">点地图/搜索/定位选起点 → 选主题 + 预算 + 心境 → 一片带边界的推荐片区</text>
+  <text x="550" y="1190" font-size="11.5" text-anchor="middle" fill="#3c4a3e">亮点小街角 / 营业状态（OSM 营业时间 + Foursquare 可选增强）/ 夜间模式</text>
+  <text x="550" y="1210" font-size="11.5" text-anchor="middle" fill="#3c4a3e">参考路线默认隐藏 / GeoJSON 导出 / "随便逛逛"</text>
+  <text x="550" y="1230" font-size="11" text-anchor="middle" fill="#6a7a6e">感知层（多跳图+ridge）在这里以四个心境按钮出现——对选址无贡献，只调氛围措辞</text>
+
+  <path d="M580,1054 L550,1122" stroke="#5a6b5e" stroke-width="2" marker-end="url(#arr)" fill="none"/>
+
+  <!-- 底部注解 -->
+  <rect x="120" y="1280" width="920" height="230" rx="10" fill="#ffffff" stroke="#c8c8c8" stroke-width="1.2"/>
+  <text x="150" y="1310" font-size="12.5" font-weight="700" fill="#24292f">你容易混的"多跳图+ridge"，在项目里有两个完全不同的岗位：</text>
+  <text x="150" y="1338" font-size="11.5" fill="#4a2e60">① 感知层（紫框）：Place Pulse 444 点训练，六维氛围分 → 赢了常数基线，但对推荐结果影响很小（16 组查询只变 2 组）</text>
+  <text x="150" y="1360" font-size="11.5" fill="#6a2e2e">② GCN 挑战者（红框）：同样"多跳+ridge"，但用 stroll 标签训练、替换选址打分来考试 → 四次实验全部未超越统计配方</text>
+  <text x="150" y="1390" font-size="11.5" font-weight="700" fill="#2c5a30">所以"多跳图+ridge 更好"只对①成立；选址这条主线上的第一名始终是 ③ 号框里的统计配方。</text>
+  <text x="150" y="1420" font-size="11.5" fill="#3a4a3e">考试用的 GCN 以"街块"为单元（人判标签贴在块上）；多跳图平滑在"块邻接图"上做；</text>
+  <text x="150" y="1440" font-size="11.5" fill="#3a4a3e">感知层的多跳图则在"路段图"上做（Place Pulse 点关联到路段）——两层图不是同一张图。</text>
+  <text x="150" y="1470" font-size="11" fill="#8a8a8a">证据：outputs/demo_stroll_exam_balanced_v1/ · gcn_stroll_baseline_v1/ · gcn_stroll_ordinal_v1/ · flushing_negative_exam_v1/</text>
+</svg>
+</body>
+</html>

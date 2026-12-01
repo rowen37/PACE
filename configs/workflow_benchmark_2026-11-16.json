@@ -1,0 +1,93 @@
+{
+  "protocol_doc": "docs/BENCHMARK_WORKFLOWS_FOR_DOWNSTREAM_AGENT_2026-11-16.md",
+  "areas": {
+    "training": ["hudson_yards", "flushing"],
+    "evaluation": ["soho", "nomad"],
+    "dev_diagnostics": ["soho", "hudson_yards", "nomad"],
+    "flushing_role": "training only; no partition tables"
+  },
+  "vocabulary": {
+    "source": "outputs/annotation_recheck_2026-11-16/nomad_inference/vocabulary.json",
+    "frozen": true,
+    "dim": 90,
+    "note": "89 training-seen level-2 categories + UNK; test areas never extend it"
+  },
+  "labels": {
+    "snapshot": "outputs/annotation_recheck_2026-11-16/labels/",
+    "annotators": ["001", "002"],
+    "select": "001",
+    "audit": "002",
+    "x_is_not_a_class": true,
+    "003_excluded_everywhere": true
+  },
+  "seeds": [13, 29, 53],
+  "W1": {
+    "arms": ["W1-S", "W1-P", "W1-PW-CL", "W1-PW-WARD"],
+    "category_feature": "sqrt(share), Hellinger, no tf-idf/weights/filtering",
+    "poi_scalars": ["log1p_n_poi", "log1p_poi_per_walk_m", "category_entropy_over_log90"],
+    "walk_columns": ["log1p_walk_length_per_area", "junction_share", "dead_end_share",
+                     "largest_component_length_share", "poi_segment_length_share",
+                     "log1p_mean_contact_m", "log1p_max_contact_m", "reachable_length_share"],
+    "scalers": "training-area fit, population std, zero-variance -> 0 and recorded",
+    "missing": "standardized 0 + same-column indicator inside the vector; mask exported",
+    "fusion": "concat(unit(subgroups))/sqrt(k) over observed views"
+  },
+  "W2": {
+    "edge_source": "outputs/infomap_walk_accessibility_2026-11-16/{area}_walk_accessibility.json (B3, frozen)",
+    "w_mean": "B3.weight / (N_a*N_b), all pairs denominator, unreachable contribute zero",
+    "infomap": {"flow_model": "undirected", "two_level": true, "markov_time": 1.0,
+                "num_trials": 1, "version": "infomap==2.16.0"},
+    "leiden": {"partition": "RBConfigurationVertexPartition", "resolution_parameter": 1.0,
+               "n_iterations": -1, "max_comm_size": 0, "initial": "singleton"}
+  },
+  "W3": {
+    "arms": ["W3-CE", "W3-VIC"],
+    "epochs_main": 50,
+    "epochs_extended": 200,
+    "encoder": "Linear->64; 2xGAT 4 heads concat=False; LayerNorm; PReLU; residual",
+    "projector": "64-128-128-64, ReLU x2, no norm",
+    "optimizer": {"Adam": {"lr": 0.0002, "weight_decay": 0.00002}},
+    "mask_rate": 0.2,
+    "vicreg": {"coefficients": [25, 25, 1], "variance_target": 1.0, "epsilon": 1e-4,
+               "variance_dim": "block batch, sample std (B-1)", "pre_norm": false},
+    "ce_control": "symmetric paired CE on unit(z), temperature 1, freshly trained",
+    "streams": "poi generator seed=1000*seed+1, walk=1000*seed+2; identical across arms"
+  },
+  "W4": {
+    "input_dim": 95,
+    "semantic": "90 sqrt(category_share)+EMPTY",
+    "numeric": ["log1p_length_m", "cos_2theta", "sin_2theta", "log1p_poi_per_length"],
+    "mask_rate": 0.3,
+    "replace_rate": 0,
+    "drop_edge_rate": 0,
+    "decoder": "re-mask with 64-d learnable token; 1-layer GAT -> 95",
+    "loss": "0.5*SCE(alpha=2)+0.5*MSE on masked nodes only",
+    "arms": ["W4-STAT", "W4-GNN", "W4-STAT+GNN"],
+    "epochs_main": 50,
+    "epochs_extended": 200
+  },
+  "W5": {
+    "question_version": "merge_pair_v1",
+    "ebm_params": {"max_bins": 16, "max_interaction_bins": 8, "learning_rate": 0.01,
+                   "max_rounds": 500, "max_leaves": 3, "min_samples_leaf": 3,
+                   "validation_size": 0, "outer_bags": 1, "inner_bags": 0,
+                   "early_stopping_rounds": 0, "greedy_ratio": 0, "cyclic_progress": true,
+                   "smoothing_rounds": 0, "interaction_smoothing_rounds": 0,
+                   "reg_alpha": 0, "reg_lambda": 1, "n_jobs": 1},
+    "multicut": {"solver": "scipy.optimize.milp HiGHS", "presolve": true,
+                 "time_limit_seconds_per_component": 120, "mip_rel_gap": 0}
+  },
+  "parameter_provenance": {
+    "existing_baseline": ["seeds 13/29/53", "width 64", "2 layers / 4 heads",
+                          "Adam lr 2e-4 wd 2e-5", "50 epochs", "original CL tree",
+                          "original Welch-t 3-layer-smoothing layer selection"],
+    "paper_or_official": ["VICReg 25/25/1, variance target 1, eps 1e-4",
+                          "GraphMAE SCE alpha=2, mask 0.3, re-mask decoder",
+                          "Infomap standard undirected two-level flow",
+                          "Leiden configuration-model gamma=1"],
+    "project_pilot": ["statistical columns", "equal-weight fusion", "W2 mean weights",
+                      "VICReg graph augmentation / small projector",
+                      "GraphMAE mixed numeric loss", "EBM parameters and interaction pairs",
+                      "200-epoch extension", "120-second multicut budget"]
+  }
+}

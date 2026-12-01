@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PACE · 探索曼哈顿</title>
+<meta name="author" content="Qiwen Bian (University of Pennsylvania)">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.3.1/dist/reveal.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.3.1/dist/theme/white.css">
+<style>
+  :root { --pace: #3f6a43; --pace-light: #74915b; --ink: #24292f; --muted: #6a737d; }
+  .reveal { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif; }
+  .reveal .slides { text-align: left; }
+  .reveal .slides section { width: 92% !important; padding-left: 2% !important; }
+  .reveal h1, .reveal h2, .reveal h3 { font-weight: 700; color: var(--ink); text-transform: none; letter-spacing: 0; }
+  .reveal h2 { font-size: 1.55em; border-bottom: 3px solid var(--pace-light); padding-bottom: .25em; margin-bottom: .5em; }
+  .reveal h3 { font-size: 1.05em; color: var(--pace); }
+  .reveal p, .reveal li { font-size: .78em; line-height: 1.55; color: #33383d; }
+  .reveal ul { margin-left: .6em; }
+  .reveal li { margin: .42em 0; }
+  .reveal li::marker { color: var(--pace-light); }
+  .reveal .kicker { font-size: .62em; color: var(--muted); letter-spacing: .12em; margin-bottom: .8em; }
+  .reveal .accent { color: var(--pace); font-weight: 700; }
+  .reveal .muted { color: var(--muted); font-size: .68em; }
+  .reveal .big { font-size: 1.05em; font-weight: 650; color: var(--ink); line-height: 1.6; }
+  .reveal table { font-size: .72em; border-collapse: collapse; margin: .4em 0; }
+  .reveal th { background: #f0f4ec; color: var(--ink); }
+  .reveal th, .reveal td { border: 1px solid #d8ded2; padding: .32em .7em; text-align: left; }
+  .reveal img.shot { border: 1px solid #cfd6c9; border-radius: 8px; box-shadow: 0 4px 18px rgba(40,60,40,.12); max-height: 78vh; }
+  .reveal .cols { display: flex; gap: 2em; align-items: flex-start; }
+  .reveal .cols > div { flex: 1; }
+  .reveal .title-slide h1 { font-size: 2.4em; color: var(--ink); }
+  .reveal .title-slide .sub { font-size: 1.1em; color: var(--pace); font-weight: 600; margin: .5em 0 1.2em; }
+  .reveal .title-slide .meta { font-size: .7em; color: var(--muted); line-height: 1.9; }
+  .reveal .badge { display: inline-block; background: #eef3ea; color: var(--pace); border-radius: .4em; padding: .1em .6em; font-size: .7em; font-weight: 600; margin-right: .4em; }
+  .reveal .num { color: var(--pace); font-weight: 700; }
+  .reveal .footer-note { position: absolute; bottom: .4em; left: 0; font-size: .55em; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="reveal"><div class="slides">
+
+<!-- 1 · 标题 -->
+<section class="title-slide" id="title-slide" data-transition="slide">
+  <p class="kicker">PACE · PLACE-AWARE CITYWALK EXPLORATION</p>
+  <h1>探索曼哈顿</h1>
+  <p class="sub">推荐的不是店、不是路线，是"值得逛的连续片区"</p>
+  <p class="meta">
+    Qiwen Bian · University of Pennsylvania<br>
+    本地演示：http://127.0.0.1:8795
+  </p>
+  <aside class="notes">开场一句话：今天讲的是一个能跑的曼哈顿片区推荐 demo，以及我们正在为它建立的推荐质量评价。先看问题。</aside>
+</section>
+
+<!-- 2 · 用户的真问题 -->
+<section data-transition="slide">
+  <p class="kicker">01 · 问题</p>
+  <h2>用户问的不是"去哪家店"</h2>
+  <p class="big">"我想随便逛逛，<span class="accent">从哪儿开始、走到哪算一段、40 分钟够不够？</span>"</p>
+  <ul>
+    <li>citywalk 的第一步是<b>选一片地方</b>，不是选一个目的地</li>
+    <li>好逛是一片"逛法"：小店一间挨一间、能一路串下去、中途还有别的可看</li>
+    <li>这个问题要的输出是：<b>范围 + 边界 + 时长</b>——点、线、围栏都给不了</li>
+  </ul>
+  <aside class="notes">需求侧：citywalk 的真实问句。强调输出物是"范围+时长"，为后面"面"的定位铺垫。</aside>
+</section>
+
+<!-- 3 · 现有系统的缺口 -->
+<section data-transition="slide">
+  <p class="kicker">02 · 缺口</p>
+  <h2>现有系统答不了这一问</h2>
+  <table>
+    <tr><th>现有形态</th><th>输出</th><th>为什么不够</th></tr>
+    <tr><td>POI / 商户推荐</td><td>点</td><td>排序店，不管店与店能不能一路走下来</td></tr>
+    <tr><td>路线规划</td><td>线</td><td>命令式的 A→B 序列，恰恰扼杀"随便逛"</td></tr>
+    <tr><td>官方商圈（BID）</td><td>围栏</td><td>为税收与市政划的界，不是为步行体验划的</td></tr>
+  </table>
+  <p>我们对 BID 做过实测审计：<span class="accent">围栏内外的街面差异 ≈ 随机分组</span>；且大量好逛的片区<span class="accent">根本没有官方边界</span>。</p>
+  <aside class="notes">三条现有形态各缺什么；再给两条实测证据：BID 边界无街面结构（画像纯度/边缘一致性审计）、无围栏商圈大量存在。</aside>
+</section>
+
+<!-- 4 · 我们的回答 -->
+<section data-transition="slide">
+  <p class="kicker">03 · 回答</p>
+  <h2>推荐"面"：连通片区 + 参考时长</h2>
+  <img class="shot" src="../outputs/pace_manhattan/area-day.jpg" style="max-height: 62vh">
+  <p class="muted">输入（起点 · 主题 · 时间预算）→ 输出（连通片区边界 · 参考步行时长 · 亮点 · 在营店铺）</p>
+  <aside class="notes">看图讲：绿色片区由街面单元并集构成；右侧给出主题地点数、参考时间、功能混合；亮点斑块是主题最密的小街角。</aside>
+</section>
+
+<!-- 5 · 系统全貌 -->
+<section data-transition="slide">
+  <p class="kicker">04 · 系统</p>
+  <h2>全曼哈顿 · 全本地 · 无 API 依赖</h2>
+  <div class="cols">
+    <div>
+      <ul>
+        <li><span class="num">36,633</span> 段步行路网（NYCWalks 冻结快照）</li>
+        <li><span class="num">5,612</span> 个街面单元（街道围合，非缓冲区/凸包）</li>
+        <li><span class="num">16,045</span> 处主题 POI（OSM，14 类逛法主题）</li>
+        <li><span class="num">96,644</span> 条离线地名/地址检索</li>
+        <li><span class="num">444</span> 个街景人判点（Place Pulse 感知层）</li>
+      </ul>
+    </div>
+    <div>
+      <ul>
+        <li>营业时间：7,837 条 OSM 记录，纽约时区精确解析（跨午夜 / 节假日 / 夏令时跳时拒绝）</li>
+        <li>全程本地运行：无外部地图、无追踪、可导出 GeoJSON</li>
+        <li>研究快照与标注数据保持只读，展示层与科学层完全隔离</li>
+      </ul>
+      <img src="../outputs/pace_manhattan/overview.jpg" style="max-height: 30vh; border:1px solid #cfd6c9; border-radius:8px">
+    </div>
+  </div>
+  <aside class="notes">数据全部来自冻结快照与 OSM 提取；强调边界单元的来历——街道中心线多边形化，不是圆不是凸包。</aside>
+</section>
+
+<!-- 6 · 推荐怎么长出来 -->
+<section data-transition="slide">
+  <p class="kicker">05 · 方法</p>
+  <h2>一片好逛的地方是怎么"长"出来的</h2>
+  <ul>
+    <li><span class="badge">1 起点</span>点击/搜索贴到最近步行道</li>
+    <li><span class="badge">2 候选</span>时间预算内的可达街面进入候选</li>
+    <li><span class="badge">3 生长</span>贪心扩张相邻街面：主题强度 + 主题密度 + 功能熵 + 形状紧凑度，逐米计较"值得走"</li>
+    <li><span class="badge">4 验收</span>真实步行图约束连通；内部步行环线（欧拉回路）≤ 预算才算数</li>
+    <li>门槛：至少 2 个相邻街面 + 有主主题 + ≥3 种其他功能——<b>不是一个"什么都有"的圆</b></li>
+  </ul>
+  <p class="muted">时长口径：往返覆盖环线 ÷ 4.5 km/h（闲逛配速），是保守上界，不含进店停留。</p>
+  <aside class="notes">关键设计：生长在街面单元上，验收在真实步行图上；"值得逛"要求功能混合而非纯密度。</aside>
+</section>
+
+<!-- 7 · 界面能力 -->
+<section data-transition="slide">
+  <p class="kicker">06 · 界面</p>
+  <h2>从"现在出发"到夜间模式</h2>
+  <div class="cols">
+    <div>
+      <ul>
+        <li>预约出发时段：表盘选时，按纽约当地时区过滤"所选时段确定营业"的店</li>
+        <li>夜间模式（18:00–06:00）：只有有营业依据的店显示光晕</li>
+        <li>四种逛法心境（热闹 / 放空 / 边走边拍 / 自在）</li>
+        <li>本地规则行程规划：三风格排顺序、估停留</li>
+      </ul>
+    </div>
+    <div>
+      <img class="shot" src="../outputs/pace_manhattan/area-night.jpg" style="max-height: 44vh">
+      <p class="muted">夜间模式：营业中的店有暖色光晕，营业未知的店如实标注"待确认"</p>
+    </div>
+  </div>
+  <aside class="notes">演示顺序：改起点→换主题→调时间→开参考路线→看夜间。诚实点：不知道的营业状态永远显示待确认，不编造。</aside>
+</section>
+
+<!-- 8 · 诚实的边界 -->
+<section data-transition="slide">
+  <p class="kicker">07 · 边界</p>
+  <h2>哪些是已知的短板</h2>
+  <ul>
+    <li>感知层弱：街景"美感"模型无空间区分力（已退化为常数）；四个心境按钮中两个影响有限（16 组查询仅 2 组变化）——界面已如实披露</li>
+    <li>贪心生长是启发式：预算可行，但<b>不保证全局最优</b></li>
+    <li>OSM 不是全量商户名录；营业时间是历史记录非实时确认</li>
+    <li>最关键的一条：<span class="accent">整套推荐目前只有"自洽检查"，还没有"推荐质量"的独立评价</span> ←</li>
+  </ul>
+  <p class="muted">自洽检查（连通/预算/营业语义/几何有效性）全部通过回归。</p>
+  <aside class="notes">不回避弱点；最后一条直接引出评价设计——这是讲真话的 slide，评审最吃这套。</aside>
+</section>
+
+<!-- 9 · 正在做的评价 -->
+<section data-transition="slide">
+  <p class="kicker">08 · 评价（进行中）</p>
+  <h2>给推荐建一场"防作弊"的考试</h2>
+  <div class="cols">
+    <div>
+      <h3>考卷：独立人判标签</h3>
+      <ul>
+        <li>两位标注员只看街景照片打分"这片适合哪种逛法"（5 类）</li>
+        <li>标注<b>先于系统存在</b>、与推荐输出零接触——算法无法提前"讨好"考题</li>
+        <li>考卷已冻结：<span class="accent">上西区 + 东村 102 块共识</span>（闲逛型 46 · 非商业 14 · 中间类 42）</li>
+        <li>两极一致率 <span class="accent">97%</span>（62 对同极判断）——分歧几乎全在中间三类，两极判据可靠</li>
+      </ul>
+    </div>
+    <div>
+      <h3>对比：三方同卷</h3>
+      <ul>
+        <li>demo（贪心生长）</li>
+        <li>BID 基线（官方围栏整块推）</li>
+        <li>GCN 基线（旧标签学打分 + 同一生长机器）</li>
+      </ul>
+      <p class="muted">训练题与考卷分离：GCN 用旧三区标签，考卷用两新区——学生做过的题不进期末卷。</p>
+    </div>
+  </div>
+  <aside class="notes">评价的核心是防循环：裁判（标注）独立于运动员（算法输入）。查准=片区内"值得逛"街块占比；查全=好街被抓住多少。</aside>
+</section>
+
+<!-- 10 · 已有资产 -->
+<section data-transition="slide">
+  <p class="kicker">09 · 资产</p>
+  <h2>这场考试不是从零开始</h2>
+  <ul>
+    <li><span class="num">929</span> 题四区双标注（SoHo / NoMad / Hudson Yards / Flushing），逐字段一致性报告</li>
+    <li>stroll 两极判别已校准：<span class="accent">闲逛型 85% / 非商业 89%</span>（POI 构成即可判）</li>
+    <li>负结果如实记录：自监督图学习未跑赢统计配方——定位改为"结构发现 + 人判认证"</li>
+    <li>全流程冻结纪律：窗口/输入/标签哈希留档，结果只新增不覆盖</li>
+  </ul>
+  <aside class="notes">强调两件事：标签仪器是现成的、可信的；项目的诚实文化（负结果、审计、冻结）本身是卖点。</aside>
+</section>
+
+<!-- 11 · 下一步 -->
+<section data-transition="slide">
+  <p class="kicker">10 · 下一步</p>
+  <h2>评价跑通之后</h2>
+  <ul>
+    <li>✓ 共识计票完成：102 块考卷已冻结（严格双人 · 剔质检题 · 输入全哈希）</li>
+    <li>固定查询网格：起点 × 主题 × 预算，三方法同卷出报告</li>
+    <li>分项报告三个量：<b>查准 / 查全 / 预算完成率</b>——不合成单一分数</li>
+    <li>若 demo 赢基线：地图数据侧方法成立；若 GCN 赢：人标签值得规模化——<b>两个结果都有价值</b></li>
+  </ul>
+  <p class="muted">之后：走廊型商圈（如杭州中山北路）的跨形态部署叙事。</p>
+  <aside class="notes">时间预算：标注 2×2.5 小时 → 计票一天 → 查询网格与基线数天。跨城市是下一阶段。</aside>
+</section>
+
+<!-- 12 · 结尾 -->
+<section class="title-slide" data-transition="slide">
+  <p class="kicker">PACE</p>
+  <h2 style="border-bottom:none">值得逛的地方，是有边界的</h2>
+  <p class="big">谢谢 · 欢迎现场试用</p>
+  <p class="meta">
+    本地演示：http://127.0.0.1:8795<br>
+    标注（进行中）：http://127.0.0.1:8791<br>
+    方法与限制说明：demo/MANHATTAN_METHOD.md · demo/AREA_DEMO.md
+  </p>
+  <aside class="notes">收尾：现在可以现场打开 demo 演示一次完整查询。</aside>
+</section>
+
+</div></div>
+
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@4.3.1/dist/reveal.js"></script>
+<script>
+  Reveal.initialize({
+    hash: true, slideNumber: 'c/t', transition: 'slide',
+    width: 1280, height: 800, margin: .06,
+    keyboard: true, controls: true, progress: true
+  });
+</script>
+</body>
+</html>

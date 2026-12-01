@@ -1,0 +1,7880 @@
+{
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97802717234194,
+          40.78648325041712
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b002",
+        "heading": 118.5,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9776576752166,
+          40.78697948002832
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b002",
+        "heading": 300.4,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9786712136285,
+          40.785922963211284
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b004",
+        "heading": 263.7,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97959228491933,
+          40.78626789253693
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b004",
+        "heading": 205.7,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97826731813906,
+          40.78641745684567
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b004",
+        "heading": 300.7,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97938993419211,
+          40.786557565088934
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b004",
+        "heading": 29.3,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97875255990797,
+          40.78662643222016
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b004",
+        "heading": 119.3,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97916929176185,
+          40.7868455899503
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b004",
+        "heading": 207.9,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97653920080086,
+          40.78581460570274
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b005",
+        "heading": 28.4,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97632582971409,
+          40.786097818369626
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b005",
+        "heading": 28.8,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97608597350742,
+          40.78632570705767
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b005",
+        "heading": 303.3,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97783735425455,
+          40.7863643171108
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b005",
+        "heading": 201.0,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9771757897747,
+          40.7861128734435
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b005",
+        "heading": 118.9,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97763592979008,
+          40.78663915040524
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b005",
+        "heading": 211.1,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97679229385663,
+          40.78662978014758
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b005",
+        "heading": 298.2,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97741441485556,
+          40.7869223125134
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b005",
+        "heading": 211.7,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98030088094069,
+          40.78574463809984
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b006",
+        "heading": 28.5,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98131010749009,
+          40.78616635974604
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b006",
+        "heading": 215.7,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98078760885522,
+          40.78597313327832
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b006",
+        "heading": 118.4,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98009181653234,
+          40.78602907972816
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b006",
+        "heading": 28.2,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97985442515575,
+          40.7862647170787
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b006",
+        "heading": 300.7,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98117942670629,
+          40.78647413843374
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b006",
+        "heading": 193.5,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98050984141697,
+          40.78653228043123
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b006",
+        "heading": 298.0,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98117297529808,
+          40.786785619336044
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b006",
+        "heading": 283.9,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97849855813826,
+          40.78584698711273
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b007",
+        "heading": 300.1,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97812097718787,
+          40.78635467237093
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b007",
+        "heading": 299.4,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97322932170565,
+          40.78526105325682
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b008",
+        "heading": 38.0,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97301992667124,
+          40.78553793008135
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b008",
+        "heading": 28.7,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97279167050309,
+          40.785761212978635
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b008",
+        "heading": 298.5,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97581443449867,
+          40.78632979673887
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b008",
+        "heading": 216.6,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97449346733728,
+          40.785806662782754
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b008",
+        "heading": 118.3,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97562203336544,
+          40.786616040833
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b008",
+        "heading": 208.1,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97412882960714,
+          40.78633673635494
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b008",
+        "heading": 299.1,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97539658679804,
+          40.78690799830275
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b008",
+        "heading": 213.1,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97917955206955,
+          40.7852708202802
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b009",
+        "heading": 33.4,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98004770812642,
+          40.78563042612362
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b009",
+        "heading": 210.5,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9795972400456,
+          40.785464715151384
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b009",
+        "heading": 298.0,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97896712957625,
+          40.78554958424341
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b009",
+        "heading": 208.5,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97874197867962,
+          40.78578463423529
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b009",
+        "heading": 303.3,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97984860615566,
+          40.7859173949797
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b009",
+        "heading": 28.9,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9792205031218,
+          40.785992793947436
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b009",
+        "heading": 119.0,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97962937778749,
+          40.78620937237764
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b009",
+        "heading": 205.7,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97699503040837,
+          40.785179559159715
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b010",
+        "heading": 32.4,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9767780754155,
+          40.785466343565766
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b010",
+        "heading": 28.5,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97653675664853,
+          40.78570493865453
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b010",
+        "heading": 302.4,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97829355806712,
+          40.785721644931485
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b010",
+        "heading": 215.8,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97762877785672,
+          40.785462719837575
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b010",
+        "heading": 118.5,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97809438086284,
+          40.786003346164634
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b010",
+        "heading": 207.6,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97725327263323,
+          40.786006822581875
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b010",
+        "heading": 298.0,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97788715418781,
+          40.78629986700353
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b010",
+        "heading": 210.4,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98076501400222,
+          40.78510387801239
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b011",
+        "heading": 31.9,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98186994249441,
+          40.785564835700924
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b011",
+        "heading": 224.7,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98129570260238,
+          40.785355308625384
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b011",
+        "heading": 118.7,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98055678117726,
+          40.78538916204494
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b011",
+        "heading": 28.7,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98031522351329,
+          40.785623202298545
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b011",
+        "heading": 305.7,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98162232909996,
+          40.78582779267043
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b011",
+        "heading": 214.8,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98088129320615,
+          40.78587087015731
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b011",
+        "heading": 298.2,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98144365774367,
+          40.786096170325514
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b011",
+        "heading": 306.1,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97897278816771,
+          40.78521661353308
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b012",
+        "heading": 119.2,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97859712784978,
+          40.785714957200256
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b012",
+        "heading": 302.3,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97369888275253,
+          40.78462448053392
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b013",
+        "heading": 36.4,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97349226018649,
+          40.78489610608965
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b013",
+        "heading": 29.1,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97326278831736,
+          40.785117807805804
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b013",
+        "heading": 295.7,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97627643491089,
+          40.7857034075782
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b013",
+        "heading": 203.4,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97496756715329,
+          40.785181476861155
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b013",
+        "heading": 118.7,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97608248218762,
+          40.7859850946645
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b013",
+        "heading": 208.1,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9746130961325,
+          40.78571252409256
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b013",
+        "heading": 298.5,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97587215564721,
+          40.78627070624427
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b013",
+        "heading": 216.6,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97965334866802,
+          40.78463749399711
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b015",
+        "heading": 31.5,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98050872829475,
+          40.78499488899817
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b015",
+        "heading": 214.7,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98006446682264,
+          40.784827902253774
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b015",
+        "heading": 118.1,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9794416088351,
+          40.78491618533564
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b015",
+        "heading": 28.7,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97921740087727,
+          40.78515496592634
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b015",
+        "heading": 296.8,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98031075221022,
+          40.78526898531919
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b015",
+        "heading": 208.2,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97969284255021,
+          40.785367740869965
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b015",
+        "heading": 298.0,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98009698555458,
+          40.78556693579675
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b015",
+        "heading": 210.5,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97746409617295,
+          40.78455024962222
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b016",
+        "heading": 31.3,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97724703850584,
+          40.78482693662713
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b016",
+        "heading": 28.9,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97700485471648,
+          40.78506444926215
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b016",
+        "heading": 300.6,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97876608161222,
+          40.785091156188
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b016",
+        "heading": 216.2,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97809658345341,
+          40.784837006750244
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b016",
+        "heading": 118.4,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9785778908075,
+          40.78536757368949
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b016",
+        "heading": 208.0,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97773027777409,
+          40.78535469852564
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b016",
+        "heading": 297.5,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97835246753039,
+          40.78565952862667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b016",
+        "heading": 215.8,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98125105910927,
+          40.7844450832699
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b017",
+        "heading": 30.4,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9824865433435,
+          40.78496073168945
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b017",
+        "heading": 218.3,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98183385198956,
+          40.784736645469195
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b017",
+        "heading": 118.5,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98102652233062,
+          40.784753263553156
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b017",
+        "heading": 28.7,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98078196380956,
+          40.78498886999968
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b017",
+        "heading": 303.6,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98221729668808,
+          40.78524481150891
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b017",
+        "heading": 216.4,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98140384704968,
+          40.78526054538201
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b017",
+        "heading": 298.3,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98193552957969,
+          40.78551448771596
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b017",
+        "heading": 224.7,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97943984059724,
+          40.78458521045834
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b018",
+        "heading": 119.3,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97906482161947,
+          40.78509248988566
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b018",
+        "heading": 298.3,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9741573434261,
+          40.783988760374115
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b019",
+        "heading": 33.6,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97394554903096,
+          40.78427414758249
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b019",
+        "heading": 207.1,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97372391878156,
+          40.78450448770252
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b019",
+        "heading": 305.1,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97673489442721,
+          40.78506230732799
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b019",
+        "heading": 215.1,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97542772528818,
+          40.78453874244582
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b019",
+        "heading": 298.5,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9765334908767,
+          40.78537082513099
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b019",
+        "heading": 31.1,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9750563819411,
+          40.78507363320769
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b019",
+        "heading": 118.8,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97640443972124,
+          40.78564101521819
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b019",
+        "heading": 302.4,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97792993468966,
+          40.7839078607808
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b021",
+        "heading": 34.3,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97771702284736,
+          40.78419258027515
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b021",
+        "heading": 28.1,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97747373727415,
+          40.78442634488207
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b021",
+        "heading": 300.6,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97924575689767,
+          40.784460512641616
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b021",
+        "heading": 211.9,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97856899750535,
+          40.78420159106495
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b021",
+        "heading": 118.8,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97904674069277,
+          40.78475085639992
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b021",
+        "heading": 208.8,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97819454138642,
+          40.78473016722717
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b021",
+        "heading": 298.8,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9788178672432,
+          40.78503730808346
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b021",
+        "heading": 216.2,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98014746825812,
+          40.78398323889401
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b022",
+        "heading": 32.1,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98099347413681,
+          40.78433347664652
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b022",
+        "heading": 208.0,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9805408978845,
+          40.78419050637665
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b022",
+        "heading": 118.0,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97990686295114,
+          40.78428035234087
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b022",
+        "heading": 29.3,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9796775983244,
+          40.78452688865121
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b022",
+        "heading": 299.4,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98078113490021,
+          40.784636114055466
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b022",
+        "heading": 208.1,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98015988393728,
+          40.784736759916285
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b022",
+        "heading": 297.7,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98056284027416,
+          40.7849354614451
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b022",
+        "heading": 214.7,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98176204094395,
+          40.78373723798221
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b023",
+        "heading": 34.1,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98155224333584,
+          40.78402991266525
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b023",
+        "heading": 28.0,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9813054741049,
+          40.784273268261146
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b023",
+        "heading": 298.0,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98315030281762,
+          40.784325007496534
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b023",
+        "heading": 222.8,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98243272737083,
+          40.78404991105654
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b023",
+        "heading": 119.2,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98289879209426,
+          40.78459150559737
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b023",
+        "heading": 216.1,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98264115192181,
+          40.784829941075785
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b023",
+        "heading": 256.3,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9819915396766,
+          40.78456576136664
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b023",
+        "heading": 299.4,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97461302480981,
+          40.7833516641893
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b024",
+        "heading": 28.3,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9744088209159,
+          40.78362565128053
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b024",
+        "heading": 29.7,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97418362178752,
+          40.78384590865865
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b024",
+        "heading": 295.4,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97720565942367,
+          40.78443411716824
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b024",
+        "heading": 211.8,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97588898241646,
+          40.78390533800373
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b024",
+        "heading": 118.3,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97700460883088,
+          40.78472064766265
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b024",
+        "heading": 208.6,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9755236546257,
+          40.78443930616322
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b024",
+        "heading": 298.8,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97678248749669,
+          40.78501086362945
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b024",
+        "heading": 215.1,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97991475857343,
+          40.78394272595481
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b025",
+        "heading": 120.7,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97952958208295,
+          40.78446340610551
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b025",
+        "heading": 299.4,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97841033342488,
+          40.78325086221267
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b026",
+        "heading": 28.3,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97818382630786,
+          40.7835592400365
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b026",
+        "heading": 208.2,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97794125335858,
+          40.78379015037821
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b026",
+        "heading": 302.0,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97973431023172,
+          40.78380439210487
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b026",
+        "heading": 214.3,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9790379046215,
+          40.783566486207725
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b026",
+        "heading": 298.6,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97951498936396,
+          40.78411304919539
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b026",
+        "heading": 28.7,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97865965959951,
+          40.784103440586016
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b026",
+        "heading": 118.7,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97929197961824,
+          40.78440408923535
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b026",
+        "heading": 211.9,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98067974755328,
+          40.783281121947994
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b027",
+        "heading": 15.9,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98148966295537,
+          40.783619462759006
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b027",
+        "heading": 203.4,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98107292498688,
+          40.78347575043114
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b027",
+        "heading": 118.5,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98045160691262,
+          40.783573621533435
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b027",
+        "heading": 28.1,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98021612435143,
+          40.78381164162936
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b027",
+        "heading": 299.0,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98130589191749,
+          40.783921478054296
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b027",
+        "heading": 28.0,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98068293124338,
+          40.78401201445498
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b027",
+        "heading": 119.7,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98117050435484,
+          40.78421877134657
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b027",
+        "heading": 298.0,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98221469532444,
+          40.783112081063365
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b028",
+        "heading": 29.0,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98201300746632,
+          40.78338897034526
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b028",
+        "heading": 207.8,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98177999127702,
+          40.78362498602553
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b028",
+        "heading": 297.3,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98374341381036,
+          40.7837526616991
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b028",
+        "heading": 224.5,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98296262815475,
+          40.78344445002435
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b028",
+        "heading": 298.7,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98349666513674,
+          40.78401045930853
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b028",
+        "heading": 37.1,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98254210795362,
+          40.78395724305802
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b028",
+        "heading": 118.9,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98321616350812,
+          40.78427095280265
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b028",
+        "heading": 222.8,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97511188536261,
+          40.78271541604562
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b029",
+        "heading": 210.5,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97487632458275,
+          40.7829888334498
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b029",
+        "heading": 29.1,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97469057156226,
+          40.78324121389789
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b029",
+        "heading": 34.2,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97766801167484,
+          40.78379180715324
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b029",
+        "heading": 205.1,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97637336065162,
+          40.78327704033512
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b029",
+        "heading": 118.9,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97746951989942,
+          40.78409262172541
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b029",
+        "heading": 209.9,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97598215778025,
+          40.78379660013208
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b029",
+        "heading": 299.0,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97725244456232,
+          40.784376689729555
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b029",
+        "heading": 211.8,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9804450767769,
+          40.78323093155649
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b030",
+        "heading": 121.0,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98006618811002,
+          40.78373848930734
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b030",
+        "heading": 302.7,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97886832749457,
+          40.782555628294965
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b031",
+        "heading": 85.6,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97855018840806,
+          40.78306924108412
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b031",
+        "heading": 38.6,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98024824361863,
+          40.78310041177997
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b031",
+        "heading": 206.9,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97933220643287,
+          40.78273396445909
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b031",
+        "heading": 94.1,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98006068690577,
+          40.78338815501156
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b031",
+        "heading": 28.1,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9793515118034,
+          40.783453753345256
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b031",
+        "heading": 297.4,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97991948317036,
+          40.78366691327878
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b031",
+        "heading": 302.7,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98099885990877,
+          40.78259535825614
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b032",
+        "heading": 37.2,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98196812899403,
+          40.78300263780558
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b032",
+        "heading": 213.5,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.981474072145,
+          40.78281494583081
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b032",
+        "heading": 298.2,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98085428537088,
+          40.78290251778673
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b032",
+        "heading": 200.6,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9806680759111,
+          40.78315585555471
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b032",
+        "heading": 300.7,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98175707443797,
+          40.78329283089012
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b032",
+        "heading": 31.5,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98112598425749,
+          40.783361674966386
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b032",
+        "heading": 119.5,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98152149423053,
+          40.78356363137097
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b032",
+        "heading": 203.4,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97218595204218,
+          40.78267858619284
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b033",
+        "heading": 210.3,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97406321449863,
+          40.783802374780336
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b033",
+        "heading": 295.4,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97338145146776,
+          40.782847597402586
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b033",
+        "heading": 299.3,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97133223270302,
+          40.782676140935735
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b033",
+        "heading": 120.9,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97438201729742,
+          40.78321833264718
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b033",
+        "heading": 31.4,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97182334001934,
+          40.782129336625246
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b033",
+        "heading": 27.1,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97299886828237,
+          40.78338128465855
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b033",
+        "heading": 298.4,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97158126674442,
+          40.78241996529606
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b033",
+        "heading": 210.7,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97556421888599,
+          40.78205902050161
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b034",
+        "heading": 210.7,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9753323628747,
+          40.78236960896954
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b034",
+        "heading": 26.8,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97510861308038,
+          40.78261222272451
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b034",
+        "heading": 111.9,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97815298608477,
+          40.78313540734521
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b034",
+        "heading": 211.4,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97682518299918,
+          40.782627739493144
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b034",
+        "heading": 118.3,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97644592913527,
+          40.783173422755205
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b034",
+        "heading": 299.2,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9779484652159,
+          40.783450520725275
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b034",
+        "heading": 207.4,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97773393894316,
+          40.78371444061301
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b034",
+        "heading": 271.9,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9808004407574,
+          40.78253650602859
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b035",
+        "heading": 120.7,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98052633110045,
+          40.783088239839735
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b035",
+        "heading": 302.1,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97938567935428,
+          40.78192061288009
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b036",
+        "heading": 34.3,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98059187858323,
+          40.78241895896845
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b036",
+        "heading": 191.6,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9799763957705,
+          40.7821838855786
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b036",
+        "heading": 118.3,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97917924348987,
+          40.78220039294302
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b036",
+        "heading": 28.2,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97893120295416,
+          40.78243077483933
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b036",
+        "heading": 302.0,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98045390391641,
+          40.78271511247539
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b036",
+        "heading": 200.1,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97965597801834,
+          40.78274016364505
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b036",
+        "heading": 297.7,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98029353440069,
+          40.783032502802655
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b036",
+        "heading": 206.9,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98126261024976,
+          40.781873796009315
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b037",
+        "heading": 16.6,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98243672795894,
+          40.78236183385872
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b037",
+        "heading": 209.4,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98183857970896,
+          40.782133451039826
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b037",
+        "heading": 118.3,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98113828279459,
+          40.78219500992763
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b037",
+        "heading": 14.7,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98100159679784,
+          40.78246349506279
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b037",
+        "heading": 305.9,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98223801179317,
+          40.78264414125748
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b037",
+        "heading": 208.2,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98154860307731,
+          40.782707281071225
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b037",
+        "heading": 298.3,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98212134503717,
+          40.78293134525453
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b037",
+        "heading": 296.3,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97607711326565,
+          40.78134650215969
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b038",
+        "heading": 217.4,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9758588399116,
+          40.781632409345804
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b038",
+        "heading": 27.6,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97563118986564,
+          40.78187924207314
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b038",
+        "heading": 119.5,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97866457302034,
+          40.782429248967844
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b038",
+        "heading": 213.2,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97735119246902,
+          40.78190110413469
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b038",
+        "heading": 118.8,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97846188611031,
+          40.78273208162044
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b038",
+        "heading": 209.4,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97697910553178,
+          40.78245119656229
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b038",
+        "heading": 298.7,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97833999887109,
+          40.783014802089326
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b038",
+        "heading": 303.2,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9810572018165,
+          40.78182289851252
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b039",
+        "heading": 118.5,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98085551365239,
+          40.78239945788033
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b039",
+        "heading": 300.0,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97985662473087,
+          40.781271498704974
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b041",
+        "heading": 32.3,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98083563925354,
+          40.78168928241914
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b041",
+        "heading": 196.7,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98032900563868,
+          40.781504878298016
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b041",
+        "heading": 118.8,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97964139335863,
+          40.7815627788998
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b041",
+        "heading": 28.9,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97939149748996,
+          40.78179418968126
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b041",
+        "heading": 301.9,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9807303802995,
+          40.78201164863793
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b041",
+        "heading": 194.6,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98003520780779,
+          40.78206923461538
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b041",
+        "heading": 298.3,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98061026631657,
+          40.78235080174149
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b041",
+        "heading": 191.6,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98150540339435,
+          40.78113594927589
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b042",
+        "heading": 16.1,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9813957258809,
+          40.781459901946036
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b042",
+        "heading": 14.9,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98125481400548,
+          40.781719526888665
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b042",
+        "heading": 296.1,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98288845402953,
+          40.78172421868773
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b042",
+        "heading": 213.6,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98218319724731,
+          40.781456111485674
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b042",
+        "heading": 118.2,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98269223246163,
+          40.78201338745424
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b042",
+        "heading": 209.0,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98190858811887,
+          40.78202664173134
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b042",
+        "heading": 297.5,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9825906071517,
+          40.782281364331965
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b042",
+        "heading": 298.9,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97653323691098,
+          40.78072201288499
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b043",
+        "heading": 40.4,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97632145498108,
+          40.781003208113404
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b043",
+        "heading": 27.1,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9760994000716,
+          40.78124307978271
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b043",
+        "heading": 122.1,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97911038904988,
+          40.781800064755096
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b043",
+        "heading": 221.9,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97780325581496,
+          40.781266211824374
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b043",
+        "heading": 118.7,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97893134717721,
+          40.782083485858024
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b043",
+        "heading": 26.9,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97744628626246,
+          40.78181060836346
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b043",
+        "heading": 298.6,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97871265632465,
+          40.78237351770541
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b043",
+        "heading": 213.2,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98129645102304,
+          40.781095726034934
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b044",
+        "heading": 119.2,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98111193036121,
+          40.78166625892801
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b044",
+        "heading": 296.1,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97489771600655,
+          40.781676972091056
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b045",
+        "heading": 263.7,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9718807773521,
+          40.78193283901461
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b045",
+        "heading": 306.8,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.973661634721,
+          40.77957303212011
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b045",
+        "heading": 28.9,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97625237242215,
+          40.780661235478405
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b045",
+        "heading": 205.4,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97383525711989,
+          40.78279553010476
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b045",
+        "heading": 119.0,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97275104388928,
+          40.780739897782
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b045",
+        "heading": 123.8,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9749177876442,
+          40.780173238945714
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b045",
+        "heading": 118.9,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9730323703092,
+          40.78187371549477
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b045",
+        "heading": 125.4,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98030939752476,
+          40.78064195607439
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b046",
+        "heading": 28.4,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98108908514116,
+          40.78097337969065
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b046",
+        "heading": 192.8,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98068542593127,
+          40.78083231854182
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b046",
+        "heading": 118.8,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98009979287446,
+          40.78092902717115
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b046",
+        "heading": 28.1,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97986222236554,
+          40.78115639571459
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b046",
+        "heading": 305.6,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9809812865851,
+          40.78129614016938
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b046",
+        "heading": 14.9,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98039873841674,
+          40.781395082968196
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b046",
+        "heading": 298.6,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98086179499597,
+          40.781623183182376
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b046",
+        "heading": 196.7,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9817176761846,
+          40.780406237614244
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b047",
+        "heading": 18.1,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9816195667185,
+          40.780725130176045
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b047",
+        "heading": 12.6,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9814920019713,
+          40.78099642315267
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b047",
+        "heading": 296.6,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9833502796894,
+          40.7810864956339
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b047",
+        "heading": 213.1,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98251880622193,
+          40.780767124068035
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b047",
+        "heading": 118.5,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98315855178075,
+          40.78137575632618
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b047",
+        "heading": 209.0,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98226089012377,
+          40.78134885174027
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b047",
+        "heading": 297.4,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9830544996849,
+          40.781643517352215
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b047",
+        "heading": 299.7,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97701208538051,
+          40.78008205331616
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b049",
+        "heading": 37.2,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97679394330598,
+          40.78037009728441
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b049",
+        "heading": 26.9,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97657233485164,
+          40.78060167716648
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b049",
+        "heading": 299.5,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97959679379457,
+          40.78115714037769
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b049",
+        "heading": 212.4,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97827874555773,
+          40.780639829650674
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b049",
+        "heading": 118.5,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9793948068377,
+          40.78146358849298
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b049",
+        "heading": 208.8,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97792342475412,
+          40.78118434121316
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b049",
+        "heading": 298.7,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97917297217293,
+          40.7817471508869
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b049",
+        "heading": 221.9,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98150944667421,
+          40.78035391145062
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b050",
+        "heading": 119.4,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98134318491506,
+          40.780939753412184
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b050",
+        "heading": 296.6,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98077831582634,
+          40.78000753883224
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b051",
+        "heading": 28.7,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9812964580645,
+          40.7802285636226
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b051",
+        "heading": 191.5,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98055963170567,
+          40.780282804936896
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b051",
+        "heading": 29.5,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9803190532647,
+          40.78051781083996
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b051",
+        "heading": 300.4,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9812102993607,
+          40.780559168764604
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b051",
+        "heading": 191.8,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98075160375873,
+          40.78069992152956
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b051",
+        "heading": 298.7,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98111125510462,
+          40.78089916531364
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b051",
+        "heading": 192.8,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98193440972983,
+          40.77967089342274
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b052",
+        "heading": 196.4,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98183530575312,
+          40.77998974336212
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b052",
+        "heading": 12.9,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98170410897954,
+          40.780253552895346
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b052",
+        "heading": 297.2,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98381032090037,
+          40.7804522558707
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b052",
+        "heading": 215.0,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9828580404939,
+          40.78008080830828
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b052",
+        "heading": 118.3,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9836152967262,
+          40.78074216198665
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b052",
+        "heading": 207.9,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9825920445393,
+          40.78065275765329
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b052",
+        "heading": 299.0,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98339615644997,
+          40.78103302099749
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b052",
+        "heading": 213.1,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97748344511974,
+          40.779438443409404
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b053",
+        "heading": 26.4,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9772777112282,
+          40.77971077457575
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b053",
+        "heading": 210.1,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97702475473653,
+          40.77994368718896
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b053",
+        "heading": 294.1,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98004263386501,
+          40.78052279320466
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b053",
+        "heading": 216.9,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97874564428228,
+          40.7800014425552
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b053",
+        "heading": 299.3,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9798628056558,
+          40.78080416527089
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b053",
+        "heading": 26.8,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97838501788327,
+          40.78054548809211
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b053",
+        "heading": 118.2,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97965035407913,
+          40.781092915699965
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b053",
+        "heading": 212.4,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98171119166017,
+          40.77960421457547
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b054",
+        "heading": 301.0,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98155251812535,
+          40.78019429160786
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b054",
+        "heading": 297.2,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9812414048694,
+          40.77937179709964
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b055",
+        "heading": 20.7,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9815496789407,
+          40.77953679445524
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b055",
+        "heading": 298.5,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98103681422127,
+          40.77965700428323
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b055",
+        "heading": 209.5,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98077808394193,
+          40.77988187064099
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b055",
+        "heading": 298.8,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98141512557723,
+          40.77981085391916
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b055",
+        "heading": 11.6,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98108323640919,
+          40.780021195312955
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b055",
+        "heading": 119.0,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98138822540237,
+          40.780130064573626
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b055",
+        "heading": 293.9,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97417012472341,
+          40.77888828340999
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b056",
+        "heading": 217.4,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97395093367996,
+          40.7791591473272
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b056",
+        "heading": 209.1,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97372198696581,
+          40.77940004787284
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b056",
+        "heading": 291.8,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97674706785482,
+          40.77996112820974
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b056",
+        "heading": 212.3,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97544026809466,
+          40.77943402727943
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b056",
+        "heading": 298.6,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97655100277505,
+          40.780266739597224
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b056",
+        "heading": 28.7,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97505783115813,
+          40.77996875932253
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b056",
+        "heading": 119.5,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97642381736196,
+          40.780550214666945
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b056",
+        "heading": 294.5,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97792855464083,
+          40.77881536274988
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b057",
+        "heading": 30.4,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97772531508772,
+          40.77908752031923
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b057",
+        "heading": 30.5,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97748897942614,
+          40.77930790462546
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b057",
+        "heading": 293.1,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98051842185879,
+          40.779891417316854
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b057",
+        "heading": 211.5,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97920475486752,
+          40.779368601003945
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b057",
+        "heading": 118.5,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98031703166579,
+          40.78018851036572
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b057",
+        "heading": 30.0,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97883032166366,
+          40.77990618193523
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b057",
+        "heading": 298.5,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98019494412384,
+          40.78046249380378
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b057",
+        "heading": 300.4,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98172626741706,
+          40.7787061316788
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b058",
+        "heading": 17.4,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9819961662501,
+          40.77889087378251
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b058",
+        "heading": 114.3,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98148041634319,
+          40.779011785195834
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b058",
+        "heading": 209.1,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98123254454669,
+          40.779237949226356
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b058",
+        "heading": 302.7,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98151970834112,
+          40.77940836579819
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b058",
+        "heading": 12.7,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97462464771702,
+          40.778248357094824
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b059",
+        "heading": 215.1,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97441316045479,
+          40.7785351098602
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b059",
+        "heading": 26.4,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97418992739767,
+          40.77877702416491
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b059",
+        "heading": 123.1,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97720010826457,
+          40.77932545964947
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b059",
+        "heading": 217.2,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97589121764568,
+          40.77880091386543
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b059",
+        "heading": 118.6,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97700422568535,
+          40.77962662703119
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b059",
+        "heading": 29.3,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97553386216624,
+          40.77934694792601
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b059",
+        "heading": 298.6,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97689227519476,
+          40.77989865990533
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b059",
+        "heading": 294.1,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97839384593927,
+          40.778183616082146
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b060",
+        "heading": 36.0,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97818518448092,
+          40.77845700345907
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b060",
+        "heading": 29.1,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97795692169439,
+          40.77868362987776
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b060",
+        "heading": 293.9,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98097809648212,
+          40.779272404297984
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b060",
+        "heading": 208.4,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97967280961716,
+          40.778733743953126
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b060",
+        "heading": 119.0,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98077303250741,
+          40.779555999630304
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b060",
+        "heading": 209.1,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97928496480462,
+          40.77926761544195
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b060",
+        "heading": 299.3,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98064904180532,
+          40.779827840991494
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b060",
+        "heading": 298.8,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9750878714479,
+          40.77761372699709
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b061",
+        "heading": 214.0,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97488351814002,
+          40.7779021647341
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b061",
+        "heading": 27.7,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97464507361192,
+          40.77813760414752
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b061",
+        "heading": 122.7,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97765840868266,
+          40.77868885591164
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b061",
+        "heading": 216.3,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97635509543277,
+          40.77816341808788
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b061",
+        "heading": 118.6,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97746618682964,
+          40.7789919718547
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b061",
+        "heading": 209.0,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97599081568295,
+          40.778711607057986
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b061",
+        "heading": 298.7,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9773646790594,
+          40.77926766428327
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b061",
+        "heading": 293.1,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98210268565077,
+          40.777956747743914
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b062",
+        "heading": 348.2,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98195188070183,
+          40.778272988550384
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b062",
+        "heading": 23.9,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98173661804529,
+          40.778522336241906
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b062",
+        "heading": 304.4,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98202954213534,
+          40.77864566738467
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b062",
+        "heading": 288.6,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97887575032647,
+          40.777515045988494
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b063",
+        "heading": 29.8,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97864656047858,
+          40.77782477075515
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b063",
+        "heading": 27.5,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97841849526705,
+          40.77806091386427
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b063",
+        "heading": 299.0,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98144854170596,
+          40.778590109165314
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b063",
+        "heading": 213.9,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98012612151038,
+          40.778089763538695
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b063",
+        "heading": 118.6,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98124765305869,
+          40.77889748017979
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b063",
+        "heading": 206.9,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97976717799715,
+          40.77863609844084
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b063",
+        "heading": 298.4,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9811168339765,
+          40.779181438227745
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b063",
+        "heading": 302.7,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9820907885766,
+          40.777913419704134
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b064",
+        "heading": 348.2,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98217015520974,
+          40.77784235589036
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b066",
+        "heading": 296.2,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97555773705571,
+          40.77697704159456
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b067",
+        "heading": 220.0,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97534533726487,
+          40.777266953311695
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b067",
+        "heading": 27.9,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97510354151194,
+          40.7775040853643
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b067",
+        "heading": 123.0,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97812913523501,
+          40.77805614892671
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b067",
+        "heading": 213.6,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.976822683939,
+          40.777531772916184
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b067",
+        "heading": 118.7,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9779281248211,
+          40.77836659719117
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b067",
+        "heading": 210.0,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9764479231626,
+          40.77807063116215
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b067",
+        "heading": 298.8,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97782140924744,
+          40.77863805195196
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b067",
+        "heading": 293.9,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97937633553113,
+          40.77680610921292
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b069",
+        "heading": 37.1,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97916904221496,
+          40.77709454720524
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b069",
+        "heading": 26.0,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97899776049277,
+          40.77736473633668
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b069",
+        "heading": 234.6,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98183542267975,
+          40.77784034584487
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b069",
+        "heading": 182.7,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98059894527991,
+          40.77733789804843
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b069",
+        "heading": 118.8,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98176155108543,
+          40.77818398402278
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b069",
+        "heading": 18.8,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98029091542077,
+          40.777911385537884
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b069",
+        "heading": 299.0,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.981631698396,
+          40.77846771041215
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b069",
+        "heading": 304.4,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98207376689578,
+          40.77717794635593
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b070",
+        "heading": 119.3,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98216064024417,
+          40.77763420918492
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b070",
+        "heading": 62.8,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98207476552393,
+          40.77785506506662
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b070",
+        "heading": 348.2,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9823260729498,
+          40.77723127063905
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b071",
+        "heading": 1.3,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98229727022004,
+          40.77750686159032
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b071",
+        "heading": 9.9,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97705351620264,
+          40.77679934466997
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b072",
+        "heading": 298.2,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97816994949713,
+          40.77800939583324
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b072",
+        "heading": 213.6,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9755793582467,
+          40.776849761977175
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b072",
+        "heading": 113.9,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97788961166339,
+          40.77714688809907
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b072",
+        "heading": 299.1,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9769187647207,
+          40.77743819258978
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b072",
+        "heading": 299.1,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97604503627048,
+          40.776316244137746
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b072",
+        "heading": 33.0,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97863290772533,
+          40.77740654998432
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b072",
+        "heading": 206.7,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97647053471367,
+          40.77655686918613
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b072",
+        "heading": 299.2,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97984216666256,
+          40.776185664826556
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b073",
+        "heading": 33.4,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97963753244443,
+          40.776455658307796
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b073",
+        "heading": 29.5,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97940558633594,
+          40.77667870981611
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b073",
+        "heading": 294.7,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98187696681342,
+          40.77704664552988
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b073",
+        "heading": 183.4,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9808604384538,
+          40.776625060208914
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b073",
+        "heading": 119.3,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98185998268326,
+          40.77739656285675
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b073",
+        "heading": 182.8,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9806447429909,
+          40.77722064653063
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b073",
+        "heading": 298.3,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98183786936792,
+          40.77771719516788
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b073",
+        "heading": 171.2,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98235743297172,
+          40.776437781091715
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b074",
+        "heading": 4.2,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98288854890521,
+          40.776642622641525
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b074",
+        "heading": 210.4,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98234141875534,
+          40.77672777904888
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b074",
+        "heading": 358.5,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98271280553742,
+          40.776901486245976
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b074",
+        "heading": 29.5,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98233150329268,
+          40.77702678558968
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b074",
+        "heading": 191.7,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98257020538762,
+          40.77719528965034
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b074",
+        "heading": 303.6,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9821353329216,
+          40.77636269496181
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b075",
+        "heading": 123.2,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9821141849236,
+          40.777004714086495
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b075",
+        "heading": 301.2,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97654940658411,
+          40.775616879019
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b076",
+        "heading": 209.3,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97633578325127,
+          40.77590597929539
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b076",
+        "heading": 207.5,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97610476646605,
+          40.77614515059938
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b076",
+        "heading": 296.8,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97913325071357,
+          40.77669199663583
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b076",
+        "heading": 217.8,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97782075145363,
+          40.77617178295173
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b076",
+        "heading": 298.5,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97892900270251,
+          40.776997026833364
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b076",
+        "heading": 29.7,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97745245854219,
+          40.7767137354531
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b076",
+        "heading": 118.7,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97880673702542,
+          40.77728028794604
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b076",
+        "heading": 304.6,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98029696474654,
+          40.775553900940544
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b077",
+        "heading": 36.5,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98008342566725,
+          40.7758365998704
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b077",
+        "heading": 27.4,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97986013019964,
+          40.77606984963782
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b077",
+        "heading": 304.1,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98109282826346,
+          40.77590480889665
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b077",
+        "heading": 118.2,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98192551477894,
+          40.77624030185816
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b077",
+        "heading": 176.0,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98190012095164,
+          40.77657498161359
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b077",
+        "heading": 181.6,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98090174862425,
+          40.77651399023782
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b077",
+        "heading": 298.1,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98188444807789,
+          40.77695080173342
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b077",
+        "heading": 183.4,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98238672353474,
+          40.77562717278276
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b078",
+        "heading": 357.8,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98334683790358,
+          40.77601753562199
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b078",
+        "heading": 210.1,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9828634363974,
+          40.775849005974926
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b078",
+        "heading": 298.0,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98237564537814,
+          40.77598461881775
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b078",
+        "heading": 182.0,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98229724944495,
+          40.77627240585373
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b078",
+        "heading": 300.8,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98314270465107,
+          40.77629790389726
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b078",
+        "heading": 28.8,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98266204553107,
+          40.77643301272189
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b078",
+        "heading": 118.8,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98302031966017,
+          40.77657197614536
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b078",
+        "heading": 293.7,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9821602883928,
+          40.77557289190668
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b079",
+        "heading": 118.9,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98213459492946,
+          40.77619854978241
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b079",
+        "heading": 300.8,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97703144861714,
+          40.77499433152343
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b080",
+        "heading": 195.4,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97680851277232,
+          40.77526091813567
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b080",
+        "heading": 29.2,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97657706549737,
+          40.775482258394774
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b080",
+        "heading": 116.2,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97959690112728,
+          40.776066919027926
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b080",
+        "heading": 211.2,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97830471375651,
+          40.775546870890956
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b080",
+        "heading": 118.7,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97940295680186,
+          40.77635088258064
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b080",
+        "heading": 207.9,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97791054609922,
+          40.7760662445757
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b080",
+        "heading": 299.4,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97928421929873,
+          40.776636154169694
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b080",
+        "heading": 294.7,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98076074656132,
+          40.77492959124308
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b081",
+        "heading": 32.5,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98054898941659,
+          40.775212910051685
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b081",
+        "heading": 28.1,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98031579134918,
+          40.77544603601851
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b081",
+        "heading": 301.8,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9819487448817,
+          40.77544287909903
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b081",
+        "heading": 182.3,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98135404443813,
+          40.77520310323834
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b081",
+        "heading": 119.8,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98193338741423,
+          40.775793158646024
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b081",
+        "heading": 182.4,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98114374813089,
+          40.77578773797808
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b081",
+        "heading": 298.2,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98191751224451,
+          40.77615365875367
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b081",
+        "heading": 176.0,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98325223911752,
+          40.7755254143329
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b082",
+        "heading": 208.3,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98242640351606,
+          40.77480980182679
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b082",
+        "heading": 13.0,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98233436831039,
+          40.77547043393844
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b082",
+        "heading": 300.3,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98293447391862,
+          40.775048649775655
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b082",
+        "heading": 297.3,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98380568335634,
+          40.7753890948089
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b082",
+        "heading": 201.9,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98344813434912,
+          40.77588319036907
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b082",
+        "heading": 209.2,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98273325395463,
+          40.77564388127466
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b082",
+        "heading": 119.4,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9824154852866,
+          40.7751842397357
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b082",
+        "heading": 181.6,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97746457108093,
+          40.77436734739788
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b084",
+        "heading": 212.9,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97725846871158,
+          40.77463445559664
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b084",
+        "heading": 30.1,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97702746961741,
+          40.774856704063254
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b084",
+        "heading": 117.2,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98003922357448,
+          40.7754390012269
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b084",
+        "heading": 217.4,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97873137195789,
+          40.77491895158715
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b084",
+        "heading": 118.6,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97984932944848,
+          40.77573130355784
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b084",
+        "heading": 209.1,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97836180593265,
+          40.77544419675945
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b084",
+        "heading": 299.1,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97964123698067,
+          40.77601125824995
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b084",
+        "heading": 211.2,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98219887795253,
+          40.77475600311481
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b085",
+        "heading": 120.4,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98216862908322,
+          40.77539676880836
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b085",
+        "heading": 300.3,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98121676671303,
+          40.77430388253587
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b086",
+        "heading": 28.0,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98196805474575,
+          40.77461804231229
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b086",
+        "heading": 183.7,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98158228025721,
+          40.774486729716315
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b086",
+        "heading": 298.6,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98101541935048,
+          40.77458733804842
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b086",
+        "heading": 208.4,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98077520281348,
+          40.77481807354912
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b086",
+        "heading": 297.7,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98195687943429,
+          40.77497381321437
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b086",
+        "heading": 1.9,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98138476360407,
+          40.77507624393312
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b086",
+        "heading": 118.3,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98194633382734,
+          40.77530636314992
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b086",
+        "heading": 152.8,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97792824646666,
+          40.77373903054375
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b087",
+        "heading": 217.9,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97771731997693,
+          40.77401080974818
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b087",
+        "heading": 29.6,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97748214871507,
+          40.774234591587714
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b087",
+        "heading": 116.3,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98049964834038,
+          40.774809334582336
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b087",
+        "heading": 215.6,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97919318116234,
+          40.77428537112059
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b087",
+        "heading": 118.4,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98031803903527,
+          40.775095932251304
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b087",
+        "heading": 27.3,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97882857538148,
+          40.77482524306353
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b087",
+        "heading": 298.6,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98009249887883,
+          40.775386013160684
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b087",
+        "heading": 217.4,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9822227305562,
+          40.7739476047826
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b088",
+        "heading": 118.9,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98219780843198,
+          40.77459317292176
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b088",
+        "heading": 297.0,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98167380607484,
+          40.773680744327436
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b089",
+        "heading": 27.2,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98200311361603,
+          40.77382289262461
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b089",
+        "heading": 181.9,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98146867197414,
+          40.77395925935966
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b089",
+        "heading": 29.4,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98122876816392,
+          40.77419149357745
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b089",
+        "heading": 299.9,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98199049305327,
+          40.77417098382234
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b089",
+        "heading": 181.5,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98162761768901,
+          40.77436619826981
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b089",
+        "heading": 297.2,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98197511141399,
+          40.7745357910468
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b089",
+        "heading": 183.7,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97830090652356,
+          40.773119042338394
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b090",
+        "heading": 114.6,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97816483754019,
+          40.77339294087852
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b090",
+        "heading": 26.9,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97794302811296,
+          40.773629998146234
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b090",
+        "heading": 121.6,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9809578075369,
+          40.774187139308395
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b090",
+        "heading": 220.9,
+        "point_index": 3
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97966774709653,
+          40.77367352364216
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b090",
+        "heading": 119.0,
+        "point_index": 4
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98075924282735,
+          40.77449326034245
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b090",
+        "heading": 209.8,
+        "point_index": 5
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.97928791260523,
+          40.774200803690086
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b090",
+        "heading": 298.9,
+        "point_index": 6
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98054357249939,
+          40.77476266850066
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b090",
+        "heading": 215.6,
+        "point_index": 7
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98221388664888,
+          40.77314582500679
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b091",
+        "heading": 97.3,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98221617058229,
+          40.773771757575005
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b091",
+        "heading": 295.7,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98197427318533,
+          40.77314722430614
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b092",
+        "heading": 148.3,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.9818442174773,
+          40.77343389171559
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b092",
+        "heading": 31.4,
+        "point_index": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98200624520038,
+          40.77375170161071
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b092",
+        "heading": 181.9,
+        "point_index": 2
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98209974371494,
+          40.772918243893955
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b095",
+        "heading": 122.5,
+        "point_index": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -73.98221821370635,
+          40.772879240446414
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "block_id": "b096",
+        "heading": 46.0,
+        "point_index": 0
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

@@ -1,0 +1,91 @@
+<div id="soho-w5-boundary-map">
+  <style>
+    #soho-w5-boundary-map{color:var(--foreground)}
+    #soho-w5-boundary-map .heading{margin-bottom:calc(var(--font-size-base)*.5)}
+    #soho-w5-boundary-map .legend{display:flex;flex-wrap:wrap;gap:calc(var(--font-size-base)*.85);margin:calc(var(--font-size-base)*.5) 0}
+    #soho-w5-boundary-map .map{display:block;width:100%;overflow:hidden}
+    #soho-w5-boundary-map .detail{margin-top:calc(var(--font-size-base)*.5);min-height:calc(var(--font-size-base)*2.5)}
+    #soho-w5-boundary-map .merge{color:var(--green)}
+    #soho-w5-boundary-map .separate{color:var(--red)}
+    #soho-w5-boundary-map .both_reasonable{color:var(--orange)}
+    #soho-w5-boundary-map .insufficient_evidence{color:var(--muted-foreground)}
+    #soho-w5-boundary-map .road-label{fill:var(--muted-foreground);stroke:var(--background);paint-order:stroke;stroke-width:3;pointer-events:none}
+    #soho-w5-boundary-map .answer-label{font-weight:500;stroke:var(--background);paint-order:stroke;stroke-width:4}
+    #soho-w5-boundary-map .source{margin-top:calc(var(--font-size-base)*.5)}
+  </style>
+  <h3 class="heading">你的 SoHo 局部边界判断</h3>
+  <div class="viz-controls"><label class="form-label">查看题目 <select class="form-select" data-role="question"><option value="all">全部 20 题</option></select></label></div>
+  <div class="legend text-small"><span class="merge">✓ 应连接 · 9</span><span class="separate">× 应分开 · 8</span><span class="both_reasonable">◇ 两种都合理 · 2</span><span class="insufficient_evidence">? 无法判断 · 1</span></div>
+  <svg class="map" role="img" aria-label="SoHo 街道图及 20 道标注题。标记指向两条待比较路段的连接点，不代表闭合片区。"></svg>
+  <div class="detail" aria-live="polite" data-role="detail"></div>
+  <div class="source text-small text-muted">底图：项目冻结的 OSM 路段与 block 几何；答案：001。编号对应原题，空白处尚无判断。</div>
+  <script type="application/json" data-role="data">__MAP_DATA__</script>
+  <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+  <script>
+  (()=>{
+    const root=document.getElementById('soho-w5-boundary-map');
+    const data=JSON.parse(root.querySelector('[data-role=data]').textContent);
+    const selector=root.querySelector('[data-role=question]'),svg=root.querySelector('.map'),detail=root.querySelector('[data-role=detail]');
+    const ns='http://www.w3.org/2000/svg';
+    const streets=Object.fromEntries(data.streets.map(s=>[s.id,s]));
+    const labels={merge:'应连接',separate:'应分开',both_reasonable:'两种都合理',insufficient_evidence:'无法判断'};
+    const symbols={merge:'✓',separate:'×',both_reasonable:'◇',insufficient_evidence:'?'};
+    const colors={merge:'var(--green)',separate:'var(--red)',both_reasonable:'var(--orange)',insufficient_evidence:'var(--muted-foreground)'};
+    for(const q of data.questions){const option=document.createElement('option');option.value=String(q.number);option.textContent=`Q${q.number} · ${labels[q.value]} · ${q.street_ids.map(s=>streets[s].name).join(' / ')}`;selector.append(option)}
+    let selected=null;
+    function node(tag,attrs={},text){const element=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))element.setAttribute(k,v);if(text!=null)element.textContent=text;return element}
+    function coordsPath(coords,projection){return coords.map((c,i)=>{const p=projection(c);return `${i?'L':'M'}${p[0].toFixed(2)},${p[1].toFixed(2)}`}).join(' ')}
+    function middle(coords){const lengths=coords.slice(1).map((p,i)=>Math.hypot(p[0]-coords[i][0],p[1]-coords[i][1])),half=lengths.reduce((a,b)=>a+b,0)/2;let distance=0;for(let i=0;i<lengths.length;i++){if(distance+lengths[i]>=half){const f=lengths[i]?(half-distance)/lengths[i]:0;return [coords[i][0]+f*(coords[i+1][0]-coords[i][0]),coords[i][1]+f*(coords[i+1][1]-coords[i][1])]}distance+=lengths[i]}return coords[0]}
+    function applyState(state){const value=state?.privateContent?.question;selected=Number.isInteger(value)&&data.questions.some(q=>q.number===value)?value:null;selector.value=selected==null?'all':String(selected);draw()}
+    function choose(value){selected=value==='all'?null:Number(value);selector.value=selected==null?'all':String(selected);draw();const q=data.questions.find(q=>q.number===selected);window.openai?.setWidgetState?.({modelContent:q?{question:q.number,street_ids:q.street_ids,answer:q.value}:null,privateContent:{question:selected}})?.catch(()=>{})}
+    function draw(){
+      const width=Math.max(280,Math.round(root.getBoundingClientRect().width||700)),height=Math.round(Math.min(680,Math.max(440,width*.95)));
+      svg.setAttribute('viewBox',`0 0 ${width} ${height}`);svg.setAttribute('height',String(height));svg.replaceChildren();
+      if(!window.d3){detail.textContent='底图组件未能加载。';return}
+      const q=data.questions.find(q=>q.number===selected);
+      const basis=q?data.streets.filter(s=>q.street_ids.includes(s.id)):data.streets;
+      const geometry={type:'FeatureCollection',features:basis.map(s=>({type:'Feature',geometry:{type:'LineString',coordinates:s.coords},properties:{}}))};
+      const projection=d3.geoMercator().fitExtent([[width*.12,height*.13],[width*.88,height*.87]],geometry);
+      // Fit a modest context around each selected pair rather than the entire
+      // city. Uniform scale adjustment preserves the geographic aspect ratio.
+      if(q)projection.scale(projection.scale()*.78);
+      const defs=node('defs'),clip=node('clipPath',{id:'soho-w5-map-clip'});clip.append(node('rect',{x:0,y:0,width,height}));defs.append(clip);svg.append(defs);
+      const map=node('g',{'clip-path':'url(#soho-w5-map-clip)'});svg.append(map);
+      for(const coords of data.blocks)map.append(node('path',{d:coordsPath(coords,projection)+' Z',fill:'var(--muted)','fill-opacity':'.45',stroke:'var(--border)','stroke-width':'.6'}));
+      for(const s of data.streets)map.append(node('path',{d:coordsPath(s.coords,projection),fill:'none',stroke:'var(--border)','stroke-width':'1.2'}));
+      const visible=p=>p[0]>15&&p[0]<width-15&&p[1]>15&&p[1]<height-15;
+      const occupied=[];
+      const shown=q?[q]:data.questions;
+      const layout=shown.map(question=>{
+        const p=projection(question.junction);const candidates=[[0,-12],[25,0],[-25,0],[0,22],[32,-25],[-32,-25],[35,25],[-35,25],[0,-40],[0,45],[55,0],[-55,0]];
+        const positions=candidates.map(([dx,dy])=>({x:Math.max(21,Math.min(width-21,p[0]+dx)),y:Math.max(18,Math.min(height-10,p[1]+dy))}));
+        let pos=positions.find(c=>occupied.every(o=>Math.abs(o.x-c.x)>37||Math.abs(o.y-c.y)>22));pos ||=positions[positions.length-1];occupied.push(pos);return {q:question,p,pos};
+      });
+      const nameSeen=new Set(),labelPositions=[];
+      const priority=data.streets.slice().sort((a,b)=>(q&&q.street_ids.includes(b.id)?1:0)-(q&&q.street_ids.includes(a.id)?1:0)||b.length_m-a.length_m);
+      for(const s of priority){if(nameSeen.has(s.name))continue;const p=middle(s.coords.map(c=>projection(c)));if(!visible(p)||occupied.some(o=>Math.abs(o.x-p[0])<65&&Math.abs(o.y-(p[1]-7))<25)||labelPositions.some(o=>Math.abs(o[0]-p[0])<100&&Math.abs(o[1]-p[1])<24))continue;nameSeen.add(s.name);labelPositions.push(p);map.append(node('text',{x:p[0],y:p[1]-7,'text-anchor':'middle',class:'road-label','font-size':String(width<450?11:12)},s.name))}
+      if(q){for(const [i,id] of q.street_ids.entries()){const s=streets[id],path=coordsPath(s.coords,projection);map.append(node('path',{d:path,fill:'none',stroke:'var(--background)','stroke-width':'10','stroke-linecap':'round'}));map.append(node('path',{d:path,fill:'none',stroke:colors[q.value],'stroke-width':i?'4':'6','stroke-dasharray':i?'7 4':'none','stroke-linecap':'round'}));const p=middle(s.coords.map(c=>projection(c)));map.append(node('text',{x:p[0],y:p[1]-12,class:'answer-label',fill:'var(--foreground)','text-anchor':'middle','font-size':'14'},i?'B':'A'))}}
+      for(const {q:question,p,pos} of layout){
+        const color=colors[question.value];
+        map.append(node('line',{x1:p[0],y1:p[1],x2:pos.x,y2:pos.y-4,stroke:color,'stroke-width':'1','stroke-opacity':'.65','pointer-events':'none'}));
+        map.append(node('circle',{cx:p[0],cy:p[1],r:'3',fill:color}));
+        const mark=node('g',{'data-tooltip':`Q${question.number} · ${labels[question.value]} · ${question.street_ids.map(s=>streets[s].name).join(' / ')}`,class:'cursor-interaction','data-question':String(question.number)});
+        mark.append(node('text',{x:pos.x,y:pos.y,'text-anchor':'middle','font-size':'14',fill:color,class:'answer-label'},`${symbols[question.value]}${question.number}`));
+        mark.addEventListener('click',()=>choose(String(question.number)));map.append(mark);
+      }
+      svg.append(node('text',{x:width-25,y:23,'text-anchor':'end',fill:'var(--muted-foreground)','font-size':'12'},'北 ↑'));
+      // Both axes share the same Mercator scale; a local metre scale uses
+      // geographic distance, never assumes that screen units are metres.
+      const centre=projection.invert([width/2,height/2]),metres=width<450?100:200;
+      const lat=centre[1]*Math.PI/180,dlon=metres/(6378137*Math.cos(lat))*180/Math.PI;
+      const delta=Math.abs(projection([centre[0]+dlon,centre[1]])[0]-projection(centre)[0]);
+      if(delta<width*.4){svg.append(node('line',{x1:22,y1:height-22,x2:22+delta,y2:height-22,stroke:'var(--foreground)','stroke-width':'2'}));svg.append(node('text',{x:22,y:height-30,fill:'var(--muted-foreground)','font-size':'12'},`${metres} m`))}
+      detail.textContent=q?`Q${q.number}：${q.street_ids.map((id,i)=>`${i?'B':'A'} ${streets[id].name}（${id}）`).join(' ＋ ')} → ${labels[q.value]}`:'标记指向路段连接处；红色 × 是分开判断，尚不能连成完整的片区外轮廓。';
+    }
+    selector.addEventListener('change',e=>choose(e.target.value));
+    applyState(window.openai?.widgetState);
+    window.addEventListener('openai:set_globals',event=>{if(event.detail?.globals?.widgetState)applyState(event.detail.globals.widgetState)});
+    if(window.ResizeObserver)new ResizeObserver(()=>draw()).observe(root);
+  })();
+  </script>
+</div>

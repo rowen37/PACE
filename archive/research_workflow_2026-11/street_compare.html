@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<title>街道分区对比：统计 W1-P vs GAT</title>
+<style>
+  body { margin: 0; font: 13px/1.4 -apple-system, "PingFang SC", sans-serif; color: #1c2733; }
+  #bar { display: flex; gap: 14px; align-items: center; padding: 8px 14px;
+         border-bottom: 1px solid #d8dee5; background: #fafbfc; }
+  #maps { display: flex; height: calc(100vh - 50px); }
+  .panel { flex: 1; position: relative; border-right: 1px solid #d8dee5; }
+  .panel:last-child { border-right: none; }
+  .panel h3 { position: absolute; top: 8px; left: 12px; margin: 0; font-size: 13px;
+              background: rgba(255,255,255,.85); padding: 2px 8px; border-radius: 6px; z-index: 2; }
+  svg { width: 100%; height: 100%; display: block; background: #eef1f4; }
+  select { font: inherit; padding: 3px 6px; border: 1px solid #b9c4cf; border-radius: 6px; }
+  #tip { position: fixed; pointer-events: none; background: #1c2733; color: #fff;
+         padding: 5px 9px; border-radius: 6px; font-size: 12px; display: none; z-index: 9; }
+  #meta { color: #5a6b7d; font-size: 12px; }
+</style>
+</head>
+<body>
+<div id="bar">
+  <b>街道分区对比</b>
+  <label>区域 <select id="area"></select></label>
+  <label>GAT 种子 <select id="seed"></select></label>
+  <span id="meta"></span>
+</div>
+<div id="maps">
+  <div class="panel"><h3>统计 W1-P（cosine＋CL＋模块度）</h3><svg id="left" xmlns="http://www.w3.org/2000/svg"></svg></div>
+  <div class="panel"><h3>GAT（GraphMAE 自监督，同解码器）</h3><svg id="right" xmlns="http://www.w3.org/2000/svg"></svg></div>
+</div>
+<div id="tip"></div>
+<script>
+"use strict";
+const PALETTE = ["#e41a1c","#377eb8","#4daf4a","#984ea3","#ff7f00","#a65628","#0e6b5c",
+  "#b15928","#6a3d9a","#ffcc00","#66c2a5","#fc8d62","#8da0cb","#e78ac3","#a6d854",
+  "#ffd92f","#e5c494","#b3b3b3","#8c564b","#17becf"];
+const colorOf = g => g === null || g === undefined ? "#c3cad2" : PALETTE[g % PALETTE.length];
+
+let data = null, proj = null, vb = null;
+const left = document.getElementById("left"), right = document.getElementById("right");
+
+function makeProj(blocks, streets) {
+  let minX=1e9,maxX=-1e9,minY=1e9,maxY=-1e9;
+  const eat = (lon, lat) => { minX=Math.min(minX,lon); maxX=Math.max(maxX,lon);
+                              minY=Math.min(minY,lat); maxY=Math.max(maxY,lat); };
+  blocks.forEach(b => b.coords.forEach(c => eat(c[0], c[1])));
+  streets.forEach(s => s.coords.forEach(c => eat(c[0], c[1])));
+  const lat0=(minY+maxY)/2, k=Math.cos(lat0*Math.PI/180), pad=0.04;
+  return { toXY: ([lon,lat]) => [(lon-minX)*k, -(lat-minY)],
+           bounds: { x:-(maxX-minX)*k*pad, y:-(maxY-minY)*pad,
+                     w:(maxX-minX)*k*(1+2*pad), h:(maxY-minY)*(1+2*pad) } };
+}
+
+function panel(svg, groupKey) {
+  const ns = "http://www.w3.org/2000/svg";
+  svg.innerHTML = "";
+  svg.setAttribute("viewBox", `${vb.x} ${vb.y} ${vb.w} ${vb.h}`);
+  const gB = document.createElementNS(ns, "g"), gS = document.createElementNS(ns, "g");
+  gB.setAttribute("fill", "#dde3e9"); gB.setAttribute("stroke", "#c3ccd5");
+  gB.setAttribute("stroke-width", 0.0006 * vb.w);
+  for (const b of data.blocks) {
+    const p = document.createElementNS(ns, "polygon");
+    p.setAttribute("points", b.coords.map(c => proj.toXY(c).join(",")).join(" "));
+    gB.appendChild(p);
+  }
+  for (const s of data.streets) {
+    const line = document.createElementNS(ns, "polyline");
+    line.setAttribute("points", s.coords.map(c => proj.toXY(c).join(",")).join(" "));
+    line.setAttribute("fill", "none");
+    line.setAttribute("stroke", colorOf(s[groupKey]));
+    line.setAttribute("stroke-width", 0.0035 * vb.w);
+    line.setAttribute("stroke-linecap", "round");
+    line.dataset.id = s.street_id;
+    line.style.cursor = "pointer";
+    gS.appendChild(line);
+  }
+  svg.append(gB, gS);
+  gS.addEventListener("mouseover", ev => {
+    const id = ev.target.dataset.id;
+    document.querySelectorAll(`polyline[data-id="${id}"]`).forEach(el => {
+      el.setAttribute("stroke-width", 0.008 * vb.w);
+      el.setAttribute("stroke", "#111");
+    });
+    const s = data.streets.find(x => x.street_id === id);
+    const tip = document.getElementById("tip");
+    tip.style.display = "block";
+    tip.style.left = (ev.clientX + 14) + "px";
+    tip.style.top = (ev.clientY + 10) + "px";
+    tip.textContent = `${s.name}｜POI ${s.n_poi}｜统计组 ${s.stat_group} → GAT组 ${s.gat_group}`;
+  });
+  gS.addEventListener("mouseout", () => {
+    document.getElementById("tip").style.display = "none";
+    redraw();
+  });
+}
+
+function redraw() { panel(left, "stat_group"); panel(right, "gat_group"); }
+
+function bindPanZoom() {
+  const apply = mut => { mut(vb); redraw(); };
+  [left, right].forEach(svg => {
+    svg.addEventListener("wheel", ev => {
+      ev.preventDefault();
+      const k = ev.deltaY > 0 ? 1.15 : 1/1.15, r = svg.getBoundingClientRect();
+      const ux = vb.x + (ev.clientX-r.left)/r.width*vb.w, uy = vb.y + (ev.clientY-r.top)/r.height*vb.h;
+      apply(v => { v.x = ux-(ux-v.x)*k; v.y = uy-(uy-v.y)*k; v.w *= k; v.h *= k; });
+    }, { passive: false });
+    svg.addEventListener("mousedown", ev => {
+      const x0 = ev.clientX, y0 = ev.clientY, v0 = { ...vb };
+      const move = e => apply(v => {
+        const r = svg.getBoundingClientRect();
+        v.x = v0.x - (e.clientX-x0)/r.width*v0.w; v.y = v0.y - (e.clientY-y0)/r.height*v0.h;
+        v.w = v0.w; v.h = v0.h;
+      });
+      const up = () => { window.removeEventListener("mousemove", move); window.removeEventListener("mouseup", up); };
+      window.addEventListener("mousemove", move); window.addEventListener("mouseup", up);
+    });
+  });
+}
+
+async function load() {
+  const area = document.getElementById("area").value;
+  const seed = document.getElementById("seed").value;
+  data = await (await fetch(`/api/area?area=${area}&seed=${seed}`)).json();
+  proj = makeProj(data.blocks, data.streets);
+  vb = { ...proj.bounds };
+  document.getElementById("meta").textContent =
+    `街段 ${data.streets.length}｜统计 ${data.n_groups_stat} 组｜GAT(seed ${seed}) ${data.n_groups_gat} 组`;
+  redraw();
+}
+
+(async function boot() {
+  const areaSel = document.getElementById("area"), seedSel = document.getElementById("seed");
+  ["soho","nomad","hudson_yards","flushing"].forEach(a => areaSel.append(new Option(a, a)));
+  [13,29,53].forEach(s => seedSel.append(new Option(s, s)));
+  areaSel.value = "soho"; seedSel.value = 13;
+  areaSel.onchange = load; seedSel.onchange = load;
+  bindPanZoom();
+  await load();
+})();
+</script>
+</body>
+</html>

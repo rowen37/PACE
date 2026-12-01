@@ -1,0 +1,848 @@
+{
+  "areas": {
+    "east_village": {
+      "blocks": {
+        "b007": {
+          "camera_points": 6,
+          "points_with_pano": 2
+        },
+        "b008": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b009": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b010": {
+          "camera_points": 8,
+          "points_with_pano": 5
+        },
+        "b011": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b012": {
+          "camera_points": 8,
+          "points_with_pano": 1
+        },
+        "b013": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b014": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b015": {
+          "camera_points": 8,
+          "points_with_pano": 7
+        },
+        "b016": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b017": {
+          "camera_points": 7,
+          "points_with_pano": 6
+        },
+        "b018": {
+          "camera_points": 8,
+          "points_with_pano": 1
+        },
+        "b019": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b020": {
+          "camera_points": 1,
+          "points_with_pano": 0
+        },
+        "b021": {
+          "camera_points": 8,
+          "points_with_pano": 7
+        },
+        "b023": {
+          "camera_points": 8,
+          "points_with_pano": 7
+        },
+        "b024": {
+          "camera_points": 8,
+          "points_with_pano": 1
+        },
+        "b025": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b026": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b027": {
+          "camera_points": 8,
+          "points_with_pano": 7
+        },
+        "b029": {
+          "camera_points": 8,
+          "points_with_pano": 7
+        },
+        "b030": {
+          "camera_points": 1,
+          "points_with_pano": 0
+        },
+        "b031": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b032": {
+          "camera_points": 6,
+          "points_with_pano": 0
+        },
+        "b033": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b034": {
+          "camera_points": 8,
+          "points_with_pano": 6
+        },
+        "b035": {
+          "camera_points": 8,
+          "points_with_pano": 5
+        },
+        "b036": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b037": {
+          "camera_points": 8,
+          "points_with_pano": 5
+        },
+        "b038": {
+          "camera_points": 3,
+          "points_with_pano": 0
+        },
+        "b039": {
+          "camera_points": 5,
+          "points_with_pano": 4
+        },
+        "b040": {
+          "camera_points": 8,
+          "points_with_pano": 7
+        },
+        "b041": {
+          "camera_points": 7,
+          "points_with_pano": 3
+        },
+        "b042": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b043": {
+          "camera_points": 2,
+          "points_with_pano": 1
+        },
+        "b044": {
+          "camera_points": 1,
+          "points_with_pano": 1
+        },
+        "b045": {
+          "camera_points": 8,
+          "points_with_pano": 5
+        },
+        "b046": {
+          "camera_points": 3,
+          "points_with_pano": 0
+        },
+        "b047": {
+          "camera_points": 6,
+          "points_with_pano": 1
+        },
+        "b048": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b049": {
+          "camera_points": 8,
+          "points_with_pano": 7
+        },
+        "b050": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b052": {
+          "camera_points": 6,
+          "points_with_pano": 2
+        },
+        "b053": {
+          "camera_points": 8,
+          "points_with_pano": 5
+        },
+        "b054": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b055": {
+          "camera_points": 8,
+          "points_with_pano": 4
+        },
+        "b056": {
+          "camera_points": 8,
+          "points_with_pano": 5
+        },
+        "b057": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b058": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b059": {
+          "camera_points": 8,
+          "points_with_pano": 5
+        },
+        "b060": {
+          "camera_points": 5,
+          "points_with_pano": 4
+        },
+        "b061": {
+          "camera_points": 8,
+          "points_with_pano": 1
+        },
+        "b062": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b064": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b065": {
+          "camera_points": 6,
+          "points_with_pano": 0
+        },
+        "b066": {
+          "camera_points": 8,
+          "points_with_pano": 8
+        },
+        "b068": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b069": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b070": {
+          "camera_points": 8,
+          "points_with_pano": 4
+        },
+        "b071": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b072": {
+          "camera_points": 8,
+          "points_with_pano": 4
+        },
+        "b073": {
+          "camera_points": 8,
+          "points_with_pano": 5
+        },
+        "b075": {
+          "camera_points": 8,
+          "points_with_pano": 2
+        },
+        "b076": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b077": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b078": {
+          "camera_points": 8,
+          "points_with_pano": 6
+        },
+        "b079": {
+          "camera_points": 2,
+          "points_with_pano": 0
+        },
+        "b080": {
+          "camera_points": 8,
+          "points_with_pano": 5
+        },
+        "b081": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b082": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b083": {
+          "camera_points": 8,
+          "points_with_pano": 8
+        },
+        "b084": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b086": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b088": {
+          "camera_points": 8,
+          "points_with_pano": 6
+        },
+        "b089": {
+          "camera_points": 2,
+          "points_with_pano": 0
+        },
+        "b090": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b091": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b092": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b093": {
+          "camera_points": 8,
+          "points_with_pano": 4
+        },
+        "b094": {
+          "camera_points": 2,
+          "points_with_pano": 0
+        },
+        "b095": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b096": {
+          "camera_points": 8,
+          "points_with_pano": 2
+        },
+        "b097": {
+          "camera_points": 4,
+          "points_with_pano": 3
+        },
+        "b098": {
+          "camera_points": 8,
+          "points_with_pano": 2
+        },
+        "b099": {
+          "camera_points": 6,
+          "points_with_pano": 3
+        },
+        "b100": {
+          "camera_points": 2,
+          "points_with_pano": 1
+        },
+        "b101": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b102": {
+          "camera_points": 8,
+          "points_with_pano": 2
+        },
+        "b103": {
+          "camera_points": 8,
+          "points_with_pano": 5
+        },
+        "b104": {
+          "camera_points": 2,
+          "points_with_pano": 2
+        },
+        "b105": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b106": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b107": {
+          "camera_points": 2,
+          "points_with_pano": 2
+        },
+        "b108": {
+          "camera_points": 2,
+          "points_with_pano": 2
+        },
+        "b110": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b111": {
+          "camera_points": 2,
+          "points_with_pano": 2
+        },
+        "b112": {
+          "camera_points": 8,
+          "points_with_pano": 5
+        },
+        "b113": {
+          "camera_points": 8,
+          "points_with_pano": 1
+        },
+        "b116": {
+          "camera_points": 8,
+          "points_with_pano": 5
+        },
+        "b117": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b118": {
+          "camera_points": 2,
+          "points_with_pano": 1
+        },
+        "b119": {
+          "camera_points": 8,
+          "points_with_pano": 1
+        },
+        "b120": {
+          "camera_points": 8,
+          "points_with_pano": 6
+        },
+        "b121": {
+          "camera_points": 8,
+          "points_with_pano": 4
+        },
+        "b122": {
+          "camera_points": 2,
+          "points_with_pano": 0
+        },
+        "b123": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b124": {
+          "camera_points": 1,
+          "points_with_pano": 1
+        },
+        "b125": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b126": {
+          "camera_points": 8,
+          "points_with_pano": 7
+        },
+        "b127": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b128": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b129": {
+          "camera_points": 2,
+          "points_with_pano": 1
+        },
+        "b130": {
+          "camera_points": 8,
+          "points_with_pano": 5
+        },
+        "b132": {
+          "camera_points": 3,
+          "points_with_pano": 3
+        },
+        "b133": {
+          "camera_points": 2,
+          "points_with_pano": 1
+        },
+        "b138": {
+          "camera_points": 1,
+          "points_with_pano": 1
+        },
+        "b139": {
+          "camera_points": 2,
+          "points_with_pano": 1
+        }
+      },
+      "blocks_total": 117,
+      "blocks_with_pano": 95,
+      "capture_dates": [
+        "2016-04",
+        "2024-05",
+        "2024-06",
+        "2025-07",
+        "2026-01",
+        "2026-02",
+        "2026-03",
+        "2026-04",
+        "2026-05"
+      ],
+      "panos_found": 4130
+    },
+    "upper_west": {
+      "blocks": {
+        "b002": {
+          "camera_points": 2,
+          "points_with_pano": 0
+        },
+        "b004": {
+          "camera_points": 6,
+          "points_with_pano": 0
+        },
+        "b005": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b006": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b007": {
+          "camera_points": 2,
+          "points_with_pano": 0
+        },
+        "b008": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b009": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b010": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b011": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b012": {
+          "camera_points": 2,
+          "points_with_pano": 0
+        },
+        "b013": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b015": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b016": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b017": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b018": {
+          "camera_points": 2,
+          "points_with_pano": 0
+        },
+        "b019": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b021": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b022": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b023": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b024": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b025": {
+          "camera_points": 2,
+          "points_with_pano": 0
+        },
+        "b026": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b027": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b028": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b029": {
+          "camera_points": 8,
+          "points_with_pano": 2
+        },
+        "b030": {
+          "camera_points": 2,
+          "points_with_pano": 0
+        },
+        "b031": {
+          "camera_points": 7,
+          "points_with_pano": 1
+        },
+        "b032": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b033": {
+          "camera_points": 8,
+          "points_with_pano": 2
+        },
+        "b034": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b035": {
+          "camera_points": 2,
+          "points_with_pano": 0
+        },
+        "b036": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b037": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b038": {
+          "camera_points": 8,
+          "points_with_pano": 5
+        },
+        "b039": {
+          "camera_points": 2,
+          "points_with_pano": 0
+        },
+        "b041": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b042": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b043": {
+          "camera_points": 8,
+          "points_with_pano": 5
+        },
+        "b044": {
+          "camera_points": 2,
+          "points_with_pano": 0
+        },
+        "b045": {
+          "camera_points": 8,
+          "points_with_pano": 4
+        },
+        "b046": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b047": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b049": {
+          "camera_points": 8,
+          "points_with_pano": 7
+        },
+        "b050": {
+          "camera_points": 2,
+          "points_with_pano": 0
+        },
+        "b051": {
+          "camera_points": 7,
+          "points_with_pano": 2
+        },
+        "b052": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b053": {
+          "camera_points": 8,
+          "points_with_pano": 4
+        },
+        "b054": {
+          "camera_points": 2,
+          "points_with_pano": 0
+        },
+        "b055": {
+          "camera_points": 7,
+          "points_with_pano": 0
+        },
+        "b056": {
+          "camera_points": 8,
+          "points_with_pano": 1
+        },
+        "b057": {
+          "camera_points": 8,
+          "points_with_pano": 1
+        },
+        "b058": {
+          "camera_points": 5,
+          "points_with_pano": 0
+        },
+        "b059": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b060": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b061": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b062": {
+          "camera_points": 4,
+          "points_with_pano": 0
+        },
+        "b063": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b064": {
+          "camera_points": 1,
+          "points_with_pano": 0
+        },
+        "b066": {
+          "camera_points": 1,
+          "points_with_pano": 0
+        },
+        "b067": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b069": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b070": {
+          "camera_points": 3,
+          "points_with_pano": 1
+        },
+        "b071": {
+          "camera_points": 2,
+          "points_with_pano": 1
+        },
+        "b072": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b073": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b074": {
+          "camera_points": 6,
+          "points_with_pano": 2
+        },
+        "b075": {
+          "camera_points": 2,
+          "points_with_pano": 1
+        },
+        "b076": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b077": {
+          "camera_points": 8,
+          "points_with_pano": 5
+        },
+        "b078": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b079": {
+          "camera_points": 2,
+          "points_with_pano": 0
+        },
+        "b080": {
+          "camera_points": 8,
+          "points_with_pano": 1
+        },
+        "b081": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b082": {
+          "camera_points": 8,
+          "points_with_pano": 0
+        },
+        "b084": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b085": {
+          "camera_points": 2,
+          "points_with_pano": 0
+        },
+        "b086": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b087": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b088": {
+          "camera_points": 2,
+          "points_with_pano": 0
+        },
+        "b089": {
+          "camera_points": 7,
+          "points_with_pano": 3
+        },
+        "b090": {
+          "camera_points": 8,
+          "points_with_pano": 3
+        },
+        "b091": {
+          "camera_points": 2,
+          "points_with_pano": 1
+        },
+        "b092": {
+          "camera_points": 3,
+          "points_with_pano": 2
+        },
+        "b095": {
+          "camera_points": 1,
+          "points_with_pano": 1
+        },
+        "b096": {
+          "camera_points": 1,
+          "points_with_pano": 1
+        }
+      },
+      "blocks_total": 85,
+      "blocks_with_pano": 32,
+      "capture_dates": [
+        "2016-01",
+        "2022-01",
+        "2022-02",
+        "2022-06",
+        "2023-10",
+        "2024-08",
+        "2025-09",
+        "2025-10"
+      ],
+      "panos_found": 2665
+    }
+  },
+  "snap_m": 30.0
+}

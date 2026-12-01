@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<title>SoHo AOI 手绘工具</title>
+<style>
+  :root { color-scheme: light; }
+  body { margin: 0; font: 13px/1.45 -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; color: #1c2733; }
+  #layout { display: flex; height: 100vh; }
+  #side { width: 320px; padding: 12px 14px; box-sizing: border-box; overflow-y: auto;
+          border-right: 1px solid #d8dee5; background: #fafbfc; }
+  #map { flex: 1; position: relative; }
+  svg { width: 100%; height: 100%; display: block; cursor: crosshair; background: #eef1f4; }
+  .panel { margin-bottom: 14px; }
+  .panel h3 { margin: 0 0 6px; font-size: 12px; color: #5a6b7d; text-transform: none; }
+  button { font: inherit; padding: 4px 10px; margin: 0 6px 6px 0; border: 1px solid #b9c4cf;
+           border-radius: 6px; background: #fff; cursor: pointer; }
+  button:hover { background: #f0f4f8; }
+  button.active { outline: 2px solid #34608c; }
+  button.primary { background: #34608c; color: #fff; border-color: #34608c; }
+  select { font: inherit; padding: 3px 6px; border: 1px solid #b9c4cf; border-radius: 6px; max-width: 180px; }
+  .chip { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; margin: 0 6px 6px 0;
+          border: 1px solid #b9c4cf; border-radius: 14px; cursor: pointer; background: #fff; }
+  .chip .dot { width: 11px; height: 11px; border-radius: 50%; }
+  .chip.active { outline: 2px solid #34608c; }
+  #status { color: #34608c; min-height: 18px; font-size: 12px; }
+  table { border-collapse: collapse; font-size: 12px; width: 100%; }
+  th, td { border: 1px solid #d8dee5; padding: 3px 5px; text-align: right; }
+  th { background: #f0f4f8; text-align: left; }
+  td.name, th.name { text-align: left; }
+  tr.degenerate td { color: #8a97a5; font-style: italic; }
+  tr.best td { background: #e8f3ec; }
+  #legend { font-size: 12px; color: #5a6b7d; }
+  .hint { color: #5a6b7d; font-size: 12px; }
+</style>
+</head>
+<body>
+<div id="layout">
+  <div id="side">
+    <div class="panel">
+      <h3>画 AOI（点击地块着色）</h3>
+      <div id="chips"></div>
+      <button id="erase">擦除 (E)</button>
+      <button id="undo">撤销 (Z)</button>
+      <button id="clear">全部清空</button>
+      <div class="hint">点已着色地块＝移出；数字键 1-8 切换 AOI；空白处拖动平移，滚轮缩放。</div>
+    </div>
+    <div class="panel">
+      <h3>显示</h3>
+      <label><input type="checkbox" id="showWalk" checked> 步行路网</label>
+      <label><input type="checkbox" id="showAdj" checked> 邻接边（=边界判定对象）</label>
+      <label><input type="checkbox" id="showIds"> 地块编号</label>
+    </div>
+    <div class="panel">
+      <h3>叠加对照：各 workflow 的选中分区</h3>
+      <select id="overlay"><option value="">（无）</option></select>
+      <div class="hint">以描边颜色显示该方案分区，可与你的着色直接对比。</div>
+    </div>
+    <div class="panel">
+      <h3>保存与打分</h3>
+      <button id="save" class="primary">保存手绘</button>
+      <button id="score" class="primary">打分（重评各方案）</button>
+      <div id="status"></div>
+    </div>
+    <div class="panel">
+      <h3>结果（按边界 F1 排序）</h3>
+      <div id="table"></div>
+      <div class="hint">边界P/R/F1＝切边 precision/recall/F1；IoU＝逐 AOI 最佳组均值；
+        多圈率＝最佳组中不属于该 AOI 的块占比。灰字为退化参照。</div>
+    </div>
+  </div>
+  <div id="map"><svg id="svg" xmlns="http://www.w3.org/2000/svg"></svg></div>
+</div>
+<script>
+"use strict";
+const PALETTE = ["#e41a1c", "#377eb8", "#4daf4a", "#984ea3", "#ff7f00", "#a65628", "#0e6b5c", "#8c564b"];
+const OUT_FILL = "#f6f7f9", OUT_STROKE = "#b7c0ca";
+
+const state = {
+  labels: {},        // block_id -> 1..8 (AOI index+1)
+  active: 1,         // 当前 AOI（1 起）；0＝擦除
+  undo: [],
+  geo: null,         // {blocks, adjacency, walk}
+  centroids: {},
+  armGroups: null,   // overlay: {stem, groups, layer}
+};
+
+const svg = document.getElementById("svg");
+let vb = {x: 0, y: 0, w: 100, h: 100};  // viewBox state
+
+function setStatus(text) { document.getElementById("status").textContent = text; }
+
+/* ---------- projection: equirectangular scaled by cos(lat0) ---------- */
+let proj = null;
+function makeProj(blocks) {
+  let minX = 1e9, maxX = -1e9, minY = 1e9, maxY = -1e9;
+  for (const f of blocks) for (const [lon, lat] of ringOf(f)) {
+    minX = Math.min(minX, lon); maxX = Math.max(maxX, lon);
+    minY = Math.min(minY, lat); maxY = Math.max(maxY, lat);
+  }
+  const lat0 = (minY + maxY) / 2, k = Math.cos(lat0 * Math.PI / 180);
+  const px = p => (p[0] - minX) * k, py = p => -(p[1] - minY);
+  const w = (maxX - minX) * k, h = maxY - minY;
+  const pad = 0.05;
+  return { toXY: ([lon, lat]) => [px([lon, lat]), py([lon, lat])],
+           bounds: { x: -w * pad, y: -h * pad, w: w * (1 + 2 * pad), h: h * (1 + 2 * pad) } };
+}
+function ringOf(feature) {
+  const g = feature.geometry;
+  if (g.type === "Polygon") return g.coordinates[0];
+  return g.coordinates[0][0];
+}
+
+function polygonPoints(feature) {
+  return ringOf(feature).map(c => proj.toXY(c).join(",")).join(" ");
+}
+
+function centroidOf(feature) {
+  const ring = ringOf(feature);
+  let x = 0, y = 0;
+  for (const c of ring) { const p = proj.toXY(c); x += p[0]; y += p[1]; }
+  return [x / ring.length, y / ring.length];
+}
+
+/* ---------- render ---------- */
+function render() {
+  if (!state.geo || !proj) return;
+  const ns = "http://www.w3.org/2000/svg";
+  svg.innerHTML = "";
+  svg.setAttribute("viewBox", `${vb.x} ${vb.y} ${vb.w} ${vb.h}`);
+
+  const gWalk = document.createElementNS(ns, "g");
+  gWalk.setAttribute("stroke", "#9fb4c8"); gWalk.setAttribute("stroke-width", 0.0006 * vb.w);
+  gWalk.setAttribute("fill", "none"); gWalk.setAttribute("opacity", "0.55");
+  gWalk.style.display = document.getElementById("showWalk").checked ? "" : "none";
+
+  const gBlocks = document.createElementNS(ns, "g");
+  const gAdj = document.createElementNS(ns, "g");
+  const gLabels = document.createElementNS(ns, "g");
+  gAdj.style.display = document.getElementById("showAdj").checked ? "" : "none";
+  gAdj.setAttribute("stroke", "#5a6b7d"); gAdj.setAttribute("stroke-dasharray", "0.004 0.004");
+  gAdj.setAttribute("stroke-width", 0.0009 * vb.w); gAdj.setAttribute("opacity", "0.8");
+  gLabels.style.display = document.getElementById("showIds").checked ? "" : "none";
+
+  const overlayIndex = {};
+  if (state.armGroups) state.armGroups.groups.forEach((g, i) => g.forEach(b => overlayIndex[b] = i));
+  const overlayColors = ["#000000", "#7f0000", "#00441b", "#08306b", "#4a1486", "#8c5109",
+                         "#005c5c", "#67001f", "#205c46", "#543005", "#6baed6", "#8073ac"];
+
+  for (const f of state.geo.blocks) {
+    const id = f.properties.block_id;
+    const label = state.labels[id] || 0;
+    const poly = document.createElementNS(ns, "polygon");
+    poly.setAttribute("points", polygonPoints(f));
+    poly.setAttribute("fill", label ? PALETTE[label - 1] : OUT_FILL);
+    poly.setAttribute("fill-opacity", label ? "0.75" : "0.9");
+    poly.setAttribute("stroke", state.armGroups && overlayIndex[id] !== undefined
+      ? overlayColors[overlayIndex[id] % overlayColors.length] : OUT_STROKE);
+    poly.setAttribute("stroke-width", (state.armGroups ? 1.6 : 1.0) * 0.0005 * vb.w);
+    poly.style.cursor = "pointer";
+    poly.addEventListener("click", ev => { ev.stopPropagation(); clickBlock(id); });
+    poly.addEventListener("dblclick", ev => ev.stopPropagation());
+    gBlocks.appendChild(poly);
+    if (gLabels.style.display !== "none") {
+      const c = state.centroids[id];
+      const t = document.createElementNS(ns, "text");
+      t.setAttribute("x", c[0]); t.setAttribute("y", c[1]);
+      t.setAttribute("font-size", 0.0075 * vb.w); t.setAttribute("text-anchor", "middle");
+      t.setAttribute("fill", label ? "#222" : "#7a8794"); t.setAttribute("pointer-events", "none");
+      t.textContent = id;
+      gLabels.appendChild(t);
+    }
+  }
+  if (gLabels.childElementCount === 0) gLabels.style.display = "none";
+
+  for (const line of state.geo.walk) {
+    const p = document.createElementNS(ns, "polyline");
+    p.setAttribute("points", line.map(c => proj.toXY(c).join(",")).join(" "));
+    gWalk.appendChild(p);
+  }
+  for (const [a, b] of state.geo.adjacency) {
+    const ca = state.centroids[a], cb = state.centroids[b];
+    if (!ca || !cb) continue;
+    const l = document.createElementNS(ns, "line");
+    l.setAttribute("x1", ca[0]); l.setAttribute("y1", ca[1]);
+    l.setAttribute("x2", cb[0]); l.setAttribute("y2", cb[1]);
+    gAdj.appendChild(l);
+  }
+  svg.append(gWalk, gBlocks, gAdj, gLabels);
+}
+
+function clickBlock(id) {
+  state.undo.push({ id, prev: state.labels[id] || 0 });
+  if (state.active === 0 || state.labels[id] === state.active) delete state.labels[id];
+  else state.labels[id] = state.active;
+  updateChips(); render();
+}
+
+/* ---------- toolbar ---------- */
+function updateChips() {
+  document.querySelectorAll(".chip").forEach((chip, i) =>
+    chip.classList.toggle("active", i + 1 === state.active));
+  document.getElementById("erase").classList.toggle("active", state.active === 0);
+}
+(function buildChips() {
+  const box = document.getElementById("chips");
+  PALETTE.forEach((color, i) => {
+    const chip = document.createElement("span");
+    chip.className = "chip";
+    chip.innerHTML = `<span class="dot" style="background:${color}"></span>AOI ${i + 1}`;
+    chip.onclick = () => { state.active = i + 1; updateChips(); };
+    box.appendChild(chip);
+  });
+})();
+document.getElementById("erase").onclick = () => { state.active = 0; updateChips(); };
+document.getElementById("undo").onclick = () => {
+  const last = state.undo.pop();
+  if (!last) return;
+  if (last.prev) state.labels[last.id] = last.prev; else delete state.labels[last.id];
+  render();
+};
+document.getElementById("clear").onclick = () => {
+  if (!confirm("清空全部着色？")) return;
+  state.undo.push(...Object.keys(state.labels).map(id => ({ id, prev: state.labels[id] })));
+  state.labels = {}; render();
+};
+document.addEventListener("keydown", ev => {
+  if (ev.target.tagName === "INPUT" || ev.target.tagName === "SELECT") return;
+  if (ev.key >= "1" && ev.key <= String(PALETTE.length)) { state.active = +ev.key; updateChips(); }
+  else if (ev.key === "e" || ev.key === "E") { state.active = 0; updateChips(); }
+  else if (ev.key === "z" || ev.key === "Z") document.getElementById("undo").onclick();
+});
+["showWalk", "showAdj", "showIds"].forEach(id =>
+  document.getElementById(id).onchange = render);
+
+/* ---------- pan / zoom ---------- */
+svg.addEventListener("wheel", ev => {
+  ev.preventDefault();
+  const k = ev.deltaY > 0 ? 1.15 : 1 / 1.15;
+  const rect = svg.getBoundingClientRect();
+  const ux = vb.x + (ev.clientX - rect.left) / rect.width * vb.w;
+  const uy = vb.y + (ev.clientY - rect.top) / rect.height * vb.h;
+  vb = { x: ux - (ux - vb.x) * k, y: uy - (uy - vb.y) * k, w: vb.w * k, h: vb.h * k };
+  render();
+}, { passive: false });
+svg.addEventListener("mousedown", ev => {
+  if (ev.target.tagName === "polygon") return;
+  const startX = ev.clientX, startY = ev.clientY, v0 = { ...vb };
+  const move = e => {
+    const rect = svg.getBoundingClientRect();
+    vb = { x: v0.x - (e.clientX - startX) / rect.width * v0.w,
+           y: v0.y - (e.clientY - startY) / rect.height * v0.h, w: v0.w, h: v0.h };
+    render();
+  };
+  const up = () => { window.removeEventListener("mousemove", move); window.removeEventListener("mouseup", up); };
+  window.addEventListener("mousemove", move); window.addEventListener("mouseup", up);
+});
+
+/* ---------- save / score ---------- */
+function drawingPayload() {
+  const aois = {};
+  for (const [id, label] of Object.entries(state.labels))
+    (aois[String(label)] = aois[String(label)] || []).push(id);
+  for (const blocks of Object.values(aois)) blocks.sort();
+  return { version: "soho_draw_v1", area: "soho", annotator: "self",
+           drawn_at: new Date().toISOString(), aois };
+}
+document.getElementById("save").onclick = async () => {
+  const res = await fetch("/api/save", { method: "POST",
+    headers: { "Content-Type": "application/json" }, body: JSON.stringify(drawingPayload()) });
+  const out = await res.json();
+  setStatus(out.saved ? `已保存 → ${out.path}` : `保存失败：${out.error}`);
+};
+document.getElementById("score").onclick = async () => {
+  const n = Object.values(drawingPayload().aois).length;
+  if (!n) { setStatus("先至少给一个地块着色"); return; }
+  setStatus("计算中…");
+  const res = await fetch("/api/score", { method: "POST",
+    headers: { "Content-Type": "application/json" }, body: JSON.stringify(drawingPayload()) });
+  const out = await res.json();
+  if (!out.rows) { setStatus(`打分失败：${out.error}`); return; }
+  renderTable(out.rows);
+  setStatus(`完成（约束边 ${out.n_constrained}/${out.n_edges} 条）→ ${out.report}`);
+};
+
+function renderTable(rows) {
+  const box = document.getElementById("table");
+  const head = `<tr><th class="name">方案</th><th>边界P</th><th>边界R</th><th>边界F1</th>
+    <th>IoU</th><th>覆盖</th><th>多圈</th><th>组数</th><th>最大组</th></tr>`;
+  const body = rows.map((r, i) =>
+    `<tr class="${r.degenerate ? "degenerate" : (i === 0 ? "best" : "")}">
+      <td class="name">${r.label}</td><td>${r.p}</td><td>${r.r}</td><td><b>${r.f1}</b></td>
+      <td>${r.iou}</td><td>${r.cov}</td><td>${r.extra}</td>
+      <td>${r.groups}</td><td>${r.largest}</td></tr>`).join("");
+  box.innerHTML = `<table>${head}${body}</table>`;
+}
+
+/* ---------- boot ---------- */
+(async function boot() {
+  const geo = await (await fetch("/api/geo")).json();
+  state.geo = geo;
+  proj = makeProj(geo.blocks);
+  for (const f of geo.blocks) state.centroids[f.properties.block_id] = centroidOf(f);
+  vb = { ...proj.bounds };
+  render();
+
+  const arms = await (await fetch("/api/arms")).json();
+  const sel = document.getElementById("overlay");
+  for (const arm of arms) {
+    const opt = document.createElement("option");
+    opt.value = arm.stems.join("|");
+    opt.textContent = `${arm.label}（${arm.decoder}）`;
+    sel.appendChild(opt);
+  }
+  sel.onchange = async () => {
+    const stems = sel.value ? sel.value.split("|") : [];
+    if (!stems.length) { state.armGroups = null; render(); return; }
+    const res = await fetch("/api/groups?stem=" + encodeURIComponent(stems[0]));
+    state.armGroups = await res.json();
+    render();
+  };
+  setStatus("就绪：选一个 AOI 颜色，点击地块圈出你心中的 SoHo 可逛片区");
+})();
+</script>
+</body>
+</html>

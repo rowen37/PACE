@@ -1,0 +1,25 @@
+{
+  "dataset_id": "e85a7c3629adb1d8",
+  "annotator": "001",
+  "question_version": "street_aoi_pair_v1",
+  "question_count": 20,
+  "answered": 20,
+  "counts": {
+    "merge": 9,
+    "separate": 8,
+    "both_reasonable": 2,
+    "insufficient_evidence": 1
+  },
+  "binary_label_count": 17,
+  "boundary_encoding": {
+    "merge": 0,
+    "separate": 1,
+    "both_reasonable": null,
+    "insufficient_evidence": null
+  },
+  "matches_latest_project_snapshot": true,
+  "sha256": "6791a046e8b88c4667a1c2c198777e32ad7b6dc212866959bdb11d038460ca4b",
+  "source": "/Users/rogerbqw/Downloads/soho_street_aoi_pair_v1_001_e85a7c3629adb1d8.jsonl",
+  "imported_file": "/Users/rogerbqw/Downloads/penn_project/PACE/data/annotations/w5_street_aoi_v1/e85a7c3629adb1d8/imports/soho_street_aoi_pair_v1_001_e85a7c3629adb1d8.jsonl",
+  "scope": "single_annotator_development_pilot; no model training or scoring performed"
+}

@@ -8,5 +8,21 @@
   "flushing": {
     "bounds": [-73.836, 40.7565, -73.82, 40.7665],
     "frozen_note": "Main St corridor incl. Roosevelt Ave retail core and New World Mall; frozen 2026-11-15 before any model output was computed for this area"
+  },
+  "nomad": {
+    "bounds": [-73.993, 40.7385, -73.982, 40.747],
+    "frozen_note": "NoMad/Flatiron commercial core (5th Ave, Broadway, Madison Ave corridor, 23rd-30th St); frozen 2026-11-15 before any model output; chosen as same-fabric held-out area for browsing-dense retail"
+  },
+  "upper_west": {
+    "bounds": [-73.984, 40.7725, -73.971, 40.7872],
+    "frozen_note": "Upper West Side corridor window (Broadway/Columbus/Amsterdam/CPW, W 65th-82nd); frozen 2026-11-30 before any demo evaluation; stroll-only annotation round for the demo recommendation quality benchmark"
+  },
+  "east_village": {
+    "bounds": [-73.995, 40.7222, -73.9762, 40.7342],
+    "frozen_note": "East Village window (Houston-13th St, Bowery/2nd/1st Ave/Ave A); frozen 2026-11-30 before any demo evaluation; stroll-only annotation round for the demo recommendation quality benchmark"
+  },
+  "carnegie_hill": {
+    "bounds": [-73.956, 40.780, -73.949, 40.788],
+    "frozen_note": "Carnegie Hill residential-mixed negative-control window (86-94th St, Madison-5th Ave; residential blocks with a modest Madison Ave retail ribbon); frozen 2026-11-30 as the on-island negative-example area to balance the demo exam consensus; chosen for moderate mixed composition (residential-dominant with a thin retail ribbon, POI density far below East Village/SoHo but not a retail desert) before any annotation"
   }
 }

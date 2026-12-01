@@ -1,0 +1,1679 @@
+{
+  "agreement": {
+    "both_nonx_pairs": 186,
+    "cohens_kappa": 0.405,
+    "pabak": 0.097,
+    "raw_agreement": 0.548,
+    "two_pole_agreement": 0.968,
+    "two_pole_pairs": 62,
+    "x_answers": {
+      "001": 10,
+      "002": 8
+    }
+  },
+  "blocks": [
+    {
+      "001": "D",
+      "002": "D",
+      "area": "east_village",
+      "block": "b123",
+      "consensus": "D",
+      "question_id": "r0191"
+    },
+    {
+      "001": "A",
+      "002": "C",
+      "area": "upper_west",
+      "block": "b086",
+      "consensus": null,
+      "question_id": "r0077"
+    },
+    {
+      "001": "X",
+      "002": "X",
+      "area": "east_village",
+      "block": "b122",
+      "consensus": null,
+      "question_id": "r0190"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "east_village",
+      "block": "b044",
+      "consensus": "A",
+      "question_id": "r0121"
+    },
+    {
+      "001": "C",
+      "002": "A",
+      "area": "east_village",
+      "block": "b032",
+      "consensus": null,
+      "question_id": "r0109"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "upper_west",
+      "block": "b055",
+      "consensus": "A",
+      "question_id": "r0049"
+    },
+    {
+      "001": "B",
+      "002": "A",
+      "area": "upper_west",
+      "block": "b050",
+      "consensus": null,
+      "question_id": "r0044"
+    },
+    {
+      "001": "D",
+      "002": "A",
+      "area": "east_village",
+      "block": "b070",
+      "consensus": null,
+      "question_id": "r0144"
+    },
+    {
+      "001": "C",
+      "002": "A",
+      "area": "east_village",
+      "block": "b012",
+      "consensus": null,
+      "question_id": "r0091"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "east_village",
+      "block": "b084",
+      "consensus": "A",
+      "question_id": "r0157"
+    },
+    {
+      "001": "C",
+      "002": "D",
+      "area": "east_village",
+      "block": "b033",
+      "consensus": null,
+      "question_id": "r0110"
+    },
+    {
+      "001": "E",
+      "002": "E",
+      "area": "upper_west",
+      "block": "b059",
+      "consensus": "E",
+      "question_id": "r0053"
+    },
+    {
+      "001": "C",
+      "002": "E",
+      "area": "upper_west",
+      "block": "b033",
+      "consensus": null,
+      "question_id": "r0029"
+    },
+    {
+      "001": "B",
+      "002": "B",
+      "area": "upper_west",
+      "block": "b091",
+      "consensus": "B",
+      "question_id": "r0082"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "upper_west",
+      "block": "b016",
+      "consensus": "A",
+      "question_id": "r0013"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "upper_west",
+      "block": "b064",
+      "consensus": "A",
+      "question_id": "r0058"
+    },
+    {
+      "001": "E",
+      "002": "E",
+      "area": "upper_west",
+      "block": "b006",
+      "consensus": "E",
+      "question_id": "r0004"
+    },
+    {
+      "001": "C",
+      "002": "C",
+      "area": "east_village",
+      "block": "b031",
+      "consensus": "C",
+      "question_id": "r0108"
+    },
+    {
+      "001": "D",
+      "002": "B",
+      "area": "east_village",
+      "block": "b035",
+      "consensus": null,
+      "question_id": "r0112"
+    },
+    {
+      "001": "D",
+      "002": "C",
+      "area": "upper_west",
+      "block": "b012",
+      "consensus": null,
+      "question_id": "r0010"
+    },
+    {
+      "001": "E",
+      "002": "A",
+      "area": "upper_west",
+      "block": "b084",
+      "consensus": null,
+      "question_id": "r0075"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "east_village",
+      "block": "b080",
+      "consensus": "A",
+      "question_id": "r0153"
+    },
+    {
+      "001": "D",
+      "002": "A",
+      "area": "east_village",
+      "block": "b043",
+      "consensus": null,
+      "question_id": "r0120"
+    },
+    {
+      "001": "B",
+      "002": "D",
+      "area": "east_village",
+      "block": "b058",
+      "consensus": null,
+      "question_id": "r0134"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "east_village",
+      "block": "b113",
+      "consensus": "A",
+      "question_id": "r0183"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "upper_west",
+      "block": "b074",
+      "consensus": "A",
+      "question_id": "r0066"
+    },
+    {
+      "001": "A",
+      "002": "D",
+      "area": "upper_west",
+      "block": "b027",
+      "consensus": null,
+      "question_id": "r0023"
+    },
+    {
+      "001": "A",
+      "002": "B",
+      "area": "east_village",
+      "block": "b129",
+      "consensus": null,
+      "question_id": "r0197"
+    },
+    {
+      "001": "D",
+      "002": "C",
+      "area": "east_village",
+      "block": "b065",
+      "consensus": null,
+      "question_id": "r0140"
+    },
+    {
+      "001": "E",
+      "002": "D",
+      "area": "upper_west",
+      "block": "b077",
+      "consensus": null,
+      "question_id": "r0069"
+    },
+    {
+      "001": "B",
+      "002": "B",
+      "area": "east_village",
+      "block": "b116",
+      "consensus": "B",
+      "question_id": "r0184"
+    },
+    {
+      "001": "C",
+      "002": "A",
+      "area": "east_village",
+      "block": "b098",
+      "consensus": null,
+      "question_id": "r0169"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "east_village",
+      "block": "b126",
+      "consensus": "A",
+      "question_id": "r0194"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "east_village",
+      "block": "b095",
+      "consensus": "A",
+      "question_id": "r0166"
+    },
+    {
+      "001": "D",
+      "002": "D",
+      "area": "east_village",
+      "block": "b041",
+      "consensus": "D",
+      "question_id": "r0118"
+    },
+    {
+      "001": "A",
+      "002": "D",
+      "area": "east_village",
+      "block": "b077",
+      "consensus": null,
+      "question_id": "r0150"
+    },
+    {
+      "001": "C",
+      "002": "E",
+      "area": "east_village",
+      "block": "b019",
+      "consensus": null,
+      "question_id": "r0098"
+    },
+    {
+      "001": "C",
+      "002": "D",
+      "area": "east_village",
+      "block": "b037",
+      "consensus": null,
+      "question_id": "r0114"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "upper_west",
+      "block": "b026",
+      "consensus": "A",
+      "question_id": "r0022"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "east_village",
+      "block": "b082",
+      "consensus": "A",
+      "question_id": "r0155"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "upper_west",
+      "block": "b041",
+      "consensus": "A",
+      "question_id": "r0036"
+    },
+    {
+      "001": "D",
+      "002": "D",
+      "area": "upper_west",
+      "block": "b019",
+      "consensus": "D",
+      "question_id": "r0016"
+    },
+    {
+      "001": "C",
+      "002": "A",
+      "area": "east_village",
+      "block": "b107",
+      "consensus": null,
+      "question_id": "r0178"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "east_village",
+      "block": "b120",
+      "consensus": "A",
+      "question_id": "r0188"
+    },
+    {
+      "001": "D",
+      "002": "C",
+      "area": "east_village",
+      "block": "b036",
+      "consensus": null,
+      "question_id": "r0113"
+    },
+    {
+      "001": "X",
+      "002": "C",
+      "area": "upper_west",
+      "block": "b096",
+      "consensus": null,
+      "question_id": "r0085"
+    },
+    {
+      "001": "X",
+      "002": "D",
+      "area": "upper_west",
+      "block": "b018",
+      "consensus": null,
+      "question_id": "r0015"
+    },
+    {
+      "001": "C",
+      "002": "A",
+      "area": "east_village",
+      "block": "b075",
+      "consensus": null,
+      "question_id": "r0148"
+    },
+    {
+      "001": "C",
+      "002": "C",
+      "area": "east_village",
+      "block": "b128",
+      "consensus": "C",
+      "question_id": "r0196"
+    },
+    {
+      "001": "C",
+      "002": "A",
+      "area": "upper_west",
+      "block": "b036",
+      "consensus": null,
+      "question_id": "r0032"
+    },
+    {
+      "001": "B",
+      "002": "A",
+      "area": "east_village",
+      "block": "b086",
+      "consensus": null,
+      "question_id": "r0158"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "east_village",
+      "block": "b016",
+      "consensus": "A",
+      "question_id": "r0095"
+    },
+    {
+      "001": "A",
+      "002": "B",
+      "area": "east_village",
+      "block": "b029",
+      "consensus": null,
+      "question_id": "r0106"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "east_village",
+      "block": "b021",
+      "consensus": "A",
+      "question_id": "r0100"
+    },
+    {
+      "001": "E",
+      "002": "D",
+      "area": "upper_west",
+      "block": "b042",
+      "consensus": null,
+      "question_id": "r0037"
+    },
+    {
+      "001": "C",
+      "002": "C",
+      "area": "upper_west",
+      "block": "b035",
+      "consensus": "C",
+      "question_id": "r0031"
+    },
+    {
+      "001": "E",
+      "002": "C",
+      "area": "east_village",
+      "block": "b027",
+      "consensus": null,
+      "question_id": "r0105"
+    },
+    {
+      "001": "E",
+      "002": "B",
+      "area": "east_village",
+      "block": "b101",
+      "consensus": null,
+      "question_id": "r0172"
+    },
+    {
+      "001": "D",
+      "002": "C",
+      "area": "east_village",
+      "block": "b069",
+      "consensus": null,
+      "question_id": "r0143"
+    },
+    {
+      "001": "E",
+      "002": "D",
+      "area": "upper_west",
+      "block": "b034",
+      "consensus": null,
+      "question_id": "r0030"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "east_village",
+      "block": "b130",
+      "consensus": "A",
+      "question_id": "r0198"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "upper_west",
+      "block": "b005",
+      "consensus": "A",
+      "question_id": "r0003"
+    },
+    {
+      "001": "E",
+      "002": "D",
+      "area": "east_village",
+      "block": "b013",
+      "consensus": null,
+      "question_id": "r0092"
+    },
+    {
+      "001": "A",
+      "002": "C",
+      "area": "upper_west",
+      "block": "b066",
+      "consensus": null,
+      "question_id": "r0059"
+    },
+    {
+      "001": "C",
+      "002": "C",
+      "area": "east_village",
+      "block": "b053",
+      "consensus": "C",
+      "question_id": "r0129"
+    },
+    {
+      "001": "D",
+      "002": "E",
+      "area": "upper_west",
+      "block": "b011",
+      "consensus": null,
+      "question_id": "r0009"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "east_village",
+      "block": "b132",
+      "consensus": "A",
+      "question_id": "r0199"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "upper_west",
+      "block": "b090",
+      "consensus": "A",
+      "question_id": "r0081"
+    },
+    {
+      "001": "C",
+      "002": "C",
+      "area": "upper_west",
+      "block": "b010",
+      "consensus": "C",
+      "question_id": "r0008"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "east_village",
+      "block": "b061",
+      "consensus": "A",
+      "question_id": "r0137"
+    },
+    {
+      "001": "C",
+      "002": "C",
+      "area": "east_village",
+      "block": "b099",
+      "consensus": "C",
+      "question_id": "r0170"
+    },
+    {
+      "001": "E",
+      "002": "E",
+      "area": "upper_west",
+      "block": "b032",
+      "consensus": "E",
+      "question_id": "r0028"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "upper_west",
+      "block": "b029",
+      "consensus": "A",
+      "question_id": "r0025"
+    },
+    {
+      "001": "C",
+      "002": "C",
+      "area": "east_village",
+      "block": "b127",
+      "consensus": "C",
+      "question_id": "r0195"
+    },
+    {
+      "001": "B",
+      "002": "C",
+      "area": "upper_west",
+      "block": "b085",
+      "consensus": null,
+      "question_id": "r0076"
+    },
+    {
+      "001": "B",
+      "002": "X",
+      "area": "upper_west",
+      "block": "b088",
+      "consensus": null,
+      "question_id": "r0079"
+    },
+    {
+      "001": "B",
+      "002": "A",
+      "area": "east_village",
+      "block": "b081",
+      "consensus": null,
+      "question_id": "r0154"
+    },
+    {
+      "001": "D",
+      "002": "D",
+      "area": "east_village",
+      "block": "b011",
+      "consensus": "D",
+      "question_id": "r0090"
+    },
+    {
+      "001": "E",
+      "002": "E",
+      "area": "east_village",
+      "block": "b020",
+      "consensus": "E",
+      "question_id": "r0099"
+    },
+    {
+      "001": "B",
+      "002": "C",
+      "area": "east_village",
+      "block": "b059",
+      "consensus": null,
+      "question_id": "r0135"
+    },
+    {
+      "001": "D",
+      "002": "D",
+      "area": "east_village",
+      "block": "b054",
+      "consensus": "D",
+      "question_id": "r0130"
+    },
+    {
+      "001": "D",
+      "002": "D",
+      "area": "upper_west",
+      "block": "b007",
+      "consensus": "D",
+      "question_id": "r0005"
+    },
+    {
+      "001": "C",
+      "002": "A",
+      "area": "east_village",
+      "block": "b017",
+      "consensus": null,
+      "question_id": "r0096"
+    },
+    {
+      "001": "E",
+      "002": "E",
+      "area": "upper_west",
+      "block": "b087",
+      "consensus": "E",
+      "question_id": "r0078"
+    },
+    {
+      "001": "D",
+      "002": "D",
+      "area": "east_village",
+      "block": "b097",
+      "consensus": "D",
+      "question_id": "r0168"
+    },
+    {
+      "001": "D",
+      "002": "D",
+      "area": "upper_west",
+      "block": "b030",
+      "consensus": "D",
+      "question_id": "r0026"
+    },
+    {
+      "001": "B",
+      "002": "C",
+      "area": "upper_west",
+      "block": "b051",
+      "consensus": null,
+      "question_id": "r0045"
+    },
+    {
+      "001": "B",
+      "002": "B",
+      "area": "east_village",
+      "block": "b096",
+      "consensus": "B",
+      "question_id": "r0167"
+    },
+    {
+      "001": "D",
+      "002": "E",
+      "area": "upper_west",
+      "block": "b052",
+      "consensus": null,
+      "question_id": "r0046"
+    },
+    {
+      "001": "E",
+      "002": "E",
+      "area": "east_village",
+      "block": "b117",
+      "consensus": "E",
+      "question_id": "r0185"
+    },
+    {
+      "001": "D",
+      "002": "D",
+      "area": "upper_west",
+      "block": "b015",
+      "consensus": "D",
+      "question_id": "r0012"
+    },
+    {
+      "001": "D",
+      "002": "E",
+      "area": "upper_west",
+      "block": "b046",
+      "consensus": null,
+      "question_id": "r0041"
+    },
+    {
+      "001": "B",
+      "002": "B",
+      "area": "upper_west",
+      "block": "b073",
+      "consensus": "B",
+      "question_id": "r0065"
+    },
+    {
+      "001": "D",
+      "002": "D",
+      "area": "east_village",
+      "block": "b119",
+      "consensus": "D",
+      "question_id": "r0187"
+    },
+    {
+      "001": "B",
+      "002": "C",
+      "area": "upper_west",
+      "block": "b072",
+      "consensus": null,
+      "question_id": "r0064"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "east_village",
+      "block": "b023",
+      "consensus": "A",
+      "question_id": "r0101"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "east_village",
+      "block": "b090",
+      "consensus": "A",
+      "question_id": "r0161"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "upper_west",
+      "block": "b049",
+      "consensus": "A",
+      "question_id": "r0043"
+    },
+    {
+      "001": "D",
+      "002": "A",
+      "area": "east_village",
+      "block": "b079",
+      "consensus": null,
+      "question_id": "r0152"
+    },
+    {
+      "001": "C",
+      "002": "C",
+      "area": "upper_west",
+      "block": "b063",
+      "consensus": "C",
+      "question_id": "r0057"
+    },
+    {
+      "001": "C",
+      "002": "C",
+      "area": "upper_west",
+      "block": "b002",
+      "consensus": "C",
+      "question_id": "r0001"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "east_village",
+      "block": "b112",
+      "consensus": "A",
+      "question_id": "r0182"
+    },
+    {
+      "001": "X",
+      "002": "C",
+      "area": "east_village",
+      "block": "b045",
+      "consensus": null,
+      "question_id": "r0122"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "east_village",
+      "block": "b050",
+      "consensus": "A",
+      "question_id": "r0127"
+    },
+    {
+      "001": "C",
+      "002": "A",
+      "area": "upper_west",
+      "block": "b047",
+      "consensus": null,
+      "question_id": "r0042"
+    },
+    {
+      "001": "E",
+      "002": "D",
+      "area": "upper_west",
+      "block": "b056",
+      "consensus": null,
+      "question_id": "r0050"
+    },
+    {
+      "001": "B",
+      "002": "B",
+      "area": "east_village",
+      "block": "b048",
+      "consensus": "B",
+      "question_id": "r0125"
+    },
+    {
+      "001": "A",
+      "002": "C",
+      "area": "upper_west",
+      "block": "b060",
+      "consensus": null,
+      "question_id": "r0054"
+    },
+    {
+      "001": "C",
+      "002": "B",
+      "area": "east_village",
+      "block": "b092",
+      "consensus": null,
+      "question_id": "r0163"
+    },
+    {
+      "001": "A",
+      "002": "E",
+      "area": "east_village",
+      "block": "b093",
+      "consensus": null,
+      "question_id": "r0164"
+    },
+    {
+      "001": "A",
+      "002": "C",
+      "area": "east_village",
+      "block": "b088",
+      "consensus": null,
+      "question_id": "r0159"
+    },
+    {
+      "001": "X",
+      "002": "E",
+      "area": "east_village",
+      "block": "b008",
+      "consensus": null,
+      "question_id": "r0087"
+    },
+    {
+      "001": "X",
+      "002": "E",
+      "area": "upper_west",
+      "block": "b045",
+      "consensus": null,
+      "question_id": "r0040"
+    },
+    {
+      "001": "C",
+      "002": "D",
+      "area": "east_village",
+      "block": "b064",
+      "consensus": null,
+      "question_id": "r0139"
+    },
+    {
+      "001": "D",
+      "002": "D",
+      "area": "east_village",
+      "block": "b124",
+      "consensus": "D",
+      "question_id": "r0192"
+    },
+    {
+      "001": "D",
+      "002": "C",
+      "area": "east_village",
+      "block": "b118",
+      "consensus": null,
+      "question_id": "r0186"
+    },
+    {
+      "001": "D",
+      "002": "D",
+      "area": "upper_west",
+      "block": "b025",
+      "consensus": "D",
+      "question_id": "r0021"
+    },
+    {
+      "001": "C",
+      "002": "X",
+      "area": "east_village",
+      "block": "b026",
+      "consensus": null,
+      "question_id": "r0104"
+    },
+    {
+      "001": "A",
+      "002": "D",
+      "area": "east_village",
+      "block": "b047",
+      "consensus": null,
+      "question_id": "r0124"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "east_village",
+      "block": "b072",
+      "consensus": "A",
+      "question_id": "r0146"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "east_village",
+      "block": "b052",
+      "consensus": "A",
+      "question_id": "r0128"
+    },
+    {
+      "001": "X",
+      "002": "C",
+      "area": "east_village",
+      "block": "b040",
+      "consensus": null,
+      "question_id": "r0117"
+    },
+    {
+      "001": "A",
+      "002": "C",
+      "area": "east_village",
+      "block": "b060",
+      "consensus": null,
+      "question_id": "r0136"
+    },
+    {
+      "001": "D",
+      "002": "D",
+      "area": "east_village",
+      "block": "b039",
+      "consensus": "D",
+      "question_id": "r0116"
+    },
+    {
+      "001": "E",
+      "002": "E",
+      "area": "east_village",
+      "block": "b105",
+      "consensus": "E",
+      "question_id": "r0176"
+    },
+    {
+      "001": "C",
+      "002": "C",
+      "area": "east_village",
+      "block": "b049",
+      "consensus": "C",
+      "question_id": "r0126"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "upper_west",
+      "block": "b070",
+      "consensus": "A",
+      "question_id": "r0062"
+    },
+    {
+      "001": "A",
+      "002": "C",
+      "area": "upper_west",
+      "block": "b080",
+      "consensus": null,
+      "question_id": "r0072"
+    },
+    {
+      "001": "D",
+      "002": "D",
+      "area": "upper_west",
+      "block": "b078",
+      "consensus": "D",
+      "question_id": "r0070"
+    },
+    {
+      "001": "E",
+      "002": "E",
+      "area": "east_village",
+      "block": "b034",
+      "consensus": "E",
+      "question_id": "r0111"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "upper_west",
+      "block": "b008",
+      "consensus": "A",
+      "question_id": "r0006"
+    },
+    {
+      "001": "C",
+      "002": "E",
+      "area": "east_village",
+      "block": "b014",
+      "consensus": null,
+      "question_id": "r0093"
+    },
+    {
+      "001": "B",
+      "002": "A",
+      "area": "upper_west",
+      "block": "b071",
+      "consensus": null,
+      "question_id": "r0063"
+    },
+    {
+      "001": "D",
+      "002": "D",
+      "area": "east_village",
+      "block": "b110",
+      "consensus": "D",
+      "question_id": "r0180"
+    },
+    {
+      "001": "D",
+      "002": "C",
+      "area": "upper_west",
+      "block": "b039",
+      "consensus": null,
+      "question_id": "r0035"
+    },
+    {
+      "001": "C",
+      "002": "A",
+      "area": "east_village",
+      "block": "b108",
+      "consensus": null,
+      "question_id": "r0179"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "east_village",
+      "block": "b102",
+      "consensus": "A",
+      "question_id": "r0173"
+    },
+    {
+      "001": "C",
+      "002": "C",
+      "area": "east_village",
+      "block": "b104",
+      "consensus": "C",
+      "question_id": "r0175"
+    },
+    {
+      "001": "B",
+      "002": "C",
+      "area": "upper_west",
+      "block": "b082",
+      "consensus": null,
+      "question_id": "r0074"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "east_village",
+      "block": "b057",
+      "consensus": "A",
+      "question_id": "r0133"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "east_village",
+      "block": "b094",
+      "consensus": "A",
+      "question_id": "r0165"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "upper_west",
+      "block": "b057",
+      "consensus": "A",
+      "question_id": "r0051"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "east_village",
+      "block": "b007",
+      "consensus": "A",
+      "question_id": "r0086"
+    },
+    {
+      "001": "C",
+      "002": "C",
+      "area": "east_village",
+      "block": "b106",
+      "consensus": "C",
+      "question_id": "r0177"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "east_village",
+      "block": "b083",
+      "consensus": "A",
+      "question_id": "r0156"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "upper_west",
+      "block": "b061",
+      "consensus": "A",
+      "question_id": "r0055"
+    },
+    {
+      "001": "C",
+      "002": "B",
+      "area": "upper_west",
+      "block": "b043",
+      "consensus": null,
+      "question_id": "r0038"
+    },
+    {
+      "001": "A",
+      "002": "X",
+      "area": "east_village",
+      "block": "b121",
+      "consensus": null,
+      "question_id": "r0189"
+    },
+    {
+      "001": "A",
+      "002": "D",
+      "area": "east_village",
+      "block": "b046",
+      "consensus": null,
+      "question_id": "r0123"
+    },
+    {
+      "001": "A",
+      "002": "B",
+      "area": "east_village",
+      "block": "b025",
+      "consensus": null,
+      "question_id": "r0103"
+    },
+    {
+      "001": "E",
+      "002": "E",
+      "area": "east_village",
+      "block": "b139",
+      "consensus": "E",
+      "question_id": "r0202"
+    },
+    {
+      "001": "A",
+      "002": "C",
+      "area": "upper_west",
+      "block": "b004",
+      "consensus": null,
+      "question_id": "r0002"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "upper_west",
+      "block": "b024",
+      "consensus": "A",
+      "question_id": "r0020"
+    },
+    {
+      "001": "D",
+      "002": "D",
+      "area": "upper_west",
+      "block": "b067",
+      "consensus": "D",
+      "question_id": "r0060"
+    },
+    {
+      "001": "A",
+      "002": "C",
+      "area": "east_village",
+      "block": "b103",
+      "consensus": null,
+      "question_id": "r0174"
+    },
+    {
+      "001": "B",
+      "002": "C",
+      "area": "upper_west",
+      "block": "b031",
+      "consensus": null,
+      "question_id": "r0027"
+    },
+    {
+      "001": "D",
+      "002": "C",
+      "area": "upper_west",
+      "block": "b044",
+      "consensus": null,
+      "question_id": "r0039"
+    },
+    {
+      "001": "D",
+      "002": "D",
+      "area": "east_village",
+      "block": "b055",
+      "consensus": "D",
+      "question_id": "r0131"
+    },
+    {
+      "001": "E",
+      "002": "E",
+      "area": "upper_west",
+      "block": "b053",
+      "consensus": "E",
+      "question_id": "r0047"
+    },
+    {
+      "001": "X",
+      "002": "D",
+      "area": "east_village",
+      "block": "b030",
+      "consensus": null,
+      "question_id": "r0107"
+    },
+    {
+      "001": "D",
+      "002": "D",
+      "area": "east_village",
+      "block": "b133",
+      "consensus": "D",
+      "question_id": "r0200"
+    },
+    {
+      "001": "A",
+      "002": "D",
+      "area": "east_village",
+      "block": "b068",
+      "consensus": null,
+      "question_id": "r0142"
+    },
+    {
+      "001": "A",
+      "002": "D",
+      "area": "east_village",
+      "block": "b042",
+      "consensus": null,
+      "question_id": "r0119"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "east_village",
+      "block": "b066",
+      "consensus": "A",
+      "question_id": "r0141"
+    },
+    {
+      "001": "A",
+      "002": "C",
+      "area": "upper_west",
+      "block": "b017",
+      "consensus": null,
+      "question_id": "r0014"
+    },
+    {
+      "001": "A",
+      "002": "X",
+      "area": "east_village",
+      "block": "b015",
+      "consensus": null,
+      "question_id": "r0094"
+    },
+    {
+      "001": "A",
+      "002": "C",
+      "area": "upper_west",
+      "block": "b013",
+      "consensus": null,
+      "question_id": "r0011"
+    },
+    {
+      "001": "A",
+      "002": "C",
+      "area": "upper_west",
+      "block": "b081",
+      "consensus": null,
+      "question_id": "r0073"
+    },
+    {
+      "001": "E",
+      "002": "C",
+      "area": "upper_west",
+      "block": "b037",
+      "consensus": null,
+      "question_id": "r0033"
+    },
+    {
+      "001": "C",
+      "002": "X",
+      "area": "upper_west",
+      "block": "b092",
+      "consensus": null,
+      "question_id": "r0083"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "east_village",
+      "block": "b062",
+      "consensus": "A",
+      "question_id": "r0138"
+    },
+    {
+      "001": "C",
+      "002": "A",
+      "area": "east_village",
+      "block": "b038",
+      "consensus": null,
+      "question_id": "r0115"
+    },
+    {
+      "001": "E",
+      "002": "E",
+      "area": "east_village",
+      "block": "b125",
+      "consensus": "E",
+      "question_id": "r0193"
+    },
+    {
+      "001": "D",
+      "002": "E",
+      "area": "east_village",
+      "block": "b100",
+      "consensus": null,
+      "question_id": "r0171"
+    },
+    {
+      "001": "C",
+      "002": "E",
+      "area": "upper_west",
+      "block": "b022",
+      "consensus": null,
+      "question_id": "r0018"
+    },
+    {
+      "001": "C",
+      "002": "E",
+      "area": "upper_west",
+      "block": "b038",
+      "consensus": null,
+      "question_id": "r0034"
+    },
+    {
+      "001": "D",
+      "002": "D",
+      "area": "east_village",
+      "block": "b071",
+      "consensus": "D",
+      "question_id": "r0145"
+    },
+    {
+      "001": "D",
+      "002": "D",
+      "area": "upper_west",
+      "block": "b079",
+      "consensus": "D",
+      "question_id": "r0071"
+    },
+    {
+      "001": "D",
+      "002": "D",
+      "area": "upper_west",
+      "block": "b089",
+      "consensus": "D",
+      "question_id": "r0080"
+    },
+    {
+      "001": "B",
+      "002": "C",
+      "area": "east_village",
+      "block": "b111",
+      "consensus": null,
+      "question_id": "r0181"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "east_village",
+      "block": "b078",
+      "consensus": "A",
+      "question_id": "r0151"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "upper_west",
+      "block": "b075",
+      "consensus": "A",
+      "question_id": "r0067"
+    },
+    {
+      "001": "E",
+      "002": "E",
+      "area": "upper_west",
+      "block": "b028",
+      "consensus": "E",
+      "question_id": "r0024"
+    },
+    {
+      "001": "E",
+      "002": "E",
+      "area": "east_village",
+      "block": "b010",
+      "consensus": "E",
+      "question_id": "r0089"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "upper_west",
+      "block": "b062",
+      "consensus": "A",
+      "question_id": "r0056"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "upper_west",
+      "block": "b021",
+      "consensus": "A",
+      "question_id": "r0017"
+    },
+    {
+      "001": "A",
+      "002": "A",
+      "area": "upper_west",
+      "block": "b054",
+      "consensus": "A",
+      "question_id": "r0048"
+    },
+    {
+      "001": "D",
+      "002": "X",
+      "area": "upper_west",
+      "block": "b095",
+      "consensus": null,
+      "question_id": "r0084"
+    },
+    {
+      "001": "X",
+      "002": "X",
+      "area": "east_village",
+      "block": "b138",
+      "consensus": null,
+      "question_id": "r0201"
+    },
+    {
+      "001": "D",
+      "002": "D",
+      "area": "east_village",
+      "block": "b024",
+      "consensus": "D",
+      "question_id": "r0102"
+    },
+    {
+      "001": "X",
+      "002": "B",
+      "area": "upper_west",
+      "block": "b058",
+      "consensus": null,
+      "question_id": "r0052"
+    },
+    {
+      "001": "D",
+      "002": "D",
+      "area": "upper_west",
+      "block": "b009",
+      "consensus": "D",
+      "question_id": "r0007"
+    },
+    {
+      "001": "A",
+      "002": "B",
+      "area": "east_village",
+      "block": "b089",
+      "consensus": null,
+      "question_id": "r0160"
+    },
+    {
+      "001": "B",
+      "002": "B",
+      "area": "east_village",
+      "block": "b073",
+      "consensus": "B",
+      "question_id": "r0147"
+    },
+    {
+      "001": "B",
+      "002": "B",
+      "area": "east_village",
+      "block": "b056",
+      "consensus": "B",
+      "question_id": "r0132"
+    },
+    {
+      "001": "B",
+      "002": "C",
+      "area": "east_village",
+      "block": "b076",
+      "consensus": null,
+      "question_id": "r0149"
+    },
+    {
+      "001": "E",
+      "002": "E",
+      "area": "upper_west",
+      "block": "b023",
+      "consensus": "E",
+      "question_id": "r0019"
+    },
+    {
+      "001": "C",
+      "002": "D",
+      "area": "upper_west",
+      "block": "b076",
+      "consensus": null,
+      "question_id": "r0068"
+    },
+    {
+      "001": "C",
+      "002": "D",
+      "area": "east_village",
+      "block": "b018",
+      "consensus": null,
+      "question_id": "r0097"
+    },
+    {
+      "001": "A",
+      "002": "C",
+      "area": "east_village",
+      "block": "b091",
+      "consensus": null,
+      "question_id": "r0162"
+    },
+    {
+      "001": "B",
+      "002": "D",
+      "area": "east_village",
+      "block": "b009",
+      "consensus": null,
+      "question_id": "r0088"
+    },
+    {
+      "001": "A",
+      "002": "C",
+      "area": "upper_west",
+      "block": "b069",
+      "consensus": null,
+      "question_id": "r0061"
+    }
+  ],
+  "computed_at": "2026-11-30T15:39:40+00:00",
+  "consensus": {
+    "browse_pole_A": 46,
+    "middle_classes_BCD": 42,
+    "non_commercial_pole_E": 14,
+    "per_area_distribution": {
+      "east_village": {
+        "服务型": 13,
+        "混合": 8,
+        "目的型": 5,
+        "闲逛型": 27,
+        "非商业": 7
+      },
+      "upper_west": {
+        "服务型": 10,
+        "混合": 4,
+        "目的型": 2,
+        "闲逛型": 19,
+        "非商业": 7
+      }
+    },
+    "total": 102
+  },
+  "dataset": "demo_stroll_eval_v1",
+  "n_originals": 202,
+  "n_questions": 223,
+  "n_repeats": 21,
+  "repeat_self_consistency": [
+    {
+      "agree": 12,
+      "annotator": "001",
+      "rate": 0.571,
+      "total": 21
+    },
+    {
+      "agree": 11,
+      "annotator": "002",
+      "rate": 0.524,
+      "total": 21
+    }
+  ],
+  "rule": "strict consensus = both annotators non-X with the same value; repeats excluded, one vote per annotator per block",
+  "source_sha256": {
+    "ratings.json": "83de349e45aeb111ca7f93e10dabde47168192ca944397fcfdb19dfe993fd83b",
+    "responses/001.jsonl": "ca2f1c436234c11faca8772ec792d10dc0ae4ce887f3cd9ee9b28d499330c1fb",
+    "responses/002.jsonl": "522b29113edf60a54396ea6108c573f58976eaba63483cdcad32fe2fd8996890"
+  }
+}

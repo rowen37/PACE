@@ -1,0 +1,19 @@
+{
+  "areas": {
+    "east_village": {
+      "blocks": 119,
+      "blocks_with_points": 117,
+      "points_sha256": "44e3a03201a8557536ea242a3aaab1c863c5859d83078f94c7115b68a4fe71c1",
+      "total_points": 778
+    },
+    "upper_west": {
+      "blocks": 85,
+      "blocks_with_points": 85,
+      "points_sha256": "d167ad973dee718c260facf29abaaf4591d1e07395c4bac317036500f477a528",
+      "total_points": 525
+    }
+  },
+  "dedupe_m": 25.0,
+  "max_points_per_block": 8,
+  "sample_interval_m": 35.0
+}

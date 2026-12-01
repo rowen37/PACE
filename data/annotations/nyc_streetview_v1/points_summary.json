@@ -12,6 +12,12 @@
       "points_sha256": "dfddcd8342ef91406deb41c6d22c5f7da8c5c4768390459d19860841624ee030",
       "total_points": 196
     },
+    "nomad": {
+      "blocks": 58,
+      "blocks_with_points": 58,
+      "points_sha256": "ef0b7c061a1b5bcff07f83d093cd3dc9eeab5b3a37ac2f0728a8affbc360b64b",
+      "total_points": 366
+    },
     "soho": {
       "blocks": 67,
       "blocks_with_points": 67,

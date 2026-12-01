@@ -1,0 +1,13 @@
+{
+  "areas": {
+    "carnegie_hill": {
+      "blocks": 32,
+      "blocks_with_points": 32,
+      "points_sha256": "7bb6c0dd69da0c45328c6ef56fe583a4bae9d79b8a15cf9ffdafca28b3ae1591",
+      "total_points": 208
+    }
+  },
+  "dedupe_m": 25.0,
+  "max_points_per_block": 8,
+  "sample_interval_m": 35.0
+}

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SoHo · 路段 AOI 标注</title>
+<style>
+:root{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;color:#24342f;background:#f3f5f2;font-size:14px}*{box-sizing:border-box}body{margin:0}button,input,select,textarea{font:inherit}button{cursor:pointer;border:1px solid #d1dad4;background:white;border-radius:7px;padding:8px 12px;color:inherit}button:hover{background:#edf3ee}button:disabled{opacity:.4;cursor:default}header{background:#fff;border-bottom:1px solid #d9e0d9;padding:16px 24px;display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap}h1{font-size:21px;margin:0 0 5px}p{margin:7px 0;line-height:1.65}.muted{color:#64746e;font-size:12px}.tools{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.tools select{padding:7px;border:1px solid #d1dad4;border-radius:6px}.save{min-height:18px;font-size:12px;color:#42725b}#notice{padding:0 24px;color:#b34331;font-size:13px}main{max-width:1500px;margin:auto;padding:18px 24px}.intro{max-width:950px;margin-bottom:15px}.nav{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}.nav button{width:34px;padding:7px 0;font-size:12px}.nav .answered{background:#e2eee6}.nav .active{background:#24644a;color:white;border-color:#24644a}.layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(310px,1fr);gap:20px}.panel{background:white;border:1px solid #dce3dc;border-radius:12px;overflow:hidden}.mapbar{display:flex;align-items:center;justify-content:space-between;padding:10px 13px;gap:10px;flex-wrap:wrap}.mapbar button{padding:5px 10px}.maparea{position:relative;background:#f5f5ee}#map{width:100%;height:480px;display:block;touch-action:none;cursor:grab}#map:active{cursor:grabbing}.legend{padding:9px 13px;display:flex;gap:12px;flex-wrap:wrap;font-size:11px;color:#5f6f68}.dot{width:8px;height:8px;border-radius:50%;display:inline-block;margin-right:4px}.side{padding:20px}h2{font-size:18px;margin:0 0 13px}.street{padding:8px 11px;background:#fafafa;border-radius:7px;margin:7px 0;border-left:4px solid}.a{border-color:#c4513f}.b{border-color:#316bc2}.options{display:grid;gap:8px;margin:17px 0}.option{display:block;border:1px solid #dae0db;padding:11px;border-radius:8px;cursor:pointer;line-height:1.5}.option:has(input:checked){background:#eaf2ec;border-color:#2a7052}.option small{display:block;color:#69776e;padding-left:23px;font-size:12px}.side textarea{width:100%;padding:9px;border:1px solid #d3dcd6;border-radius:6px;margin-top:9px;resize:vertical}.bottom{display:flex;gap:8px;justify-content:space-between;margin-top:16px}.primary{background:#28674c;color:white;border-color:#28674c}.primary:hover{background:#20563f}.evidence{margin-top:18px}.evidence h3{font-size:16px;margin:12px 0 4px}.photos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:12px}.photo{background:white;border:1px solid #dce3dc;border-radius:9px;overflow:hidden;margin:0}.photo button{display:block;border:0;padding:0;width:100%;border-radius:0}.photo img{width:100%;height:165px;object-fit:cover;display:block}.photo figcaption{font-size:11px;padding:8px;line-height:1.7;color:#5a6d62}.photo.active{outline:2px solid #28674c}dialog{max-width:95vw;max-height:95vh;border:0;border-radius:10px;padding:16px}dialog::backdrop{background:#000b}dialog img{max-width:86vw;max-height:75vh;display:block}dialog p{max-width:800px;font-size:12px}.camera{cursor:pointer}.footer{font-size:11px;color:#738079;margin:18px 0}#empty{padding:20px;color:#b34331}@media(max-width:900px){.layout{grid-template-columns:1fr}#map{height:420px}.photos{grid-template-columns:repeat(2,minmax(0,1fr))}main{padding:14px}header{padding:14px}.side{padding:16px}}@media(max-width:450px){#map{height:340px}.photo img{height:115px}}
+</style></head>
+<body>
+<header><div><h1>SoHo · 路段属于同一片区吗？</h1><div class="muted">W5 试点 · 路段对 · 不展示模型结果</div></div>
+<div><div class="tools"><label>标注者 <select id="annotator"><option>001</option><option>002</option></select></label><button id="save">保存到项目</button><button id="export">导出 JSONL</button></div><div class="save" id="status" role="status" aria-live="polite">正在载入…</div></div></header>
+<div id="notice" role="alert"></div>
+<main>
+<div class="intro"><p><b>按你对这里的了解判断：</b>红色 A 与蓝色 B 能否共同属于一个内部连贯、与周边有区别的 AOI？请考虑两条路段整体和周边，不只看连接点。</p>
+<p class="muted">业态不同不等于必须分开；道路相接也不等于必须合并。没有合适尺度或不熟悉时，可以选「两种都合理」或「无法判断」。本轮只标范围关系，不要求填写主题词。</p></div>
+<div class="tools" style="justify-content:space-between;margin-bottom:10px"><b id="progress"></b><button id="unanswered">跳到未答题</button></div>
+<nav class="nav" id="nav" aria-label="题目导航"></nav>
+<div class="layout">
+<section class="panel"><div class="mapbar"><span><b>位置与周边</b> <span class="muted">◎ 连接点 · △ 相机朝向</span></span><div class="tools"><button id="zoom-in" aria-label="放大地图">＋</button><button id="zoom-out" aria-label="缩小地图">－</button><button id="local">当前路段</button><button id="overview">全区</button><label class="muted"><input id="show-poi" type="checkbox" checked> POI</label></div></div>
+<div class="maparea"><svg id="map" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="两条待标注路段及周边地图"></svg></div>
+<div class="legend"><span><i class="dot" style="background:#bd7052"></i>餐饮</span><span><i class="dot" style="background:#5e83ac"></i>购物</span><span><i class="dot" style="background:#9367a2"></i>文化娱乐</span><span><i class="dot" style="background:#a3aaa0"></i>其他</span><span>悬停 POI 查看原始类别</span></div></section>
+<section class="panel side"><h2 id="question-title"></h2><div id="street-a" class="street a"></div><div id="street-b" class="street b"></div>
+<p style="margin-top:15px"><b>这两条路段是否属于同一 AOI？</b></p>
+<div class="options" id="options">
+<label class="option"><input type="radio" name="answer" value="merge"> 属于同一片区<small>这里的连接不应成为片区边界。</small></label>
+<label class="option"><input type="radio" name="answer" value="separate"> 属于不同片区<small>这里适合作为两片区之间的边界。</small></label>
+<label class="option"><input type="radio" name="answer" value="both_reasonable"> 两种都合理<small>随尺度或目的变化，无法给唯一判断。</small></label>
+<label class="option"><input type="radio" name="answer" value="insufficient_evidence"> 不熟悉 / 证据不足，无法判断</label>
+</div>
+<label class="muted">判断依据（可选） <select id="basis"><option value="">不填写</option><option value="familiarity">我熟悉这里</option><option value="displayed_evidence">本页地图 / 街景</option><option value="both">两者都有</option></select></label>
+<textarea id="comment" rows="2" placeholder="备注（可选，例如：A 的中间其实就有变化）" aria-label="备注"></textarea>
+<div class="bottom"><button id="previous">上一题</button><button id="clear">撤回本题答案</button><button id="next" class="primary">下一题 →</button></div>
+<p class="muted">选择后自动保留草稿，可随时回来修改。</p></section>
+</div>
+<section class="evidence"><h3>附近已有街景 <span class="muted">点击放大；相机编号对应地图</span></h3><p class="muted">这些照片按拍摄点距离选取，<b>不保证拍到指定路段或连接处</b>。请对照位置、朝向和距离；照片不合适时，以你的实地了解为准，或选无法判断。</p><div class="photos" id="photos"></div></section>
+<div class="footer">路段是本轮判断单位，灰色 block 仅供定位。未答和不确定答案不作为「有边界」训练标签。<span id="dataset"></span></div>
+</main>
+<dialog id="photo-dialog"><button id="close-photo" style="float:right;margin-bottom:10px">关闭</button><img id="large-photo" alt="放大的街景照片"><p id="photo-caption"></p></dialog>
+<script id="payload" type="application/json">__PAYLOAD__</script>
+<script>
+'use strict';
+const DATA = JSON.parse(document.getElementById('payload').textContent);
+const $ = id => document.getElementById(id);
+const STREETS = Object.fromEntries(DATA.streets.map(s => [s.id,s]));
+const VALID = new Set(['merge','separate','both_reasonable','insufficient_evidence']);
+const esc = x => String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let current=0, answers={}, annotator='001', view, activeCamera=-1, saveTimer, saveChain=Promise.resolve(), generation=0, hydration=0, localOK=true, initialized=false;
+const localKey = who => `pace:${DATA.version}:${DATA.dataset_id}:${who}`;
+function readLocal(who){try{return JSON.parse(localStorage.getItem(localKey(who))||'null')}catch(e){localOK=false;return null}}
+function setStatus(message){$('status').textContent=message}
+function records(){return DATA.questions.filter(q=>VALID.has(answers[q.id]?.value)).map(q=>({area:DATA.area,street_ids:q.street_ids,annotator,value:answers[q.id].value,question_version:DATA.version,dataset_id:DATA.dataset_id,question_id:q.id,basis:answers[q.id].basis||null,comment:answers[q.id].comment?.trim()||null}));}
+function draft(){return {dataset_id:DATA.dataset_id,annotator,answers,current,updated_at:new Date().toISOString()}}
+function persist(){generation++;try{localStorage.setItem(localKey(annotator),JSON.stringify(draft()));setStatus('草稿已保存在本浏览器')}catch(e){localOK=false;setStatus('浏览器草稿保存失败，请保存到项目或导出')}
+  clearTimeout(saveTimer);if(location.protocol==='http:'||location.protocol==='https:')saveTimer=setTimeout(()=>saveProject(false),650);
+}
+function saveProject(explicit){
+  clearTimeout(saveTimer);
+  if(location.protocol==='file:'){setStatus('直接打开文件时请用「导出 JSONL」保存；项目保存需打开本地服务');return Promise.resolve()}
+  const snapshot={dataset_id:DATA.dataset_id,annotator,records:records(),draft:draft()},gen=generation;
+  saveChain=saveChain.catch(()=>{}).then(async()=>{try{const response=await fetch('/api/save',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(snapshot)});const result=await response.json();if(!response.ok)throw new Error(result.error||response.statusText);if(snapshot.annotator===annotator&&gen===generation){setStatus(`已保存到项目 · ${snapshot.records.length}/${DATA.questions.length} 题`);$('notice').textContent=''}return result}catch(e){if(snapshot.annotator===annotator){setStatus(localOK?'项目保存失败，浏览器草稿仍保留':'保存失败，请立即导出 JSONL');$('notice').textContent=`保存未成功：${e.message}。可重试保存或导出。`}if(explicit)throw e;}});return saveChain;
+}
+function updateAnswer(value){const q=DATA.questions[current];answers[q.id]={...answers[q.id],value,basis:$('basis').value,comment:$('comment').value};persist();renderNav()}
+function captureFields(){const q=DATA.questions[current];answers[q.id]={...answers[q.id],basis:$('basis').value,comment:$('comment').value};persist()}
+function renderNav(){const done=records().length;$('progress').textContent=`第 ${current+1} / ${DATA.questions.length} 题 · 已答 ${done}`;$('nav').innerHTML=DATA.questions.map((q,i)=>`<button data-index="${i}" class="${answers[q.id]?.value?'answered ':''}${i===current?'active':''}" aria-label="第 ${i+1} 题${answers[q.id]?.value?'，已答':''}">${i+1}</button>`).join('');$('previous').disabled=current===0;$('next').disabled=current===DATA.questions.length-1;}
+function bounds(points){const xs=points.map(p=>p[0]),ys=points.map(p=>p[1]);return [Math.min(...xs),Math.min(...ys),Math.max(...xs),Math.max(...ys)]}
+function fit(points){const b=bounds(points),span=Math.max(b[2]-b[0],b[3]-b[1],60),w=span*1.65,h=span*1.2;view=[(b[0]+b[2]-w)/2,(b[1]+b[3]-h)/2,w,h];renderMap()}
+function fitLocal(){const q=DATA.questions[current];fit(q.street_ids.flatMap(id=>STREETS[id].coords))}
+function near(p){return p[0]>=view[0]&&p[0]<=view[0]+view[2]&&p[1]>=view[1]&&p[1]<=view[1]+view[3]}
+function path(points){return points.map((p,i)=>`${i?'L':'M'}${p[0]},${p[1]}`).join(' ')}
+function midpoint(s){const c=s.coords;return c[Math.floor((c.length-1)/2)].map((x,i)=>(x+c[Math.ceil((c.length-1)/2)][i])/2)}
+function colour(category){if(category.startsWith('food_and_drink/'))return '#bd7052';if(category.startsWith('shopping/'))return '#5e83ac';if(/^(arts_and_entertainment|cultural_and_historic)\//.test(category))return '#9367a2';return '#a3aaa0'}
+function renderMap(){
+  const q=DATA.questions[current],size=view[2]/65,scale=view[2]/900;
+  const blocks=DATA.blocks.map(c=>`<path d="${path(c)} Z" fill="#e8ebe3" stroke="#d7ddd3" stroke-width=".6" vector-effect="non-scaling-stroke"/>`).join('');
+  const streets=DATA.streets.map(s=>`<path d="${path(s.coords)}" fill="none" stroke="#c5cec5" stroke-width="2" vector-effect="non-scaling-stroke"/>`).join('');
+  const dots=$('show-poi').checked?DATA.pois.filter(p=>near(p.xy)).map(p=>`<circle cx="${p.xy[0]}" cy="${p.xy[1]}" r="${scale*2.3}" fill="${colour(p.category)}" fill-opacity=".6"><title>${esc(p.category)}</title></circle>`).join(''):'';
+  const seen=new Set(q.street_ids.map(id=>STREETS[id].name));const labels=DATA.streets.filter(s=>near(midpoint(s))).sort((a,b)=>b.length_m-a.length_m).map(s=>{if(seen.has(s.name))return '';seen.add(s.name);const [x,y]=midpoint(s);return `<text x="${x}" y="${y-size*.6}" font-size="${size*.8}" text-anchor="middle" fill="#6d7a70" stroke="#f5f5ee" stroke-width="${size*.22}" paint-order="stroke">${esc(s.name)}</text>`}).join('');
+  const selected=q.street_ids.map((id,i)=>{const s=STREETS[id],p=midpoint(s),colour=i?'#316bc2':'#c4513f';return `<path d="${path(s.coords)}" fill="none" stroke="white" stroke-width="10" vector-effect="non-scaling-stroke"/><path d="${path(s.coords)}" fill="none" stroke="${colour}" stroke-width="6" stroke-linecap="round" vector-effect="non-scaling-stroke"/><text x="${p[0]}" y="${p[1]-size*.9}" font-size="${size}" text-anchor="middle" fill="${colour}" stroke="white" stroke-width="${size*.3}" paint-order="stroke" font-weight="700">${i?'B':'A'} · ${esc(s.name)}</text>`}).join('');
+  const cameras=q.photos.map((p,i)=>{const x=p.xy[0],y=p.xy[1],r=scale*(i===activeCamera?8:6),heading=Number.isFinite(p.heading)?p.heading:0;return `<g class="camera" data-photo="${i}"><path d="M0,${-r*2.7} L${-r},${-r*.9} L${r},${-r*.9} Z" transform="translate(${x},${y}) rotate(${heading})" fill="#52685a"/><circle cx="${x}" cy="${y}" r="${r}" fill="${i===activeCamera?'#1d5e40':'white'}" stroke="#425e4b" stroke-width="1.5" vector-effect="non-scaling-stroke"/><text x="${x}" y="${y+r*.45}" text-anchor="middle" fill="${i===activeCamera?'white':'#344d3b'}" font-size="${r*1.4}">${i+1}</text><title>照片 ${i+1} · ${esc(p.id)}</title></g>`}).join('');
+  const [jx,jy]=q.junction;
+  $('map').setAttribute('viewBox',view.join(' '));$('map').innerHTML=blocks+streets+dots+labels+selected+`<circle cx="${jx}" cy="${jy}" r="${scale*8}" fill="white" stroke="#344d3b" stroke-width="2" vector-effect="non-scaling-stroke"/><circle cx="${jx}" cy="${jy}" r="${scale*3}" fill="#344d3b"/>`+cameras;
+}
+function caption(p,i){return `照片 ${i+1} · ${STREETS[p.street_id].name} ${p.target} · 拍摄点距参考点 ${p.target_distance_m} m，距路段 ${p.street_distance_m} m · 朝向 ${p.heading==null?'未知':p.heading+'°'} · 原始机位 ${p.id}`}
+function render(){const q=DATA.questions[current],a=answers[q.id]||{};renderNav();$('question-title').textContent=`Q${current+1} · 判断连接关系`;
+  q.street_ids.forEach((id,i)=>{$(i?'street-b':'street-a').textContent=`${i?'B':'A'} · ${STREETS[id].name} · ${Math.round(STREETS[id].length_m)} m · ${id}`});
+  document.querySelectorAll('input[name=answer]').forEach(n=>n.checked=n.value===a.value);$('basis').value=a.basis||'';$('comment').value=a.comment||'';activeCamera=-1;fitLocal();
+  $('photos').innerHTML=q.photos.map((p,i)=>`<figure class="photo"><button data-photo="${i}" aria-label="放大照片 ${i+1}"><img src="${esc(p.src)}" alt="照片 ${i+1}，附近已有街景" loading="lazy"></button><figcaption>${esc(caption(p,i))}</figcaption></figure>`).join('');
+  if(!q.photos.length)$('photos').textContent='此处没有已下载街景。可以根据实地了解判断，或选无法判断。';
+}
+function go(index){if(index<0||index>=DATA.questions.length)return;current=index;persist();render()}
+function openPhoto(index){const p=DATA.questions[current].photos[index];if(!p)return;activeCamera=index;renderMap();$('large-photo').src=p.src;$('photo-caption').textContent=caption(p,index);$('photo-dialog').showModal()}
+async function switchAnnotator(who){clearTimeout(saveTimer);if(initialized&&who!==annotator)saveProject(false);initialized=true;const token=++hydration;annotator=who;const local=readLocal(who);answers=local?.answers||{};current=Math.min(local?.current||0,DATA.questions.length-1);generation++;render();setStatus(local?'已恢复本浏览器草稿':'尚未作答');
+  if(local||location.protocol==='file:')return;
+  const initialGeneration=generation;
+  try{const r=await fetch(`/api/state?annotator=${encodeURIComponent(who)}&dataset_id=${DATA.dataset_id}`);const state=await r.json();if(!r.ok)throw new Error(state.error||'载入失败');if(token!==hydration||generation!==initialGeneration)return;if(state.draft){answers=state.draft.answers||{};current=state.draft.current||0;render();setStatus('已恢复项目中的标注')}}catch(e){if(token===hydration)$('notice').textContent='无法载入项目保存记录；当前草稿可继续使用。'}
+}
+function downloadAnswers(){const rows=records();if(!rows.length){setStatus('还没有答案可导出');return}const blob=new Blob([rows.map(r=>JSON.stringify(r)).join('\n')+'\n'],{type:'application/x-ndjson;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=`${DATA.area}_${DATA.version}_${annotator}_${DATA.dataset_id}.jsonl`;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);setStatus(`已导出 ${rows.length} 条答案`)}
+$('annotator').addEventListener('change',e=>switchAnnotator(e.target.value));$('options').addEventListener('change',e=>{if(e.target.name==='answer')updateAnswer(e.target.value)});$('basis').addEventListener('change',captureFields);$('comment').addEventListener('input',captureFields);
+$('nav').addEventListener('click',e=>{const b=e.target.closest('button[data-index]');if(b)go(Number(b.dataset.index))});$('previous').onclick=()=>go(current-1);$('next').onclick=()=>go(current+1);$('unanswered').onclick=()=>{const i=DATA.questions.findIndex(q=>!answers[q.id]?.value);if(i>=0)go(i);else setStatus('本轮题目已全部作答')};$('clear').onclick=()=>{delete answers[DATA.questions[current].id];persist();render()};$('export').onclick=downloadAnswers;$('save').onclick=()=>saveProject(true).catch(()=>{});
+$('local').onclick=fitLocal;$('overview').onclick=()=>fit(DATA.streets.flatMap(s=>s.coords));function zoom(f){view=[view[0]+view[2]*(1-f)/2,view[1]+view[3]*(1-f)/2,view[2]*f,view[3]*f];renderMap()}$('zoom-in').onclick=()=>zoom(.75);$('zoom-out').onclick=()=>zoom(1.3333);$('show-poi').onchange=renderMap;
+$('photos').onclick=e=>{const b=e.target.closest('[data-photo]');if(b)openPhoto(Number(b.dataset.photo))};$('map').onclick=e=>{const g=e.target.closest('[data-photo]');if(g)openPhoto(Number(g.dataset.photo))};$('close-photo').onclick=()=>$('photo-dialog').close();
+let drag=null;$('map').addEventListener('pointerdown',e=>{if(e.target.closest('[data-photo]'))return;drag={x:e.clientX,y:e.clientY,view:[...view]};$('map').setPointerCapture(e.pointerId)});$('map').addEventListener('pointermove',e=>{if(!drag)return;const rect=$('map').getBoundingClientRect(),scale=Math.max(drag.view[2]/rect.width,drag.view[3]/rect.height);view=[drag.view[0]-(e.clientX-drag.x)*scale,drag.view[1]-(e.clientY-drag.y)*scale,drag.view[2],drag.view[3]];renderMap()});$('map').addEventListener('pointerup',()=>drag=null);$('map').addEventListener('pointercancel',()=>drag=null);
+$('map').addEventListener('wheel',e=>{e.preventDefault();zoom(e.deltaY<0?.85:1/.85)},{passive:false});
+document.addEventListener('keydown',e=>{if(/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)||$('photo-dialog').open)return;if(e.key==='ArrowRight')go(current+1);if(e.key==='ArrowLeft')go(current-1);if(['1','2','3','4'].includes(e.key)){const value=[...VALID][Number(e.key)-1];updateAnswer(value);render()}});
+$('dataset').textContent=`题集 ${DATA.dataset_id} · ${DATA.questions.length}/${DATA.protocol.graph_edge_count} 条图边 · 单人开发试点`;
+switchAnnotator(annotator);
+</script></body></html>

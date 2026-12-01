@@ -1,0 +1,310 @@
+{
+  "agreement": {
+    "both_nonx_pairs": 31,
+    "cohens_kappa": 0.456,
+    "pabak": 0.29,
+    "raw_agreement": 0.645,
+    "two_pole_agreement": 1.0,
+    "two_pole_pairs": 13,
+    "x_answers": {
+      "001": 0,
+      "002": 1
+    }
+  },
+  "blocks": [
+    {
+      "001": "E",
+      "002": "E",
+      "area": "carnegie_hill",
+      "block": "b035",
+      "consensus": "E",
+      "question_id": "r0026"
+    },
+    {
+      "001": "E",
+      "002": "E",
+      "area": "carnegie_hill",
+      "block": "b019",
+      "consensus": "E",
+      "question_id": "r0014"
+    },
+    {
+      "001": "E",
+      "002": "E",
+      "area": "carnegie_hill",
+      "block": "b015",
+      "consensus": "E",
+      "question_id": "r0010"
+    },
+    {
+      "001": "D",
+      "002": "D",
+      "area": "carnegie_hill",
+      "block": "b009",
+      "consensus": "D",
+      "question_id": "r0005"
+    },
+    {
+      "001": "E",
+      "002": "X",
+      "area": "carnegie_hill",
+      "block": "b020",
+      "consensus": null,
+      "question_id": "r0015"
+    },
+    {
+      "001": "E",
+      "002": "E",
+      "area": "carnegie_hill",
+      "block": "b023",
+      "consensus": "E",
+      "question_id": "r0018"
+    },
+    {
+      "001": "B",
+      "002": "D",
+      "area": "carnegie_hill",
+      "block": "b032",
+      "consensus": null,
+      "question_id": "r0025"
+    },
+    {
+      "001": "D",
+      "002": "D",
+      "area": "carnegie_hill",
+      "block": "b040",
+      "consensus": "D",
+      "question_id": "r0031"
+    },
+    {
+      "001": "B",
+      "002": "B",
+      "area": "carnegie_hill",
+      "block": "b017",
+      "consensus": "B",
+      "question_id": "r0012"
+    },
+    {
+      "001": "C",
+      "002": "B",
+      "area": "carnegie_hill",
+      "block": "b006",
+      "consensus": null,
+      "question_id": "r0002"
+    },
+    {
+      "001": "B",
+      "002": "E",
+      "area": "carnegie_hill",
+      "block": "b038",
+      "consensus": null,
+      "question_id": "r0029"
+    },
+    {
+      "001": "E",
+      "002": "E",
+      "area": "carnegie_hill",
+      "block": "b030",
+      "consensus": "E",
+      "question_id": "r0023"
+    },
+    {
+      "001": "D",
+      "002": "B",
+      "area": "carnegie_hill",
+      "block": "b021",
+      "consensus": null,
+      "question_id": "r0016"
+    },
+    {
+      "001": "D",
+      "002": "B",
+      "area": "carnegie_hill",
+      "block": "b039",
+      "consensus": null,
+      "question_id": "r0030"
+    },
+    {
+      "001": "D",
+      "002": "D",
+      "area": "carnegie_hill",
+      "block": "b037",
+      "consensus": "D",
+      "question_id": "r0028"
+    },
+    {
+      "001": "B",
+      "002": "D",
+      "area": "carnegie_hill",
+      "block": "b042",
+      "consensus": null,
+      "question_id": "r0032"
+    },
+    {
+      "001": "E",
+      "002": "E",
+      "area": "carnegie_hill",
+      "block": "b022",
+      "consensus": "E",
+      "question_id": "r0017"
+    },
+    {
+      "001": "C",
+      "002": "B",
+      "area": "carnegie_hill",
+      "block": "b024",
+      "consensus": null,
+      "question_id": "r0019"
+    },
+    {
+      "001": "B",
+      "002": "D",
+      "area": "carnegie_hill",
+      "block": "b007",
+      "consensus": null,
+      "question_id": "r0003"
+    },
+    {
+      "001": "D",
+      "002": "D",
+      "area": "carnegie_hill",
+      "block": "b014",
+      "consensus": "D",
+      "question_id": "r0009"
+    },
+    {
+      "001": "D",
+      "002": "D",
+      "area": "carnegie_hill",
+      "block": "b018",
+      "consensus": "D",
+      "question_id": "r0013"
+    },
+    {
+      "001": "D",
+      "002": "E",
+      "area": "carnegie_hill",
+      "block": "b036",
+      "consensus": null,
+      "question_id": "r0027"
+    },
+    {
+      "001": "B",
+      "002": "E",
+      "area": "carnegie_hill",
+      "block": "b013",
+      "consensus": null,
+      "question_id": "r0008"
+    },
+    {
+      "001": "E",
+      "002": "E",
+      "area": "carnegie_hill",
+      "block": "b027",
+      "consensus": "E",
+      "question_id": "r0021"
+    },
+    {
+      "001": "E",
+      "002": "E",
+      "area": "carnegie_hill",
+      "block": "b031",
+      "consensus": "E",
+      "question_id": "r0024"
+    },
+    {
+      "001": "E",
+      "002": "E",
+      "area": "carnegie_hill",
+      "block": "b008",
+      "consensus": "E",
+      "question_id": "r0004"
+    },
+    {
+      "001": "E",
+      "002": "E",
+      "area": "carnegie_hill",
+      "block": "b012",
+      "consensus": "E",
+      "question_id": "r0007"
+    },
+    {
+      "001": "D",
+      "002": "D",
+      "area": "carnegie_hill",
+      "block": "b029",
+      "consensus": "D",
+      "question_id": "r0022"
+    },
+    {
+      "001": "D",
+      "002": "B",
+      "area": "carnegie_hill",
+      "block": "b005",
+      "consensus": null,
+      "question_id": "r0001"
+    },
+    {
+      "001": "E",
+      "002": "E",
+      "area": "carnegie_hill",
+      "block": "b016",
+      "consensus": "E",
+      "question_id": "r0011"
+    },
+    {
+      "001": "E",
+      "002": "E",
+      "area": "carnegie_hill",
+      "block": "b010",
+      "consensus": "E",
+      "question_id": "r0006"
+    },
+    {
+      "001": "E",
+      "002": "E",
+      "area": "carnegie_hill",
+      "block": "b025",
+      "consensus": "E",
+      "question_id": "r0020"
+    }
+  ],
+  "computed_at": "2026-11-30T20:23:02+00:00",
+  "consensus": {
+    "browse_pole_A": 0,
+    "middle_classes_BCD": 7,
+    "non_commercial_pole_E": 13,
+    "per_area_distribution": {
+      "carnegie_hill": {
+        "服务型": 6,
+        "目的型": 1,
+        "非商业": 13
+      }
+    },
+    "total": 20
+  },
+  "dataset": "demo_stroll_eval_v1",
+  "n_originals": 32,
+  "n_questions": 36,
+  "n_repeats": 4,
+  "repeat_self_consistency": [
+    {
+      "agree": 4,
+      "annotator": "001",
+      "rate": 1.0,
+      "total": 4
+    },
+    {
+      "agree": 2,
+      "annotator": "002",
+      "rate": 0.5,
+      "total": 4
+    }
+  ],
+  "rule": "strict consensus = both annotators non-X with the same value; repeats excluded, one vote per annotator per block",
+  "source_sha256": {
+    "ratings.json": "0c893eceec5efee033cecb1e7afd74ca9fb6d7135bde2b74521b6815bbf5ed89",
+    "responses/001.jsonl": "6da55e1431a960e4dc722d915d571cd2d54a21f466602e2c00b8cd9ccd718558",
+    "responses/002.jsonl": "a5791640779351351fe4b40d47d92431bf6152a73c09a0b6b006b76b94485c6a"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "areas": [
+    "upper_west",
+    "east_village"
+  ],
+  "blocks": 202,
+  "counts": {
+    "repeats": 21,
+    "total": 223
+  },
+  "field": "stroll",
+  "instrument": "identical wording/options to nyc_streetview_v1 stroll round",
+  "ratings_sha256": "83de349e45aeb111ca7f93e10dabde47168192ca944397fcfdb19dfe993fd83b",
+  "repeat_count": 21,
+  "repeat_fraction": 0.1,
+  "seed": 20261130,
+  "spec": {
+    "hint": "只依据照片判断主要业态形态与逛法；判断不了选「看不出」。",
+    "options": [
+      {
+        "key": "A",
+        "label": "闲逛型：逛街看店为主，走路本身就是体验"
+      },
+      {
+        "key": "B",
+        "label": "目的型：一站一停，吃饭办事为主（如小吃街）"
+      },
+      {
+        "key": "C",
+        "label": "混合：既有可逛的店，也有目的地式的点"
+      },
+      {
+        "key": "D",
+        "label": "服务型：生活服务为主（超市、理发、药房等）"
+      },
+      {
+        "key": "E",
+        "label": "非商业街面"
+      }
+    ],
+    "question": "【街区类型】这片街区更适合哪种逛法？"
+  },
+  "unsure": {
+    "key": "X",
+    "label": "看不出 / 证据不足"
+  }
+}

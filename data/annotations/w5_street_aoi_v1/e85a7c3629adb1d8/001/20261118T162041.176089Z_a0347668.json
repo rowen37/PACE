@@ -1,0 +1,281 @@
+{
+  "dataset_id": "e85a7c3629adb1d8",
+  "annotator": "001",
+  "records": [
+    {
+      "area": "soho",
+      "street_ids": [
+        "st0070",
+        "st0177"
+      ],
+      "annotator": "001",
+      "value": "merge",
+      "question_version": "street_aoi_pair_v1",
+      "dataset_id": "e85a7c3629adb1d8",
+      "question_id": "soho:st0070:st0177",
+      "basis": null,
+      "comment": null
+    },
+    {
+      "area": "soho",
+      "street_ids": [
+        "st0117",
+        "st0197"
+      ],
+      "annotator": "001",
+      "value": "separate",
+      "question_version": "street_aoi_pair_v1",
+      "dataset_id": "e85a7c3629adb1d8",
+      "question_id": "soho:st0117:st0197",
+      "basis": null,
+      "comment": null
+    },
+    {
+      "area": "soho",
+      "street_ids": [
+        "st0045",
+        "st0162"
+      ],
+      "annotator": "001",
+      "value": "separate",
+      "question_version": "street_aoi_pair_v1",
+      "dataset_id": "e85a7c3629adb1d8",
+      "question_id": "soho:st0045:st0162",
+      "basis": null,
+      "comment": null
+    },
+    {
+      "area": "soho",
+      "street_ids": [
+        "st0024",
+        "st0096"
+      ],
+      "annotator": "001",
+      "value": "merge",
+      "question_version": "street_aoi_pair_v1",
+      "dataset_id": "e85a7c3629adb1d8",
+      "question_id": "soho:st0024:st0096",
+      "basis": null,
+      "comment": null
+    },
+    {
+      "area": "soho",
+      "street_ids": [
+        "st0036",
+        "st0099"
+      ],
+      "annotator": "001",
+      "value": "separate",
+      "question_version": "street_aoi_pair_v1",
+      "dataset_id": "e85a7c3629adb1d8",
+      "question_id": "soho:st0036:st0099",
+      "basis": null,
+      "comment": null
+    },
+    {
+      "area": "soho",
+      "street_ids": [
+        "st0010",
+        "st0201"
+      ],
+      "annotator": "001",
+      "value": "both_reasonable",
+      "question_version": "street_aoi_pair_v1",
+      "dataset_id": "e85a7c3629adb1d8",
+      "question_id": "soho:st0010:st0201",
+      "basis": null,
+      "comment": null
+    },
+    {
+      "area": "soho",
+      "street_ids": [
+        "st0006",
+        "st0167"
+      ],
+      "annotator": "001",
+      "value": "merge",
+      "question_version": "street_aoi_pair_v1",
+      "dataset_id": "e85a7c3629adb1d8",
+      "question_id": "soho:st0006:st0167",
+      "basis": null,
+      "comment": null
+    },
+    {
+      "area": "soho",
+      "street_ids": [
+        "st0084",
+        "st0182"
+      ],
+      "annotator": "001",
+      "value": "separate",
+      "question_version": "street_aoi_pair_v1",
+      "dataset_id": "e85a7c3629adb1d8",
+      "question_id": "soho:st0084:st0182",
+      "basis": null,
+      "comment": null
+    },
+    {
+      "area": "soho",
+      "street_ids": [
+        "st0006",
+        "st0166"
+      ],
+      "annotator": "001",
+      "value": "merge",
+      "question_version": "street_aoi_pair_v1",
+      "dataset_id": "e85a7c3629adb1d8",
+      "question_id": "soho:st0006:st0166",
+      "basis": null,
+      "comment": null
+    },
+    {
+      "area": "soho",
+      "street_ids": [
+        "st0204",
+        "st0205"
+      ],
+      "annotator": "001",
+      "value": "merge",
+      "question_version": "street_aoi_pair_v1",
+      "dataset_id": "e85a7c3629adb1d8",
+      "question_id": "soho:st0204:st0205",
+      "basis": null,
+      "comment": null
+    },
+    {
+      "area": "soho",
+      "street_ids": [
+        "st0064",
+        "st0137"
+      ],
+      "annotator": "001",
+      "value": "separate",
+      "question_version": "street_aoi_pair_v1",
+      "dataset_id": "e85a7c3629adb1d8",
+      "question_id": "soho:st0064:st0137",
+      "basis": null,
+      "comment": null
+    },
+    {
+      "area": "soho",
+      "street_ids": [
+        "st0030",
+        "st0173"
+      ],
+      "annotator": "001",
+      "value": "separate",
+      "question_version": "street_aoi_pair_v1",
+      "dataset_id": "e85a7c3629adb1d8",
+      "question_id": "soho:st0030:st0173",
+      "basis": null,
+      "comment": null
+    },
+    {
+      "area": "soho",
+      "street_ids": [
+        "st0065",
+        "st0132"
+      ],
+      "annotator": "001",
+      "value": "separate",
+      "question_version": "street_aoi_pair_v1",
+      "dataset_id": "e85a7c3629adb1d8",
+      "question_id": "soho:st0065:st0132",
+      "basis": null,
+      "comment": null
+    },
+    {
+      "area": "soho",
+      "street_ids": [
+        "st0018",
+        "st0202"
+      ],
+      "annotator": "001",
+      "value": "both_reasonable",
+      "question_version": "street_aoi_pair_v1",
+      "dataset_id": "e85a7c3629adb1d8",
+      "question_id": "soho:st0018:st0202",
+      "basis": null,
+      "comment": null
+    }
+  ],
+  "draft": {
+    "dataset_id": "e85a7c3629adb1d8",
+    "annotator": "001",
+    "answers": {
+      "soho:st0070:st0177": {
+        "value": "merge",
+        "basis": "",
+        "comment": ""
+      },
+      "soho:st0117:st0197": {
+        "value": "separate",
+        "basis": "",
+        "comment": ""
+      },
+      "soho:st0045:st0162": {
+        "value": "separate",
+        "basis": "",
+        "comment": ""
+      },
+      "soho:st0024:st0096": {
+        "value": "merge",
+        "basis": "",
+        "comment": ""
+      },
+      "soho:st0036:st0099": {
+        "value": "separate",
+        "basis": "",
+        "comment": ""
+      },
+      "soho:st0010:st0201": {
+        "value": "both_reasonable",
+        "basis": "",
+        "comment": ""
+      },
+      "soho:st0006:st0167": {
+        "value": "merge",
+        "basis": "",
+        "comment": ""
+      },
+      "soho:st0084:st0182": {
+        "value": "separate",
+        "basis": "",
+        "comment": ""
+      },
+      "soho:st0006:st0166": {
+        "value": "merge",
+        "basis": "",
+        "comment": ""
+      },
+      "soho:st0204:st0205": {
+        "value": "merge",
+        "basis": "",
+        "comment": ""
+      },
+      "soho:st0064:st0137": {
+        "value": "separate",
+        "basis": "",
+        "comment": ""
+      },
+      "soho:st0030:st0173": {
+        "value": "separate",
+        "basis": "",
+        "comment": ""
+      },
+      "soho:st0065:st0132": {
+        "value": "separate",
+        "basis": "",
+        "comment": ""
+      },
+      "soho:st0018:st0202": {
+        "value": "both_reasonable",
+        "basis": "",
+        "comment": ""
+      }
+    },
+    "current": 13,
+    "updated_at": "2026-11-18T16:20:41.169Z"
+  },
+  "saved_at": "2026-11-18T16:20:41.176172+00:00"
+}
