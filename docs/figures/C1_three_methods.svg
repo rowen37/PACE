@@ -1,0 +1,68 @@
+<svg viewBox="0 0 1180 540" width="1180" height="540" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<marker id="c" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#1A2332"/></marker>
+</defs>
+<rect width="1180" height="540" fill="white"/>
+<text x="40" y="42" font-size="19" font-weight="700" fill="#1A2332" font-family="-apple-system,PingFang SC,sans-serif">C1 · 三个打分头，同一台生长机器</text>
+<text x="40" y="64" font-size="11" fill="#9AA3AF" font-family="-apple-system,PingFang SC,sans-serif">可替换的只有"给单元打分"这一步；生长、步行预算、验收门槛完全一致（保证对比公平）</text>
+
+<!-- 方法一：统计配方 -->
+<g font-family="-apple-system,PingFang SC,sans-serif">
+<rect x="50" y="100" width="330" height="380" rx="12" fill="#F4F8FC" stroke="#2E5EAA" stroke-width="2.2"/>
+<text x="215" y="130" font-size="14" text-anchor="middle" fill="#2E5EAA" font-weight="800">① 统计配方（胜出）</text>
+<text x="215" y="152" font-size="10.5" text-anchor="middle" fill="#4A5568">手工公式 · 零标签 · 零训练</text>
+<rect x="75" y="172" width="280" height="46" rx="8" fill="white" stroke="#2E5EAA" stroke-width="1.2"/>
+<text x="215" y="200" font-size="11" text-anchor="middle" fill="#1A2332">输入：单元内主题店数 · 店密度</text>
+<rect x="75" y="228" width="280" height="46" rx="8" fill="white" stroke="#2E5EAA" stroke-width="1.2"/>
+<text x="215" y="250" font-size="11" text-anchor="middle" fill="#1A2332">功能熵（业态多样性）</text>
+<text x="215" y="266" font-size="11" text-anchor="middle" fill="#1A2332">形状紧凑度</text>
+<rect x="75" y="292" width="280" height="56" rx="8" fill="#9DC3E6" stroke="#2E5EAA" stroke-width="1.4"/>
+<text x="215" y="315" font-size="11.5" text-anchor="middle" fill="#1A2332" font-weight="700">分 = log(店数) + log(密度)</text>
+<text x="215" y="333" font-size="11.5" text-anchor="middle" fill="#1A2332" font-weight="700">+ 熵 + 紧凑度</text>
+<text x="215" y="378" font-size="10.5" text-anchor="middle" fill="#4A5568">为什么赢：构成信号本身就是</text>
+<text x="215" y="394" font-size="10.5" text-anchor="middle" fill="#4A5568">"值得逛"的直接代理</text>
+<text x="215" y="410" font-size="10.5" text-anchor="middle" fill="#4A5568">（与 E&C 元分析最强相关项对齐）</text>
+<rect x="95" y="432" width="240" height="30" rx="15" fill="#2E5EAA"/>
+<text x="215" y="452" font-size="11.5" text-anchor="middle" fill="white" font-weight="700">均衡考卷查准 73.2%</text>
+</g>
+
+<!-- 方法二：GCN -->
+<g font-family="-apple-system,PingFang SC,sans-serif">
+<rect x="425" y="100" width="330" height="380" rx="12" fill="#F0F2F5" stroke="#7A8BA3" stroke-width="1.8"/>
+<text x="590" y="130" font-size="14" text-anchor="middle" fill="#1A2332" font-weight="700">② GCN 学习打分（负结果）</text>
+<text x="590" y="152" font-size="10.5" text-anchor="middle" fill="#4A5568">多跳图平滑 + 岭回归 · 93 块标签训练</text>
+<rect x="450" y="172" width="280" height="46" rx="8" fill="white" stroke="#7A8BA3" stroke-width="1.1"/>
+<text x="590" y="200" font-size="11" text-anchor="middle" fill="#1A2332">输入：块特征（104 类 POI 计数 + 几何）</text>
+<rect x="450" y="228" width="280" height="46" rx="8" fill="white" stroke="#7A8BA3" stroke-width="1.1"/>
+<text x="590" y="250" font-size="11" text-anchor="middle" fill="#1A2332">块邻接图：A_hat^k 平滑</text>
+<text x="590" y="266" font-size="11" text-anchor="middle" fill="#1A2332">（k 跳邻居平均，CV 选 k）</text>
+<rect x="450" y="292" width="280" height="56" rx="8" fill="#D7DCE3" stroke="#7A8BA3" stroke-width="1.3"/>
+<text x="590" y="315" font-size="11.5" text-anchor="middle" fill="#1A2332" font-weight="700">ridge → P(闲逛值) 序数分</text>
+<text x="590" y="333" font-size="11.5" text-anchor="middle" fill="#1A2332" font-weight="700">留一区 CV 选 (k, α)</text>
+<text x="590" y="378" font-size="10.5" text-anchor="middle" fill="#4A5568">为什么输：训练区 CV 0.43 有效，</text>
+<text x="590" y="394" font-size="10.5" text-anchor="middle" fill="#4A5568">但分数到新窗口即塌缩（上西 ρ≈0.07）</text>
+<text x="590" y="410" font-size="10.5" text-anchor="middle" fill="#4A5568">接入生长机器 81/94 题不改变结果</text>
+<rect x="470" y="432" width="240" height="30" rx="15" fill="#7A8BA3"/>
+<text x="590" y="452" font-size="11.5" text-anchor="middle" fill="white" font-weight="700">考卷 AUC 0.61 · 无增益</text>
+</g>
+
+<!-- 方法三：BID -->
+<g font-family="-apple-system,PingFang SC,sans-serif">
+<rect x="800" y="100" width="330" height="380" rx="12" fill="#F0F2F5" stroke="#7A8BA3" stroke-width="1.8" stroke-dasharray="7,4"/>
+<text x="965" y="130" font-size="14" text-anchor="middle" fill="#1A2332" font-weight="700">③ BID 官方围栏（不可行）</text>
+<text x="965" y="152" font-size="10.5" text-anchor="middle" fill="#4A5568">现成边界整块直接推荐</text>
+<rect x="825" y="172" width="280" height="46" rx="8" fill="white" stroke="#7A8BA3" stroke-width="1.1"/>
+<text x="965" y="200" font-size="11" text-anchor="middle" fill="#1A2332">输入：官方商圈多边形（税收/市政界）</text>
+<rect x="825" y="228" width="280" height="46" rx="8" fill="white" stroke="#7A8BA3" stroke-width="1.1"/>
+<text x="965" y="250" font-size="11" text-anchor="middle" fill="#1A2332">无打分 · 无预算约束</text>
+<text x="965" y="266" font-size="11" text-anchor="middle" fill="#1A2332">边界为行政产物，非体验边界</text>
+<rect x="825" y="292" width="280" height="56" rx="8" fill="#E8EAEE" stroke="#7A8BA3" stroke-width="1.2"/>
+<text x="965" y="315" font-size="11.5" text-anchor="middle" fill="#1A2332" font-weight="700">输出 = 围栏本身</text>
+<text x="965" y="333" font-size="11.5" text-anchor="middle" fill="#1A2332" font-weight="700">（我们实测：界内街面 ≈ 随机分组）</text>
+<text x="965" y="378" font-size="10.5" text-anchor="middle" fill="#4A5568">为什么没资格参赛：两个考窗内</text>
+<text x="965" y="394" font-size="10.5" text-anchor="middle" fill="#4A5568">不存在任何 BID——这本身是发现：</text>
+<text x="965" y="410" font-size="10.5" text-anchor="middle" fill="#4A5568">值得逛的地方常常没有官方边界</text>
+<rect x="845" y="432" width="240" height="30" rx="15" fill="#E8EAEE" stroke="#7A8BA3"/>
+<text x="965" y="452" font-size="11.5" text-anchor="middle" fill="#4A5568" font-weight="700">考窗内 0 个 BID 多边形</text>
+</g>
+</svg>
