@@ -57,7 +57,8 @@ for the original graph/perception model and the earlier route-oriented version.
 To reproduce the new data preparation (network access needed only for fetch):
 
 ```sh
-.venv/bin/python -m pip install --target /private/tmp/pace_manhattan_deps osmium==4.3.2 opening-hours-py==2.1.6
+.venv/bin/python -m pip install opening-hours-py==2.1.6
+.venv/bin/python -m pip install --target /private/tmp/pace_manhattan_deps osmium==4.3.2
 .venv/bin/python -B demo/data_prep/fetch_city.py
 .venv/bin/python -B demo/data_prep/build_city.py
 .venv/bin/python -B demo/data_prep/train_city.py
@@ -71,6 +72,30 @@ The city build currently reads the existing PACE NYCWalks snapshot and the
 existing `../OpenCity/data/23_osm_extract/new_york_city-latest.osm.pbf` in
 read-only mode. Generated artifacts are in `outputs/pace_manhattan/`.
 
+## Public deployment (hosted demo)
+
+`demo/serve.py` has a public mode used by the hosted Manhattan demo:
+
+- `PACE_PUBLIC=1` binds `0.0.0.0` (port from `PORT`, default 8795), disables
+  the SoHo page, `/api/demo`, street-view images and the Foursquare
+  configuration endpoint, and rate-limits the agent endpoints (6/hour per IP,
+  60/hour global; tunable via `PACE_PLAN_PER_IP_HOUR` / `PACE_PLAN_GLOBAL_HOUR`).
+- Public mode answers from recorded OSM data only. `DEEPSEEK_API_KEY` is
+  optional (set it as a Space secret); without it the agent planner degrades
+  gracefully to the recorded place data.
+
+The demo is hosted as a Docker Space built from `demo/deploy/Dockerfile`
+with the six runtime packages in `demo/deploy/requirements-demo.txt` (the
+research stack in `requirements.txt` is not installed). To create or update
+the Space:
+
+```sh
+HF_TOKEN=hf_... .venv/bin/python demo/deploy/push_space.py --space USERNAME/pace-demo
+```
+
+The four engine data files in `outputs/pace_manhattan/` (~54 MB, gitignored)
+are uploaded with the code; they are not part of the GitHub repository.
+
 ## Original SoHo demo
 
 Run from the repository root:
@@ -81,8 +106,9 @@ Run from the repository root:
 ```
 
 Open <http://127.0.0.1:8795>. Change the port with `--port 8796`.
-The server binds only to loopback and exposes the demo assets, generated
-payload and existing SoHo images. It has no annotation-write endpoints.
+By default the server binds only to loopback and exposes the demo assets,
+generated payload and existing SoHo images. It has no annotation-write
+endpoints. The public mode used by the hosted demo is described above.
 
 The demo uses the frozen `outputs/soho_aoi_candidates_v1/preview_data.json`
 candidate bank. It requires the existing processed SoHo walk layer and the

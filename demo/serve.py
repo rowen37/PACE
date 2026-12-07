@@ -1,7 +1,13 @@
-"""Read-only, loopback-only PACE demo. Run: .venv/bin/python demo/serve.py"""
+"""Read-only PACE demo server. Local run: .venv/bin/python demo/serve.py
+Public deployment: set PACE_PUBLIC=1 — binds 0.0.0.0 (PORT env honored),
+disables SoHo/street-view/provider-config routes, and rate-limits agent calls."""
 import argparse
 import gzip
 import json
+import os
+import threading
+import time
+from collections import defaultdict, deque
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 import re
@@ -14,6 +20,11 @@ for _layer in ("engine", "data_prep", "web"):
     _p = str(Path(__file__).resolve().parent / _layer)
     if _p not in sys.path:
         sys.path.insert(0, _p)
+
+PUBLIC = os.environ.get('PACE_PUBLIC') == '1'
+HOST = '0.0.0.0' if PUBLIC else '127.0.0.1'
+PLAN_LIMIT_PER_IP = int(os.environ.get('PACE_PLAN_PER_IP_HOUR', '6'))
+PLAN_LIMIT_GLOBAL = int(os.environ.get('PACE_PLAN_GLOBAL_HOUR', '60'))
 ASSETS = {"/": ("city.html", "text/html; charset=utf-8"),
           "/soho": ("index.html", "text/html; charset=utf-8"),
           "/city.js": ("city.js", "text/javascript; charset=utf-8"),
@@ -27,11 +38,56 @@ class Handler(BaseHTTPRequestHandler):
     engine = None
     city_payload = None
     deepseek_key = ''
+    ready = False
+    plan_hits = defaultdict(deque)
+    plan_global = deque()
+    plan_lock = threading.Lock()
+
+    def check_ready(self):
+        if Handler.ready:
+            return False
+        body = b'{"error":"PACE is starting; retry in a moment."}'
+        self.send_response(503)
+        self.send_header('Content-Type', 'application/json; charset=utf-8')
+        self.send_header('Retry-After', '30')
+        self.send_header('Content-Length', str(len(body)))
+        self.end_headers()
+        self.wfile.write(body)
+        return True
+
+    def plan_allowed(self):
+        if not PUBLIC:
+            return True
+        now = time.time()
+        ip = (self.headers.get('X-Forwarded-For', '').split(',')[0].strip()
+              or self.client_address[0])
+        with Handler.plan_lock:
+            for window in (Handler.plan_hits[ip], Handler.plan_global):
+                while window and now - window[0] > 3600:
+                    window.popleft()
+            if (len(Handler.plan_hits[ip]) >= PLAN_LIMIT_PER_IP
+                    or len(Handler.plan_global) >= PLAN_LIMIT_GLOBAL):
+                return False
+            Handler.plan_hits[ip].append(now)
+            Handler.plan_global.append(now)
+            return True
 
     def do_POST(self):
-        path=urlparse(self.path).path
-        if path=='/api/providers/foursquare':self.configure_foursquare();return
-        if path!='/api/plan/refine':self.send_error(404);return
+        path = urlparse(self.path).path
+        if self.check_ready():
+            return
+        if path == '/api/providers/foursquare':
+            if PUBLIC:
+                self.reply_json({'error': 'Provider configuration is local-only.'}, 403)
+                return
+            self.configure_foursquare()
+            return
+        if path != '/api/plan/refine':
+            self.send_error(404)
+            return
+        if not self.plan_allowed():
+            self.reply_json({'error': 'Agent requests are rate-limited; try again later.'}, 429)
+            return
         try:
             length=int(self.headers.get('Content-Length','0'))
             if not 0<length<=12000:raise ValueError('Invalid request size')
@@ -66,8 +122,13 @@ class Handler(BaseHTTPRequestHandler):
         self.end_headers();self.wfile.write(body)
 
     def do_GET(self):
-        parsed=urlparse(self.path)
+        if self.check_ready():
+            return
+        parsed = urlparse(self.path)
         path = parsed.path
+        if PUBLIC and (path == '/soho' or path == '/api/demo' or path.startswith('/img/')):
+            self.send_error(404)
+            return
         if path == '/api/providers':
             self.reply_json(self.engine.provider.status());return
         if path == '/api/agent/status':
@@ -107,6 +168,9 @@ class Handler(BaseHTTPRequestHandler):
             except (ValueError,KeyError) as error:self.reply_json({'error':str(error)},400)
             return
         if path in ('/api/recommend','/api/export','/api/plan'):
+            if path == '/api/plan' and not self.plan_allowed():
+                self.reply_json({'error': 'Agent requests are rate-limited; try again later.'}, 429)
+                return
             q=parse_qs(parsed.query)
             try:
                 result=self.engine.recommend(float(q['x'][0]),float(q['y'][0]),q.get('theme',['coffee'])[0],
@@ -145,8 +209,17 @@ class Handler(BaseHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(body)
 
-    def log_message(self, *_):
-        pass
+    def log_message(self, fmt, *args):
+        # Public deployments log method+path+status (no query strings) for debugging.
+        if not PUBLIC:
+            return
+        try:
+            path = urlparse(self.requestline.split(' ')[1]).path
+            status = args[1] if len(args) > 1 else ''
+        except (IndexError, AttributeError):
+            path, status = '?', ''
+        print(f"{self.client_address[0]} {self.command} {path} {status}",
+              file=sys.stderr, flush=True)
 
     def configure_foursquare(self):
         # Loopback-only, JSON-only, same-origin configuration; never return/store the key.
@@ -170,13 +243,26 @@ class Handler(BaseHTTPRequestHandler):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--port", type=int, default=8795)
+    parser.add_argument("--port", type=int, default=int(os.environ.get('PORT', 8795)))
     args = parser.parse_args()
     from area_engine import AreaEngine
     from deepseek_agent import local_key
-    Handler.engine=AreaEngine()
-    Handler.deepseek_key=local_key(ROOT)
-    Handler.city_payload=gzip.compress(json.dumps(Handler.engine.public_data(),ensure_ascii=False,separators=(',',':')).encode(),compresslevel=5)
-    server = ThreadingHTTPServer(("127.0.0.1", args.port), Handler)
-    print(f"PACE demo: http://127.0.0.1:{args.port}", flush=True)
-    server.serve_forever()
+    # Listen first, load the engine after: visitors during the 30-60s boot get 503+Retry-After.
+    server = ThreadingHTTPServer((HOST, args.port), Handler)
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+    print(f"PACE demo on port {args.port} ({'public' if PUBLIC else 'local loopback'}), loading engine…",
+          flush=True)
+    Handler.engine = AreaEngine()
+    Handler.deepseek_key = local_key(ROOT)
+    if PUBLIC:
+        # Public deployments answer from recorded OSM data only; no outbound provider calls.
+        from foursquare import FoursquareProvider
+        Handler.engine.provider = FoursquareProvider(api_key='')
+    Handler.city_payload = gzip.compress(json.dumps(Handler.engine.public_data(),ensure_ascii=False,separators=(',',':')).encode(),compresslevel=5)
+    Handler.ready = True
+    print(f"PACE ready on port {args.port}", flush=True)
+    try:
+        threading.Event().wait()
+    except KeyboardInterrupt:
+        pass
+    server.shutdown()

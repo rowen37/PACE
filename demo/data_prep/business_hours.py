@@ -1,9 +1,7 @@
 """Conservative OSM opening-hours evaluation in New York's actual timezone."""
 from datetime import datetime, timedelta, timezone
 from functools import lru_cache
-import sys
 from zoneinfo import ZoneInfo
-sys.path.insert(0,'/private/tmp/pace_manhattan_deps')
 from opening_hours import OpeningHours, ParserError
 
 NY=ZoneInfo('America/New_York')
