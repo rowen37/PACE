@@ -27,6 +27,7 @@ CODE_PATHS = [
     "demo/serve.py",
     "demo/cuisine.py",
     "demo/deepseek_agent.py",
+    "demo/requirements.txt",
 ]
 CODE_DIRS = ["demo/engine", "demo/data_prep", "demo/web"]
 DATA_PATHS = [
@@ -42,7 +43,7 @@ SKIP_SUFFIXES = {".pyc", ".pptx"}
 
 def stage_tree(stage: Path):
     """Copy the Space repository layout into a staging directory."""
-    for name in ("Dockerfile", "requirements-demo.txt"):
+    for name in ("Dockerfile",):
         shutil.copyfile(DEPLOY / name, stage / name)
     shutil.copyfile(DEPLOY / "space_README.md", stage / "README.md")
     for rel in CODE_PATHS:

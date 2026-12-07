@@ -1,8 +1,0 @@
-# Minimal runtime for the PACE demo service (demo/serve.py + AreaEngine).
-# Deliberately excludes the research stack in requirements.txt (torch, etc.).
-networkx==3.6.1
-numpy==2.5.4
-orjson==3.13.0
-pyproj==3.7.2
-shapely==2.1.2
-opening-hours-py==2.1.6

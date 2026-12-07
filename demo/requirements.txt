@@ -1,0 +1,8 @@
+# Runtime requirements for the PACE demo server (demo/serve.py + AreaEngine).
+# The research stack (torch, etc.) in the top-level requirements.txt is NOT needed.
+networkx==3.6.1
+numpy==2.5.4
+orjson==3.13.0
+pyproj==3.7.2
+shapely==2.1.2
+opening-hours-py==2.1.6

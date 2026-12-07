@@ -5,6 +5,8 @@
 - **GitHub repository:** <https://github.com/rowen37/PACE>
 - **Published project website:** <https://rowen37.github.io/PACE/>
 - **Slides:** [PACE-final.pptx](PACE-final.pptx)
+- **Demo data bundle (one-time download):**
+  [pace-demo-data.tar.gz](https://github.com/rowen37/PACE/releases/tag/demo-data-v1)
 - **Static site source:** [site/](site/)
 
 The published website explains the research and includes an interactive SoHo
@@ -19,12 +21,40 @@ To rebuild the static website from the frozen SoHo display data, run
 removes local photo references from the public copy. The built site is stored
 in `demo/site/` and deployed by `.github/workflows/pages.yml`.
 
+## Quick start (clone and run)
+
+The engine data (~54 MB, gitignored) is distributed as a GitHub release asset.
+From the repository root:
+
+```sh
+# 1. Fetch the prepared data (one-time; fills outputs/pace_manhattan/ and outputs/pace_demo/)
+curl -L -o pace-demo-data.tar.gz \
+  https://github.com/rowen37/PACE/releases/download/demo-data-v1/pace-demo-data.tar.gz
+tar -xzf pace-demo-data.tar.gz
+
+# 2. Install the six runtime packages (Python 3.11+, 3.12 tested)
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r demo/requirements.txt
+
+# 3. Run
+.venv/bin/python -B demo/serve.py
+```
+
+Open <http://127.0.0.1:8795>. Pick a starting point anywhere in Manhattan,
+choose a theme and a time budget, and PACE grows a recommended area around you.
+The original SoHo candidate browser stays at `/soho` (street-view photographs
+are not distributed; block records and consensus labels still load).
+
+Optional: place `DEEPSEEK_API_KEY=...` in a `.env.local` file at the repository
+root to enable the agent planner's sourced place research. The file is
+gitignored; without it the planner degrades to recorded place data.
+
 ## Local Manhattan recommender
 
 The current local home page covers the entire Manhattan borough. The original
 SoHo candidate browser remains at `/soho`.
 
-Start the prepared demo:
+Start the prepared demo (after the quick start above):
 
 ```sh
 .venv/bin/python -B demo/serve.py
@@ -72,29 +102,30 @@ The city build currently reads the existing PACE NYCWalks snapshot and the
 existing `../OpenCity/data/23_osm_extract/new_york_city-latest.osm.pbf` in
 read-only mode. Generated artifacts are in `outputs/pace_manhattan/`.
 
-## Public deployment (hosted demo)
+## Public deployment (self-hosting)
 
-`demo/serve.py` has a public mode used by the hosted Manhattan demo:
+`demo/serve.py` has a public mode for anyone who wants to self-host the demo:
 
 - `PACE_PUBLIC=1` binds `0.0.0.0` (port from `PORT`, default 8795), disables
   the SoHo page, `/api/demo`, street-view images and the Foursquare
   configuration endpoint, and rate-limits the agent endpoints (6/hour per IP,
   60/hour global; tunable via `PACE_PLAN_PER_IP_HOUR` / `PACE_PLAN_GLOBAL_HOUR`).
 - Public mode answers from recorded OSM data only. `DEEPSEEK_API_KEY` is
-  optional (set it as a Space secret); without it the agent planner degrades
-  gracefully to the recorded place data.
+  optional (set it as an environment variable or secret); without it the
+  agent planner degrades gracefully to the recorded place data.
 
-The demo is hosted as a Docker Space built from `demo/deploy/Dockerfile`
-with the six runtime packages in `demo/deploy/requirements-demo.txt` (the
-research stack in `requirements.txt` is not installed). To create or update
-the Space:
+A ready-made Docker image can be built from `demo/deploy/Dockerfile`
+(six runtime packages from `demo/requirements.txt`; the research stack in
+the top-level `requirements.txt` is not installed). Hugging Face Spaces
+with a Docker SDK now requires a PRO subscription; with one,
+`demo/deploy/push_space.py` creates and updates a Space in one command:
 
 ```sh
 HF_TOKEN=hf_... .venv/bin/python demo/deploy/push_space.py --space USERNAME/pace-demo
 ```
 
 The four engine data files in `outputs/pace_manhattan/` (~54 MB, gitignored)
-are uploaded with the code; they are not part of the GitHub repository.
+are shipped in the `demo-data-v1` release asset, not in the Git repository.
 
 ## Original SoHo demo
 

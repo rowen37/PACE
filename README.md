@@ -16,12 +16,18 @@ checked against human judgments of street-level imagery, not just map data.
 **Demo files and reproduction guide:** [demo/README.md](demo/README.md)
 
 The published site contains the project overview and a static, interactive
-SoHo map. The full Manhattan recommender and optional agent run locally:
+SoHo map. The full Manhattan recommender runs locally — clone, fetch the
+prepared data bundle (~54 MB) from the
+[demo-data release](https://github.com/rowen37/PACE/releases/tag/demo-data-v1),
+install six packages, and start the server:
 
 ```sh
+curl -L -o pace-demo-data.tar.gz \
+  https://github.com/rowen37/PACE/releases/download/demo-data-v1/pace-demo-data.tar.gz
+tar -xzf pace-demo-data.tar.gz
 python3.12 -m venv .venv
-.venv/bin/python -m pip install -r requirements.txt
-.venv/bin/python demo/serve.py
+.venv/bin/python -m pip install -r demo/requirements.txt
+.venv/bin/python -B demo/serve.py
 ```
 
 Open http://127.0.0.1:8795. Pick a starting point anywhere in Manhattan,
@@ -29,6 +35,8 @@ choose what you feel like browsing (coffee, food, art, books, …) and how
 long you want to walk. PACE grows a recommended area around you, shows its
 boundary, highlights theme-dense corners, marks which places are open, and
 can draft a visiting plan. Everything runs locally; no account, no tracking.
+The optional agent planner uses a DeepSeek key from `.env.local` (gitignored);
+without a key it falls back to recorded place data.
 
 ## How it works
 
