@@ -11,6 +11,13 @@ checked against human judgments of street-level imagery, not just map data.
 
 ## Try the demo
 
+**Project website:** [PACE on GitHub Pages](https://rowen37.github.io/PACE/)  
+**Slides:** [PACE-final.pptx](demo/PACE-final.pptx)  
+**Demo files and reproduction guide:** [demo/README.md](demo/README.md)
+
+The published site contains the project overview and a static, interactive
+SoHo map. The full Manhattan recommender and optional agent run locally:
+
 ```sh
 python3.12 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
@@ -63,7 +70,10 @@ saying "nothing worth browsing here" (fix registered, not yet shipped).
 ## Repository layout
 
 ```text
-demo/         the interactive Manhattan recommender (what you run above)
+demo/         final project materials and interactive Manhattan recommender
+  PACE-final.pptx   presentation slides
+  site/       static project website and interactive SoHo map for GitHub Pages
+  README.md   demo guide, sources, limitations, and reproduction steps
   data_prep/  build steps from raw snapshots to serving data
   engine/     the scoring + area-growth logic
   web/        the map interface
