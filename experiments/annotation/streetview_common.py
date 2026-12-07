@@ -5,7 +5,7 @@ import os
 import tempfile
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 AREAS = ("soho", "hudson_yards")  # areas with frozen model outputs
 DATA_AREAS = AREAS + ("flushing", "nomad")  # areas covered by raw data and street view
 DATASET = "nyc_streetview_v1"
