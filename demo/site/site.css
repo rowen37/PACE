@@ -37,6 +37,10 @@ body {
   line-height: 0.95;
 }
 
+/* Accent letters, as on the title slide of PACE-final.pptx */
+.blue { color: var(--accent); }
+.red { color: #e54c5e; }
+
 .subtitle {
   font-size: 20px;
   font-weight: 700;

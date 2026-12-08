@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="PACE — Place-Aware Citywalk Exploration: presentation slides (12 pages, viewable online).">
+  <title>PACE — Slides</title>
+  <style>
+    /* Matches the cover page (title slide of PACE-final.pptx). */
+    :root { --ink:#0f1b33; --ink-soft:#4a5670; --paper:#f6f8fc; --line:#dfe5f0; --accent:#4874cb; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--paper); color:var(--ink); font-family:"Helvetica Neue",Helvetica,Arial,sans-serif; -webkit-font-smoothing:antialiased; }
+    header { position:fixed; top:0; left:0; right:0; z-index:2; display:flex; justify-content:space-between; align-items:center; padding:14px 22px; background:color-mix(in srgb, var(--paper) 88%, transparent); backdrop-filter:blur(8px); border-bottom:1px solid var(--line); }
+    header a { color:var(--ink); text-decoration:none; font-size:14px; font-weight:700; letter-spacing:-0.01em; }
+    header a:hover { color:var(--accent); }
+    header .meta { font-size:13px; color:var(--ink-soft); font-variant-numeric:tabular-nums; }
+    main { max-width:1080px; margin:0 auto; padding:86px 18px 30px; }
+    figure { margin:0 0 30px; scroll-margin-top:80px; }
+    img { display:block; width:100%; height:auto; border:1px solid var(--line); border-radius:10px; }
+    figcaption { margin-top:8px; font-size:12px; color:var(--ink-soft); text-align:right; }
+    footer { display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; max-width:1080px; margin:0 auto; padding:0 18px 40px; font-size:13px; color:var(--ink-soft); }
+    footer a { color:var(--ink-soft); text-decoration:none; }
+    footer a:hover { color:var(--ink); }
+    .hint { position:fixed; right:22px; bottom:18px; font-size:12px; color:var(--ink-soft); background:color-mix(in srgb, var(--paper) 88%, transparent); backdrop-filter:blur(8px); border:1px solid var(--line); border-radius:999px; padding:6px 12px; }
+    @media (max-width:560px) { .hint { display:none; } }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="../">PACE<span style="font-weight:400"> · Slides</span></a>
+    <span class="meta"><span id="pos">1</span> / 12</span>
+  </header>
+  <main id="deck">
+    <figure><img src="slide-01.png" width="2134" height="1200" alt="Slide 1 — title: PACE, Place-Aware Citywalk Exploration, Qiwen Bian"><figcaption>1 / 12</figcaption></figure>
+    <figure><img src="slide-02.png" width="2134" height="1200" alt="Slide 2" loading="lazy"><figcaption>2 / 12</figcaption></figure>
+    <figure><img src="slide-03.png" width="2134" height="1200" alt="Slide 3" loading="lazy"><figcaption>3 / 12</figcaption></figure>
+    <figure><img src="slide-04.png" width="2134" height="1200" alt="Slide 4" loading="lazy"><figcaption>4 / 12</figcaption></figure>
+    <figure><img src="slide-05.png" width="2134" height="1200" alt="Slide 5" loading="lazy"><figcaption>5 / 12</figcaption></figure>
+    <figure><img src="slide-06.png" width="2134" height="1200" alt="Slide 6" loading="lazy"><figcaption>6 / 12</figcaption></figure>
+    <figure><img src="slide-07.png" width="2134" height="1200" alt="Slide 7" loading="lazy"><figcaption>7 / 12</figcaption></figure>
+    <figure><img src="slide-08.png" width="2134" height="1200" alt="Slide 8" loading="lazy"><figcaption>8 / 12</figcaption></figure>
+    <figure><img src="slide-09.png" width="2134" height="1200" alt="Slide 9" loading="lazy"><figcaption>9 / 12</figcaption></figure>
+    <figure><img src="slide-10.png" width="2134" height="1200" alt="Slide 10" loading="lazy"><figcaption>10 / 12</figcaption></figure>
+    <figure><img src="slide-11.png" width="2134" height="1200" alt="Slide 11" loading="lazy"><figcaption>11 / 12</figcaption></figure>
+    <figure><img src="slide-12.png" width="2134" height="1200" alt="Slide 12" loading="lazy"><figcaption>12 / 12</figcaption></figure>
+  </main>
+  <footer>
+    <a href="https://github.com/rowen37/PACE/blob/main/demo/PACE-final.pptx">Download the original .pptx ↗</a>
+    <a href="https://www.openstreetmap.org/copyright">Map data © OpenStreetMap contributors</a>
+  </footer>
+  <span class="hint">← / → or scroll to browse</span>
+  <script>
+    const slides = document.querySelectorAll('figure');
+    const pos = document.getElementById('pos');
+    let current = 0;
+    const visible = new Set();
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => e.isIntersecting ? visible.add(e.target) : visible.delete(e.target));
+      if (visible.size) {
+        const best = [...visible].sort((a, b) => a.getBoundingClientRect().top - b.getBoundingClientRect().top)[0];
+        current = [...slides].indexOf(best);
+        pos.textContent = current + 1;
+      }
+    }, { rootMargin: '-45% 0px -45% 0px' });
+    slides.forEach(s => io.observe(s));
+    function go(i) {
+      const target = slides[Math.max(0, Math.min(slides.length - 1, i))];
+      target.scrollIntoView({ behavior: 'smooth' });
+    }
+    addEventListener('keydown', e => {
+      if (['ArrowRight', 'ArrowDown', 'PageDown', ' '].includes(e.key)) { e.preventDefault(); go(current + 1); }
+      else if (['ArrowLeft', 'ArrowUp', 'PageUp'].includes(e.key)) { e.preventDefault(); go(current - 1); }
+    });
+  </script>
+</body>
+</html>

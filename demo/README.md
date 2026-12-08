@@ -4,16 +4,19 @@
 
 - **GitHub repository:** <https://github.com/rowen37/PACE>
 - **Published project website:** <https://rowen37.github.io/PACE/>
-- **Slides:** [PACE-final.pptx](PACE-final.pptx)
+- **Slides:** [PACE-final.pptx](PACE-final.pptx) — viewable online at
+  <https://rowen37.github.io/PACE/slides/> (rendered pages, no download needed)
 - **Demo data bundle (one-time download):**
   [pace-demo-data.tar.gz](https://github.com/rowen37/PACE/releases/tag/demo-data-v1)
 - **Static site source:** [site/](site/)
 
-The published website is a minimal cover page linking to the quick-start
-guide and the slides. GitHub Pages serves only static files, so the
-Manhattan recommender and optional planning agent below run with the local
-Python service. Original research snapshots and annotations remain unchanged.
-Street-view photographs are excluded from the published site.
+The published website is a minimal cover page (mirroring the title slide of
+`PACE-final.pptx`) linking to the quick-start guide and the slide deck
+([site/slides/](site/slides/), rendered as browsable HTML pages). GitHub
+Pages serves only static files, so the Manhattan recommender and optional
+planning agent below run with the local Python service. Original research
+snapshots and annotations remain unchanged. Street-view photographs are
+excluded from the published site.
 
 The landing page source lives in [site/](site/) — a single page mirroring
 the title slide of `PACE-final.pptx` — and is deployed by

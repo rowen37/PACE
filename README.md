@@ -12,7 +12,8 @@ checked against human judgments of street-level imagery, not just map data.
 ## Try the demo
 
 **Project website:** [PACE on GitHub Pages](https://rowen37.github.io/PACE/)  
-**Slides:** [PACE-final.pptx](demo/PACE-final.pptx)  
+**Slides:** [view online](https://rowen37.github.io/PACE/slides/) ·
+[PACE-final.pptx](demo/PACE-final.pptx)  
 **Demo files and reproduction guide:** [demo/README.md](demo/README.md)
 
 The published site is a minimal cover page linking to the quick-start guide
